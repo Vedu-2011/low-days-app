@@ -1,0 +1,3416 @@
+{
+ "asOf": "2026-12-12",
+ "counties": {
+  "34001": {
+   "name": "Atlantic County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Very High",
+      "median_wval": 11.745,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.015,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.21,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.79,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 15.33,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 19.765,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Moderate",
+      "median_wval": 6.18,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.62,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 21.205,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 21.01,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 12.23,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.195,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.835,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.31,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 7.57,
+      "n_sites": 2,
+      "pop_served": 262000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34003": {
+   "name": "Bergen County",
+   "series": {
+    "COVID": [
+     {
+      "level": "High",
+      "median_wval": 9.29,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.055,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.535,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 17.33,
+      "n_sites": 1,
+      "pop_served": 564563,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 11.035,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.405,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 4.565,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.87,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.165,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.43,
+      "n_sites": 1,
+      "pop_served": 564563,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 8.185,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 8.56,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.77,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.05,
+      "n_sites": 1,
+      "pop_served": 564563,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Low",
+      "median_wval": 2.21,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.85,
+      "n_sites": 2,
+      "pop_served": 2064563,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34005": {
+   "name": "Burlington County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Very High",
+      "median_wval": 12.61,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.62,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.01,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 2.49,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 14.59,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 12.02,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Very High",
+      "median_wval": 16.65,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.55,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.89,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 2.31,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 16.11,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 19.02,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 39.21,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 19980,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34007": {
+   "name": "Camden County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Very High",
+      "median_wval": 40.4,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 18.43,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 30.53,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 24.48,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 35.25,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 27.64,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 5.42,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 2.02,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "High",
+      "median_wval": 11.02,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.56,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 12.85,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.72,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.7,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.36,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.38,
+      "n_sites": 1,
+      "pop_served": 525000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34011": {
+   "name": "Cumberland County",
+   "series": {
+    "COVID": [
+     {
+      "level": "High",
+      "median_wval": 10.8,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 11.77,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 13.635,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 12.575,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 16.935,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 14.735,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 4.31,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.41,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.575,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.88,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.705,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.97,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.145,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.985,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.32,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 9.99,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.035,
+      "n_sites": 2,
+      "pop_served": 80000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34013": {
+   "name": "Essex County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Moderate",
+      "median_wval": 6.855,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.25,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.59,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 17.01,
+      "n_sites": 1,
+      "pop_served": 1300000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 11.055,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.55,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 3.15,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.505,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.695,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.49,
+      "n_sites": 1,
+      "pop_served": 1300000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.31,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.04,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.77,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Low",
+      "median_wval": 2.55,
+      "n_sites": 1,
+      "pop_served": 1300000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.96,
+      "n_sites": 2,
+      "pop_served": 2800000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34017": {
+   "name": "Hudson County",
+   "series": {
+    "COVID": [
+     {
+      "level": "High",
+      "median_wval": 8.37,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.44,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.845,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 13.74,
+      "n_sites": 1,
+      "pop_served": 145000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.93,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 12.145,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.87,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 4.535,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.43,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.04,
+      "n_sites": 1,
+      "pop_served": 145000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.155,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.585,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.77,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.82,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 20.76,
+      "n_sites": 1,
+      "pop_served": 145000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Low",
+      "median_wval": 2.31,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 7.23,
+      "n_sites": 2,
+      "pop_served": 1645000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34019": {
+   "name": "Hunterdon County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Moderate",
+      "median_wval": 6.14,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.53,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.84,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.98,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 30.44,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 26.65,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "High",
+      "median_wval": 13.25,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 9.94,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.2,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.9,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 11.74,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 9440,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34021": {
+   "name": "Mercer County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Very High",
+      "median_wval": 20.28,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 32.2,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 31.44,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 30.68,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 25.73,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 14.49,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "High",
+      "median_wval": 14.29,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 11.7,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Low",
+      "median_wval": 4.87,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 21.37,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 15.77,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.28,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 2.56,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.14,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 3.59,
+      "n_sites": 1,
+      "pop_served": 76500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34023": {
+   "name": "Middlesex County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Low",
+      "median_wval": 4.85,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.06,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.21,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.91,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.65,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.24,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 2.95,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.83,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.72,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Low",
+      "median_wval": 4.51,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 20.01,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.86,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.1,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 8.36,
+      "n_sites": 1,
+      "pop_served": 880000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34025": {
+   "name": "Monmouth County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Moderate",
+      "median_wval": 5.24,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.34,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.97,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.94,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 12.71,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.54,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Moderate",
+      "median_wval": 6.81,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.82,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.57,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.67,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 9.59,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 9.17,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Low",
+      "median_wval": 2.53,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.79,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.91,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.53,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 5.71,
+      "n_sites": 5,
+      "pop_served": 578970,
+      "source_mix": "State_Territory:2;State_Territory+WastewaterSCAN:1;WastewaterSCAN:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.6,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34027": {
+   "name": "Morris County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Moderate",
+      "median_wval": 5.125,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.875,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.6,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 11.465,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.365,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.645,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 5.2,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 5.5,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.995,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 8.81,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 8.5,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.115,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Low",
+      "median_wval": 2.75,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.375,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 114530,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34029": {
+   "name": "Ocean County",
+   "series": {
+    "COVID": [
+     {
+      "level": "High",
+      "median_wval": 11.12,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.32,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.07,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 17.78,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 18.46,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 19.42,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.89,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 4.69,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.93,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.92,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Low",
+      "median_wval": 4.36,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.7,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.11,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 669626,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34031": {
+   "name": "Passaic County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Moderate",
+      "median_wval": 5.765,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.59,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.695,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.25,
+      "n_sites": 1,
+      "pop_served": 54000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.56,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.355,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 3.47,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 5.075,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.39,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.9,
+      "n_sites": 1,
+      "pop_served": 54000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 14.29,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 8.895,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.15,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Low",
+      "median_wval": 2.355,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:2",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 10.82,
+      "n_sites": 1,
+      "pop_served": 54000,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.165,
+      "n_sites": 2,
+      "pop_served": 1554000,
+      "source_mix": "State_Territory:1;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.5,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34033": {
+   "name": "Salem County",
+   "series": {
+    "COVID": [
+     {
+      "level": "High",
+      "median_wval": 7.93,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 38.5,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 14.07,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 32.48,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.19,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 2.55,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.99,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 15.93,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 8.31,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.76,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 3.54,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 5500,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34035": {
+   "name": "Somerset County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Low",
+      "median_wval": 4.85,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 4.38,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.21,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.05,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.83,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.24,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Moderate",
+      "median_wval": 8.05,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 8.58,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.64,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.49,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 12.48,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.54,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.1,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 8.36,
+      "n_sites": 3,
+      "pop_served": 1017000,
+      "source_mix": "State_Territory:2;WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.333,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34037": {
+   "name": "Sussex County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Very High",
+      "median_wval": 15.2,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 22.71,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 13.9,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 31.91,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.37,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 29.01,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Very Low",
+      "median_wval": 2.1,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 2.07,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Low",
+      "median_wval": 2.5,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Low",
+      "median_wval": 3.81,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 7751,
+      "source_mix": "State_Territory:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  },
+  "34039": {
+   "name": "Union County",
+   "series": {
+    "COVID": [
+     {
+      "level": "Moderate",
+      "median_wval": 6.875,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:4",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "High",
+      "median_wval": 8.25,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 7.485,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:4",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very High",
+      "median_wval": 16.84,
+      "n_sites": 3,
+      "pop_served": 2384148,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "High",
+      "median_wval": 11.055,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "High",
+      "median_wval": 9.65,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Low",
+      "median_wval": 3.63,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:4",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.505,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.695,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:4",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "High",
+      "median_wval": 10.49,
+      "n_sites": 3,
+      "pop_served": 2384148,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 6.31,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 5.565,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-12-06"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:4",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-01"
+     },
+     {
+      "level": "Low",
+      "median_wval": 1.77,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-11-08"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:4",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-15"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 3,
+      "pop_served": 2384148,
+      "source_mix": "State_Territory:3",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-11-22"
+     },
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-11-29"
+     },
+     {
+      "level": "Moderate",
+      "median_wval": 4.96,
+      "n_sites": 4,
+      "pop_served": 3884148,
+      "source_mix": "State_Territory:3;State_Territory+WastewaterSCAN:1",
+      "stale_flag": "fresh",
+      "wastewaterscan_share": 0.25,
+      "week_start": "2026-12-06"
+     }
+    ]
+   }
+  }
+ },
+ "label": "computed by Low Days using CDC's method (median of the county's site WVALs)",
+ "scope": "county",
+ "state": "NJ"
+}

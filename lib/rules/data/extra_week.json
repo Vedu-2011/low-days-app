@@ -1,0 +1,16 @@
+{
+  "variant": "extra-care-week",
+  "flag": "USE_EXPERT_EXTRA_WEEK",
+  "flag_default": false,
+  "variant_lines": ["xw-intro","xw-crowds","xw-hands","xw-air","xw-mask","xw-vax","xw-timing"],
+  "fallback_lines": ["day-extra","act-crowds","act-mask","act-own-vax","act-household"],
+  "public_sources": {
+    "xw-crowds": ["https://www.cancer.gov/about-cancer/treatment/side-effects/infection","https://www.oncolink.org/support/side-effects/low-blood-counts/neutropenia"],
+    "xw-hands": ["https://www.cdc.gov/cancer-preventing-infections/patients/clean-hands.html"],
+    "xw-air": [],
+    "xw-mask": ["https://www.cancer.org/cancer/side-effects/infections.html"],
+    "xw-vax": ["https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment"],
+    "xw-timing": ["https://www.cdc.gov/cancer-preventing-infections/patients/neutropenia.html"]
+  },
+  "open_issue": "xw-air (fresh air at home) has no opened public source yet. Keep it off until one is found, or drop the line."
+}

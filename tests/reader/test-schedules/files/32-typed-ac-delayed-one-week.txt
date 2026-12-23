@@ -1,0 +1,5 @@
+AC every 3 weeks x 4
+1) Mon 11/02/2026
+2) Mon 11/23/2026
+3) Mon 12/14/2026 -> pushed to Mon 12/21/2026
+4) Mon 01/11/2027

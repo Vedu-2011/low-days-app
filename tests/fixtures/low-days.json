@@ -1,0 +1,575 @@
+{
+ "rules_used": [
+  "nadir-cdc",
+  "platinum-later-cisplatin",
+  "platinum-later-carboplatin",
+  "cold-window",
+  "override-care-team"
+ ],
+ "cases": [
+  {
+   "id": "single-default",
+   "why": "7-12 default window, day 0 = infusion day (rule nadir-cdc)",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-15",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-15"
+    ]
+   }
+  },
+  {
+   "id": "new-year",
+   "why": "window crosses into 2027 (test file 01)",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-29",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "yes",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2027-01-05",
+     "2027-01-06",
+     "2027-01-07",
+     "2027-01-08",
+     "2027-01-09",
+     "2027-01-10"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01",
+     "2027-01-02",
+     "2027-01-03",
+     "2027-01-04"
+    ],
+    "chemo_days": [
+     "2026-12-29"
+    ]
+   }
+  },
+  {
+   "id": "q14-no-merge",
+   "why": "two cycles 14 days apart: windows do not touch",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-01",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     },
+     {
+      "infusion_date": "2026-12-15",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-01",
+     "2026-12-15"
+    ]
+   }
+  },
+  {
+   "id": "q7-merge",
+   "why": "weekly cycles: windows overlap and merge into one run of days",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-01",
+      "drug_names": [
+       "gemcitabine"
+      ]
+     },
+     {
+      "infusion_date": "2026-12-08",
+      "drug_names": [
+       "gemcitabine"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-20"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-01",
+     "2026-12-08"
+    ]
+   }
+  },
+  {
+   "id": "cisplatin-later",
+   "why": "platinum: later_possible days 18-23 plus the \"yours may be later\" line (rule platinum-later-cisplatin)",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-01",
+      "drug_names": [
+       "cisplatin",
+       "pemetrexed"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "care_team_low": [],
+    "later_possible": [
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-01"
+    ]
+   }
+  },
+  {
+   "id": "carboplatin-later",
+   "why": "carboplatin: later_possible day 21 only (rule platinum-later-carboplatin)",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-01",
+      "drug_names": [
+       "carboplatin",
+       "paclitaxel"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13"
+    ],
+    "care_team_low": [],
+    "later_possible": [
+     "2026-12-22"
+    ],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-01"
+    ]
+   }
+  },
+  {
+   "id": "cisplatin-overlaps-usual",
+   "why": "later_possible never repeats a day already usual_low (second cycle inside first one's later span)",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-01",
+      "drug_names": [
+       "cisplatin"
+      ]
+     },
+     {
+      "infusion_date": "2026-12-14",
+      "drug_names": [
+       "cisplatin"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-12",
+     "2026-12-13",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26"
+    ],
+    "care_team_low": [],
+    "later_possible": [
+     "2026-12-19",
+     "2026-12-20",
+     "2027-01-01",
+     "2027-01-02",
+     "2027-01-03",
+     "2027-01-04",
+     "2027-01-05",
+     "2027-01-06"
+    ],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-01",
+     "2026-12-14"
+    ]
+   }
+  },
+  {
+   "id": "care-team-5-9",
+   "why": "care-team window replaces 7-12 (rule override-care-team); days 5-9, windowSource=care_team",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-15",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": {
+     "from_day": 5,
+     "to_day": 9
+    }
+   },
+   "expected": {
+    "usual_low": [],
+    "care_team_low": [
+     "2026-12-20",
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "later_possible": [],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-15"
+    ]
+   }
+  },
+  {
+   "id": "oxali-yes",
+   "why": "cold days 0-6 (rule cold-window)",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-15",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "yes",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-21"
+    ],
+    "chemo_days": [
+     "2026-12-15"
+    ]
+   }
+  },
+  {
+   "id": "oxali-unsure",
+   "why": "unsure: cold days still marked, UI adds \"ask your care team if this applies\"",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-15",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "unsure",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-21"
+    ],
+    "chemo_days": [
+     "2026-12-15"
+    ]
+   }
+  },
+  {
+   "id": "oxali-no",
+   "why": "no cold days",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-15",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2026-12-27"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [],
+    "chemo_days": [
+     "2026-12-15"
+    ]
+   }
+  },
+  {
+   "id": "sam-demo",
+   "why": "demo patient Sam (made up): FOLFOX Dec 14 + Dec 28 2026, ZIP 94110",
+   "input": {
+    "today": "2026-12-18",
+    "cycles": [
+     {
+      "infusion_date": "2026-12-14",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     },
+     {
+      "infusion_date": "2026-12-28",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "yes",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2026-12-21",
+     "2026-12-22",
+     "2026-12-23",
+     "2026-12-24",
+     "2026-12-25",
+     "2026-12-26",
+     "2027-01-04",
+     "2027-01-05",
+     "2027-01-06",
+     "2027-01-07",
+     "2027-01-08",
+     "2027-01-09"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [
+     "2026-12-14",
+     "2026-12-15",
+     "2026-12-16",
+     "2026-12-17",
+     "2026-12-18",
+     "2026-12-19",
+     "2026-12-20",
+     "2026-12-28",
+     "2026-12-29",
+     "2026-12-30",
+     "2026-12-31",
+     "2027-01-01",
+     "2027-01-02",
+     "2027-01-03"
+    ],
+    "chemo_days": [
+     "2026-12-14",
+     "2026-12-28"
+    ]
+   }
+  },
+  {
+   "id": "leap-day-2028",
+   "why": "date math across Feb 29 (leap year)",
+   "input": {
+    "today": "2026-12-14",
+    "cycles": [
+     {
+      "infusion_date": "2028-02-25",
+      "drug_names": [
+       "oxaliplatin",
+       "fluorouracil",
+       "leucovorin"
+      ]
+     }
+    ],
+    "oxaliplatin": "no",
+    "careTeamWindow": null
+   },
+   "expected": {
+    "usual_low": [
+     "2028-03-03",
+     "2028-03-04",
+     "2028-03-05",
+     "2028-03-06",
+     "2028-03-07",
+     "2028-03-08"
+    ],
+    "care_team_low": [],
+    "later_possible": [],
+    "cold": [],
+    "chemo_days": [
+     "2028-02-25"
+    ]
+   }
+  }
+ ]
+}

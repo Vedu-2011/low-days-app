@@ -1,0 +1,54 @@
+.fig { margin: 24px 0; background: var(--card); border-radius: 20px; box-shadow: var(--s1); padding: 16px; }
+.fig img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.fig figcaption { margin-top: 12px; font-size: 1rem; color: var(--ink-soft); }
+.note { background: var(--chemo-tint); border-radius: 16px; padding: 16px 20px; margin: 16px 0; }
+.note p { margin: 0 0 8px; } .note p:last-child { margin: 0; }
+.big { display: grid; gap: 12px; margin: 16px 0; }
+.stat { background: var(--card); border-radius: 20px; box-shadow: var(--s1); padding: 16px 20px; }
+.stat b { display: block; font: 600 2.25rem/1.1 var(--head); color: var(--brand-strong); }
+.stat > span { color: var(--ink-soft); font-size: 1rem; }
+.stat b span { font: inherit; color: inherit; }
+.stat b .to { font-size: 1.25rem; font-weight: 500; padding-inline: 4px; color: var(--ink-soft); }
+.bars { list-style: none; margin: 16px 0; padding: 0; display: grid; gap: 4px; grid-template-columns: 1fr; }
+.bars li { display: grid; grid-template-columns: 2.25rem 1fr 3.25rem; gap: 8px; align-items: center; font-size: 1rem; min-height: 24px; }
+.bars .track { background: var(--unknown-tint); border-radius: 6px; height: 14px; overflow: hidden; }
+.bars .fill { display: block; height: 100%; background: var(--brand-strong); border-radius: 6px; }
+.bars .v { text-align: right; font-variant-numeric: tabular-nums; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px 16px; padding: 0; margin: 0 0 16px; list-style: none; }
+.toc a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (min-width: 900px) { .big { grid-template-columns: repeat(3, 1fr); } .bars { grid-template-columns: 1fr 1fr; gap: 4px 32px; } }
+
+.chartFig { margin: 24px 0; background: var(--card); border-radius: 20px; box-shadow: var(--s1); padding: 16px 20px; }
+.chartFig figcaption { margin-top: 12px; font-size: 1rem; color: var(--ink-soft); }
+.chartGroup + .chartGroup { margin-top: 16px; }
+.chartTitle { margin: 0 0 4px; }
+.chart { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.chart li { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; row-gap: 4px; align-items: baseline; }
+.cLabel { min-width: 0; }
+.cValue { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cTrack { grid-column: 1 / -1; position: relative; background: var(--unknown-tint); border-radius: 6px; height: 14px; overflow: hidden; }
+.cFill { position: absolute; left: 0; top: 0; bottom: 0; background: var(--brand); border-radius: 6px; }
+.cRange { position: absolute; top: 4px; height: 6px; background: var(--ink); border-radius: 3px; box-shadow: 0 0 0 2px var(--card); }
+@media (forced-colors: active) { .cFill { background: Highlight; } .cRange { background: CanvasText; box-shadow: none; } }
+@media (min-width: 900px) { .chart li { grid-template-columns: 13rem 1fr 10rem; align-items: center; } .cLabel { grid-column: 1; grid-row: 1; } .cTrack { grid-column: 2; grid-row: 1; } .cValue { grid-column: 3; grid-row: 1; } }
+
+/* Research page on a wide screen (R3 judges): text column + a sticky contents list on the right. Phones are unchanged. */
+.tocList { list-style: none; padding: 0; margin: 0 0 16px; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.tocList a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (min-width: 1200px) {
+  div.wide { max-width: none; display: grid; grid-template-columns: minmax(0, 46rem) 15rem; column-gap: 56px; row-gap: 0; align-items: start; }
+  div.wide > * { grid-column: 1; }
+  div.wide > .tocList {
+    grid-column: 2; grid-row: 2 / span 400; position: sticky; top: 16px; align-self: start;
+    flex-direction: column; flex-wrap: nowrap; gap: 0; margin: 0; padding: 16px 12px; background: var(--card); border-radius: 16px; box-shadow: var(--s1);
+  }
+}
+
+/* "What this does NOT show": sits right under the headline, so the limits are read with the number. */
+.notShown { background: var(--chemo-tint); border-radius: 20px; padding: 20px; margin: 24px 0; }
+.notShown > :first-child { margin-top: 0; }
+.notShown ul { margin: 0; padding-left: 1.25rem; display: grid; gap: 10px; }
+
+/* Room between a table or a coverage line and whatever comes next. */
+div.tableWrap { margin-bottom: 16px; }
+p.covers { margin-bottom: 20px; }

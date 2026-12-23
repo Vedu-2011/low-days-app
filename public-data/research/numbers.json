@@ -1,0 +1,5003 @@
+{
+ "meta": {
+  "builtFrom": "Dec 18 2026 snapshot (newest CDC week ending 2026-12-12)",
+  "note": "Each entry: value, display (exactly what the page prints), source (file) and where (place in that file). Built by scripts/build-numbers.mjs."
+ },
+ "regimens": [
+  {
+   "id": "default",
+   "label": "Default usual range (app default)",
+   "window": "7-12",
+   "source": "default, not a source"
+  },
+  {
+   "id": "folfox",
+   "label": "FOLFOX (5-FU nadir 9-14)",
+   "window": "9-14",
+   "source": "fluorouracil label: nadir commonly 9-14 days"
+  },
+  {
+   "id": "folfirinox",
+   "label": "FOLFIRINOX (5-FU nadir 9-14)",
+   "window": "9-14",
+   "source": "fluorouracil label: nadir commonly 9-14 days"
+  },
+  {
+   "id": "capox",
+   "label": "CAPOX/XELOX (no nadir in label; default)",
+   "window": "7-12",
+   "source": "default, not a source"
+  },
+  {
+   "id": "capecitabine",
+   "label": "Capecitabine (default)",
+   "window": "7-12",
+   "source": "default, not a source"
+  },
+  {
+   "id": "gemcitabine",
+   "label": "Gemcitabine (default, cycle unknown)",
+   "window": "7-12",
+   "source": "default, not a source"
+  },
+  {
+   "id": "ac",
+   "label": "AC (doxorubicin nadir 10-14)",
+   "window": "10-14",
+   "source": "doxorubicin label: nadir 10-14 days"
+  },
+  {
+   "id": "r-chop",
+   "label": "R-CHOP (doxorubicin nadir 10-14)",
+   "window": "10-14",
+   "source": "doxorubicin label: nadir 10-14 days"
+  },
+  {
+   "id": "tc",
+   "label": "TC (docetaxel median nadir day 7; default 7-12)",
+   "window": "7-12",
+   "source": "docetaxel label: median nadir 7 days (window 7-12 is the default)"
+  },
+  {
+   "id": "carbo-paclitaxel-d11",
+   "label": "Carboplatin+paclitaxel, paclitaxel nadir day 11",
+   "window": "11-11",
+   "source": "paclitaxel label: median nadir 11 days"
+  },
+  {
+   "id": "carbo-paclitaxel-d21",
+   "label": "Carboplatin+paclitaxel, carboplatin nadir day 21",
+   "window": "21-21",
+   "source": "carboplatin label: median nadir day 21"
+  },
+  {
+   "id": "cisplatin-pemetrexed",
+   "label": "Cisplatin+pemetrexed (cisplatin nadir day 18-23)",
+   "window": "18-23",
+   "source": "cisplatin label: nadirs between days 18 to 23"
+  },
+  {
+   "id": "carboplatin-single",
+   "label": "Carboplatin single (median nadir day 21)",
+   "window": "21-21",
+   "source": "carboplatin label: median nadir day 21"
+  }
+ ],
+ "stateOrder": [
+  "LA",
+  "TN",
+  "AR",
+  "IN",
+  "MA",
+  "VT",
+  "AL",
+  "FL",
+  "KS",
+  "MD",
+  "NE",
+  "CT",
+  "IL",
+  "MI",
+  "NH",
+  "NJ",
+  "NM",
+  "NV",
+  "SD",
+  "IA",
+  "ME",
+  "MS",
+  "AK",
+  "CA",
+  "DC",
+  "DE",
+  "HI",
+  "MO",
+  "OK",
+  "WY",
+  "KY",
+  "MN",
+  "NY",
+  "OH",
+  "RI",
+  "WI",
+  "GA",
+  "WV",
+  "GU",
+  "ID",
+  "TX",
+  "CO",
+  "NC",
+  "WA",
+  "MT",
+  "UT",
+  "VA",
+  "VI",
+  "OR",
+  "PA",
+  "AZ",
+  "SC"
+ ],
+ "gapOrder": [
+  "ND",
+  "LA",
+  "MT",
+  "MS",
+  "AR",
+  "FL",
+  "SD",
+  "TN",
+  "OK",
+  "WY"
+ ],
+ "gapPeopleOrder": [
+  "FL",
+  "TX",
+  "GA",
+  "LA",
+  "NC"
+ ],
+ "counts": {
+  "counties": 862,
+  "jurisdictions": 52
+ },
+ "files": [
+  {
+   "name": "COVERAGE-GAPS.md",
+   "bytes": 6309,
+   "rows": null,
+   "dictionaryRows": null,
+   "sha256": "250a8ab34d0079c00826631d9db61512356bd930ac6a722cb2f0fad91665c60a",
+   "description": "Who the wastewater map misses"
+  },
+  {
+   "name": "DATA-DICTIONARY.md",
+   "bytes": 14554,
+   "rows": null,
+   "dictionaryRows": null,
+   "sha256": "a3b2c78f0e18ee36515c68874da62c39b100ab47c9446ef1b84f63a280f012ef",
+   "description": "What every column means"
+  },
+  {
+   "name": "LICENSE-AND-CREDITS.md",
+   "bytes": 2202,
+   "rows": null,
+   "dictionaryRows": null,
+   "sha256": "1e5e175359cb2924bdda1336a14c03a32f2b87df058da482fe4d797d48d4f8b4",
+   "description": "Who made the data and how you may use it"
+  },
+  {
+   "name": "README.md",
+   "bytes": 2637,
+   "rows": null,
+   "dictionaryRows": null,
+   "sha256": "2942f4484eb7b4b8aedbb91c047a360470cf658f96f6eacc50dbd6391944860b",
+   "description": "What is in this folder"
+  },
+  {
+   "name": "REPLICATION.md",
+   "bytes": 6105,
+   "rows": null,
+   "dictionaryRows": null,
+   "sha256": "cd51ae83a08fd0c4ddb2be67f6e68dfcd925b06131e58b6dbf6e3956c206088d",
+   "description": "Three winters and the by-treatment-plan table"
+  },
+  {
+   "name": "VALIDATION.md",
+   "bytes": 5385,
+   "rows": null,
+   "dictionaryRows": null,
+   "sha256": "5fbe10a9cd0657ecf29f9e9008ddfaca5f9d6c042914b75b36f17a99a72338c7",
+   "description": "How the levels and the checks were tested"
+  },
+  {
+   "name": "accuracy_coverage.csv",
+   "bytes": 158,
+   "rows": 1,
+   "dictionaryRows": 1,
+   "sha256": "fe0aabd46acfaaa61d3ca46829926f1fc0a5bf4fb6bc52278364281cbcf86155",
+   "description": "How many counties and people the ‘rest of the state’ test could be graded for"
+  },
+  {
+   "name": "by_regimen.csv",
+   "bytes": 37087,
+   "rows": 276,
+   "dictionaryRows": null,
+   "sha256": "74cb21e5e91ec84f672fa8b1b9136f5aa714ce43c2c56a3841a19b9565453ffa",
+   "description": "The overlap using each treatment plan’s own usual window, three winters"
+  },
+  {
+   "name": "county_week.csv",
+   "bytes": 11579366,
+   "rows": 132938,
+   "dictionaryRows": 132938,
+   "sha256": "98b0836a3b4842c59f9e16d1c29937b3abdc5b20dc3b136addfefbdf7551aafa",
+   "description": "Virus level by county, virus and week"
+  },
+  {
+   "name": "coverage_fallback.csv",
+   "bytes": 975,
+   "rows": 12,
+   "dictionaryRows": null,
+   "sha256": "82f249469ac26e1b5d8bfc0cf696b3087c7cac31fd0fdbd5ee89f29b5e327b9b",
+   "description": "How wrong the ‘rest of the state’ fallback is when a county has no site"
+  },
+  {
+   "name": "coverage_gaps.csv",
+   "bytes": 3300,
+   "rows": 52,
+   "dictionaryRows": 52,
+   "sha256": "9e92e6c06357016bfaf7506c367a5a955232d691a3ca18fc15d14582778f7730",
+   "description": "Who has no wastewater site in their county, by state"
+  },
+  {
+   "name": "cycles.csv",
+   "bytes": 752,
+   "rows": 12,
+   "dictionaryRows": 12,
+   "sha256": "fdf3df6ba29fc56f66ea775c5b413f3be6dd8ee8d09ba6470e251f6ea41100b4",
+   "description": "Four infusions in a row: share of start dates that hit, three winters, with 95% ranges and the can’t-tell share"
+  },
+  {
+   "name": "held_out.csv",
+   "bytes": 1164,
+   "rows": 8,
+   "dictionaryRows": 8,
+   "sha256": "0b730f6533ac94f4deb0db9caf20e576a24ab868002e79369cc5f31e6a8e4a07",
+   "description": "Winters 2023–24 and 2024–25, held out from my choices, against winter 2025–26 in the same places"
+  },
+  {
+   "name": "hospital_tie_by_state.csv",
+   "bytes": 9969,
+   "rows": 588,
+   "dictionaryRows": null,
+   "sha256": "76d3a58597f4291fb920f140fb4f7e908dd59b754edfd4b4c11375b35980fb0f",
+   "description": "The same correlation for every state, by virus and lag"
+  },
+  {
+   "name": "hospital_tie_summary.csv",
+   "bytes": 754,
+   "rows": 12,
+   "dictionaryRows": null,
+   "sha256": "462219b12b1d2eed20536b21cded253b8581c554916d0a2f20f73c4be08e0cd1",
+   "description": "Wastewater against patients in hospital: median state and whole-US correlation, by virus and lag"
+  },
+  {
+   "name": "overlap.csv",
+   "bytes": 1281947,
+   "rows": 28368,
+   "dictionaryRows": 28368,
+   "sha256": "0d687dda18785471c7aad43312ca54a6e7e8c4680dd36a6863ee44e17eedc529",
+   "description": "Did the usual low days touch a High week? By county, schedule and start week"
+  },
+  {
+   "name": "replication.csv",
+   "bytes": 2298,
+   "rows": 45,
+   "dictionaryRows": null,
+   "sha256": "b14a1212b707d952c23676b25af175f299fdef7389f572e769f39dd4290a2433",
+   "description": "The same overlap on three winters, with 95% ranges"
+  },
+  {
+   "name": "sensitivity.csv",
+   "bytes": 9003,
+   "rows": 84,
+   "dictionaryRows": 84,
+   "sha256": "e5dd9260ee4179e17597b6bc4f480bfbb8f3f3d585f183954e91bece721078a8",
+   "description": "The overlap for seven low-count windows, three winters and two kinds of start day, with 95% ranges and the can’t-tell share"
+  },
+  {
+   "name": "state_week.csv",
+   "bytes": 956225,
+   "rows": 9645,
+   "dictionaryRows": 9645,
+   "sha256": "56e506a2a7463b5cb43ecf478c6f00a293c24a07c677965720569be832581d3b",
+   "description": "Virus level by state, virus and week"
+  },
+  {
+   "name": "three_virus.csv",
+   "bytes": 478,
+   "rows": 8,
+   "dictionaryRows": null,
+   "sha256": "73a2853f2df37003e9cabee0ef7bed7f7a4d557e0550c7e44f677e3a19b0ef0b",
+   "description": "One virus at a time: share of start dates that hit, with 95% ranges"
+  },
+  {
+   "name": "numbers.json",
+   "bytes": null,
+   "rows": null,
+   "dictionaryRows": null,
+   "sha256": null,
+   "description": "Every number on the research pages, with the file it came from"
+  }
+ ],
+ "numbers": {
+  "change.covid.hi": {
+   "value": 0.26,
+   "display": "0.26",
+   "source": "FINDINGS.md",
+   "where": "line 25"
+  },
+  "change.covid.lo": {
+   "value": 0.2,
+   "display": "0.2",
+   "source": "FINDINGS.md",
+   "where": "line 25"
+  },
+  "change.flu.hi": {
+   "value": 0.55,
+   "display": "0.55",
+   "source": "FINDINGS.md",
+   "where": "line 25"
+  },
+  "change.flu.lo": {
+   "value": 0.45,
+   "display": "0.45",
+   "source": "FINDINGS.md",
+   "where": "line 25"
+  },
+  "change.rsv.hi": {
+   "value": 0.2,
+   "display": "0.2",
+   "source": "FINDINGS.md",
+   "where": "line 25"
+  },
+  "change.rsv.lo": {
+   "value": 0,
+   "display": "0",
+   "source": "FINDINGS.md",
+   "where": "line 25"
+  },
+  "cov.counties.all": {
+   "value": 3143,
+   "display": "3,143",
+   "source": "coverage_gaps.csv",
+   "where": "US_total.counties"
+  },
+  "cov.counties.site": {
+   "value": 859,
+   "display": "859",
+   "source": "coverage_gaps.csv",
+   "where": "US_total.counties_with_site"
+  },
+  "cov.nd.nosite": {
+   "value": 100,
+   "display": "100%",
+   "source": "COVERAGE-GAPS.md",
+   "where": "line 29"
+  },
+  "cov.nosite.any": {
+   "value": 28.1,
+   "display": "28.1%",
+   "source": "coverage_gaps.csv",
+   "where": "US_total.share_people_no_site_in_county"
+  },
+  "cov.nosite.recent": {
+   "value": 38.4,
+   "display": "38.4%",
+   "source": "coverage_gaps.csv",
+   "where": "US_total.share_people_no_site_recent_3wk"
+  },
+  "cov.nosite.rural": {
+   "value": 58.5,
+   "display": "58.5%",
+   "source": "coverage_gaps.csv",
+   "where": "US_total.share_rural_people_no_site"
+  },
+  "cov.nosite.urban": {
+   "value": 20.5,
+   "display": "20.5%",
+   "source": "coverage_gaps.csv",
+   "where": "US_total.share_urban_people_no_site"
+  },
+  "cov.people": {
+   "value": 331449281,
+   "display": "331,449,281",
+   "source": "coverage_gaps.csv",
+   "where": "US_total.population_2020"
+  },
+  "cov.ratio": {
+   "value": 2.9,
+   "display": "2.9",
+   "source": "coverage_gaps.csv",
+   "where": "rural share ÷ urban share, from the two rows above"
+  },
+  "cov.zip.all": {
+   "value": 33642,
+   "display": "33,642",
+   "source": "COVERAGE-GAPS.md",
+   "where": "line 31"
+  },
+  "cov.zip.n": {
+   "value": 17423,
+   "display": "17,423",
+   "source": "COVERAGE-GAPS.md",
+   "where": "line 31"
+  },
+  "cov.zip.share": {
+   "value": 51.8,
+   "display": "51.8%",
+   "source": "COVERAGE-GAPS.md",
+   "where": "line 31"
+  },
+  "cut.COVID.high": {
+   "value": 7.9,
+   "display": "7.9",
+   "source": "METHOD-NOTES.md",
+   "where": "cutoff table, COVID-19: High is above this"
+  },
+  "cut.COVID.vhigh": {
+   "value": 11.6,
+   "display": "11.6",
+   "source": "METHOD-NOTES.md",
+   "where": "cutoff table, COVID-19: Very High is above this"
+  },
+  "cut.FluA.high": {
+   "value": 10.2,
+   "display": "10.2",
+   "source": "METHOD-NOTES.md",
+   "where": "cutoff table, Influenza A: High is above this"
+  },
+  "cut.FluA.vhigh": {
+   "value": 15.6,
+   "display": "15.6",
+   "source": "METHOD-NOTES.md",
+   "where": "cutoff table, Influenza A: Very High is above this"
+  },
+  "cut.RSV.high": {
+   "value": 5.4,
+   "display": "5.4",
+   "source": "METHOD-NOTES.md",
+   "where": "cutoff table, RSV: High is above this"
+  },
+  "cut.RSV.vhigh": {
+   "value": 8.1,
+   "display": "8.1",
+   "source": "METHOD-NOTES.md",
+   "where": "cutoff table, RSV: Very High is above this"
+  },
+  "cyc.2023-24.county.q14x4": {
+   "value": 92,
+   "display": "92%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, county"
+  },
+  "cyc.2023-24.county.q14x4.ct": {
+   "value": 7.1,
+   "display": "7.1%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, county, share_cant_tell"
+  },
+  "cyc.2023-24.county.q14x4.hi": {
+   "value": 96,
+   "display": "96%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, county"
+  },
+  "cyc.2023-24.county.q14x4.lo": {
+   "value": 87,
+   "display": "87",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, county"
+  },
+  "cyc.2023-24.county.q21x4": {
+   "value": 91,
+   "display": "91%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, county"
+  },
+  "cyc.2023-24.county.q21x4.ct": {
+   "value": 7.9,
+   "display": "7.9%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, county, share_cant_tell"
+  },
+  "cyc.2023-24.county.q21x4.hi": {
+   "value": 96,
+   "display": "96%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, county"
+  },
+  "cyc.2023-24.county.q21x4.lo": {
+   "value": 85,
+   "display": "85",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, county"
+  },
+  "cyc.2023-24.state.q14x4": {
+   "value": 94,
+   "display": "94%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, state"
+  },
+  "cyc.2023-24.state.q14x4.ct": {
+   "value": 0.9,
+   "display": "0.9%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, state, share_cant_tell"
+  },
+  "cyc.2023-24.state.q14x4.hi": {
+   "value": 97,
+   "display": "97%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, state"
+  },
+  "cyc.2023-24.state.q14x4.lo": {
+   "value": 91,
+   "display": "91",
+   "source": "cycles.csv",
+   "where": "q14x4, 2023-24, state"
+  },
+  "cyc.2023-24.state.q21x4": {
+   "value": 94,
+   "display": "94%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, state"
+  },
+  "cyc.2023-24.state.q21x4.ct": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, state, share_cant_tell"
+  },
+  "cyc.2023-24.state.q21x4.hi": {
+   "value": 97,
+   "display": "97%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, state"
+  },
+  "cyc.2023-24.state.q21x4.lo": {
+   "value": 91,
+   "display": "91",
+   "source": "cycles.csv",
+   "where": "q21x4, 2023-24, state"
+  },
+  "cyc.2024-25.county.q14x4": {
+   "value": 93,
+   "display": "93%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, county"
+  },
+  "cyc.2024-25.county.q14x4.ct": {
+   "value": 6.6,
+   "display": "6.6%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, county, share_cant_tell"
+  },
+  "cyc.2024-25.county.q14x4.hi": {
+   "value": 98,
+   "display": "98%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, county"
+  },
+  "cyc.2024-25.county.q14x4.lo": {
+   "value": 83,
+   "display": "83",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, county"
+  },
+  "cyc.2024-25.county.q21x4": {
+   "value": 93,
+   "display": "93%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, county"
+  },
+  "cyc.2024-25.county.q21x4.ct": {
+   "value": 6.3,
+   "display": "6.3%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, county, share_cant_tell"
+  },
+  "cyc.2024-25.county.q21x4.hi": {
+   "value": 99,
+   "display": "99%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, county"
+  },
+  "cyc.2024-25.county.q21x4.lo": {
+   "value": 84,
+   "display": "84",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, county"
+  },
+  "cyc.2024-25.state.q14x4": {
+   "value": 98,
+   "display": "98%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, state"
+  },
+  "cyc.2024-25.state.q14x4.ct": {
+   "value": 0.4,
+   "display": "0.4%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, state, share_cant_tell"
+  },
+  "cyc.2024-25.state.q14x4.hi": {
+   "value": 99,
+   "display": "99%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, state"
+  },
+  "cyc.2024-25.state.q14x4.lo": {
+   "value": 96,
+   "display": "96",
+   "source": "cycles.csv",
+   "where": "q14x4, 2024-25, state"
+  },
+  "cyc.2024-25.state.q21x4": {
+   "value": 98,
+   "display": "98%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, state"
+  },
+  "cyc.2024-25.state.q21x4.ct": {
+   "value": 0,
+   "display": "0.0%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, state, share_cant_tell"
+  },
+  "cyc.2024-25.state.q21x4.hi": {
+   "value": 99,
+   "display": "99%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, state"
+  },
+  "cyc.2024-25.state.q21x4.lo": {
+   "value": 96,
+   "display": "96",
+   "source": "cycles.csv",
+   "where": "q21x4, 2024-25, state"
+  },
+  "cyc.2025-26.county.q14x4": {
+   "value": 91,
+   "display": "91%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, county"
+  },
+  "cyc.2025-26.county.q14x4.ct": {
+   "value": 6.8,
+   "display": "6.8%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, county, share_cant_tell"
+  },
+  "cyc.2025-26.county.q14x4.hi": {
+   "value": 95,
+   "display": "95%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, county"
+  },
+  "cyc.2025-26.county.q14x4.lo": {
+   "value": 84,
+   "display": "84",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, county"
+  },
+  "cyc.2025-26.county.q21x4": {
+   "value": 90,
+   "display": "90%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, county"
+  },
+  "cyc.2025-26.county.q21x4.ct": {
+   "value": 6.9,
+   "display": "6.9%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, county, share_cant_tell"
+  },
+  "cyc.2025-26.county.q21x4.hi": {
+   "value": 95,
+   "display": "95%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, county"
+  },
+  "cyc.2025-26.county.q21x4.lo": {
+   "value": 84,
+   "display": "84",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, county"
+  },
+  "cyc.2025-26.state.q14x4": {
+   "value": 84,
+   "display": "84%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, state"
+  },
+  "cyc.2025-26.state.q14x4.ct": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, state, share_cant_tell"
+  },
+  "cyc.2025-26.state.q14x4.hi": {
+   "value": 90,
+   "display": "90%",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, state"
+  },
+  "cyc.2025-26.state.q14x4.lo": {
+   "value": 77,
+   "display": "77",
+   "source": "cycles.csv",
+   "where": "q14x4, 2025-26, state"
+  },
+  "cyc.2025-26.state.q21x4": {
+   "value": 86,
+   "display": "86%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, state"
+  },
+  "cyc.2025-26.state.q21x4.ct": {
+   "value": 1,
+   "display": "1.0%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, state, share_cant_tell"
+  },
+  "cyc.2025-26.state.q21x4.hi": {
+   "value": 91,
+   "display": "91%",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, state"
+  },
+  "cyc.2025-26.state.q21x4.lo": {
+   "value": 79,
+   "display": "79",
+   "source": "cycles.csv",
+   "where": "q21x4, 2025-26, state"
+  },
+  "cyc.ct.county.hi": {
+   "value": 7.9,
+   "display": "7.9%",
+   "source": "cycles.csv",
+   "where": "county, all winters and cycle lengths, share_cant_tell: highest"
+  },
+  "cyc.ct.county.lo": {
+   "value": 6.3,
+   "display": "6.3",
+   "source": "cycles.csv",
+   "where": "county, all winters and cycle lengths, share_cant_tell: lowest"
+  },
+  "cyc.ct.state.hi": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "cycles.csv",
+   "where": "state, all winters and cycle lengths, share_cant_tell: highest"
+  },
+  "cyc.ct.state.lo": {
+   "value": 0,
+   "display": "0.0",
+   "source": "cycles.csv",
+   "where": "state, all winters and cycle lengths, share_cant_tell: lowest"
+  },
+  "data.counties": {
+   "value": 862,
+   "display": "862",
+   "source": "DATA-DICTIONARY.md",
+   "where": "county_week.csv heading"
+  },
+  "data.county.rows": {
+   "value": 132938,
+   "display": "132,938",
+   "source": "DATA-DICTIONARY.md",
+   "where": "county_week.csv heading (checked against the file)"
+  },
+  "data.jurisdictions": {
+   "value": 52,
+   "display": "52",
+   "source": "DATA-DICTIONARY.md",
+   "where": "state_week.csv heading"
+  },
+  "data.overlap.rows": {
+   "value": 28368,
+   "display": "28,368",
+   "source": "DATA-DICTIONARY.md",
+   "where": "overlap.csv heading (checked against the file)"
+  },
+  "data.state.rows": {
+   "value": 9645,
+   "display": "9,645",
+   "source": "DATA-DICTIONARY.md",
+   "where": "state_week.csv heading (checked against the file)"
+  },
+  "fb.nation.false": {
+   "value": 0.9,
+   "display": "0.9%",
+   "source": "coverage_fallback.csv",
+   "where": "all/nation_others/ALL"
+  },
+  "fb.nation.missed": {
+   "value": 92.5,
+   "display": "92.5%",
+   "source": "coverage_fallback.csv",
+   "where": "all/nation_others/ALL"
+  },
+  "fb.nation.same": {
+   "value": 60.6,
+   "display": "60.6%",
+   "source": "coverage_fallback.csv",
+   "where": "all/nation_others/ALL"
+  },
+  "fb.nation.truth": {
+   "value": 12.8,
+   "display": "12.8%",
+   "source": "coverage_fallback.csv",
+   "where": "all/nation_others/ALL"
+  },
+  "fb.nation.weeks": {
+   "value": 130680,
+   "display": "130,680",
+   "source": "coverage_fallback.csv",
+   "where": "all/nation_others/ALL"
+  },
+  "fb.nation.within1": {
+   "value": 83.2,
+   "display": "83.2%",
+   "source": "coverage_fallback.csv",
+   "where": "all/nation_others/ALL"
+  },
+  "fb.state.COVID.missed": {
+   "value": 50.7,
+   "display": "50.7%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/COVID"
+  },
+  "fb.state.COVID.same": {
+   "value": 55.6,
+   "display": "55.6%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/COVID"
+  },
+  "fb.state.FluA.missed": {
+   "value": 69,
+   "display": "69.0%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/FluA"
+  },
+  "fb.state.FluA.same": {
+   "value": 77.4,
+   "display": "77.4%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/FluA"
+  },
+  "fb.state.RSV.missed": {
+   "value": 61.9,
+   "display": "61.9%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/RSV"
+  },
+  "fb.state.RSV.same": {
+   "value": 72.5,
+   "display": "72.5%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/RSV"
+  },
+  "fb.state.counties": {
+   "value": 857,
+   "display": "857",
+   "source": "accuracy_coverage.csv",
+   "where": "state_stand_in, counties_graded"
+  },
+  "fb.state.false": {
+   "value": 3.6,
+   "display": "3.6%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/ALL"
+  },
+  "fb.state.missed": {
+   "value": 57.3,
+   "display": "57.3%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/ALL"
+  },
+  "fb.state.people": {
+   "value": 72,
+   "display": "72%",
+   "source": "accuracy_coverage.csv",
+   "where": "state_stand_in, share_people_in_graded_counties"
+  },
+  "fb.state.rural.missed": {
+   "value": 65.9,
+   "display": "65.9%",
+   "source": "coverage_fallback.csv",
+   "where": "mostly_rural/state_others/ALL"
+  },
+  "fb.state.rural.same": {
+   "value": 68.4,
+   "display": "68.4%",
+   "source": "coverage_fallback.csv",
+   "where": "mostly_rural/state_others/ALL"
+  },
+  "fb.state.same": {
+   "value": 68,
+   "display": "68.0%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/ALL"
+  },
+  "fb.state.truth": {
+   "value": 12.8,
+   "display": "12.8%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/ALL"
+  },
+  "fb.state.ungraded": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "accuracy_coverage.csv",
+   "where": "state_stand_in, 1 - county_weeks_graded / county_weeks_with_reading"
+  },
+  "fb.state.urban.missed": {
+   "value": 54.6,
+   "display": "54.6%",
+   "source": "coverage_fallback.csv",
+   "where": "mostly_urban/state_others/ALL"
+  },
+  "fb.state.urban.same": {
+   "value": 67.8,
+   "display": "67.8%",
+   "source": "coverage_fallback.csv",
+   "where": "mostly_urban/state_others/ALL"
+  },
+  "fb.state.weeks": {
+   "value": 129223,
+   "display": "129,223",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/ALL"
+  },
+  "fb.state.within1": {
+   "value": 88.2,
+   "display": "88.2%",
+   "source": "coverage_fallback.csv",
+   "where": "all/state_others/ALL"
+  },
+  "fresh.days": {
+   "value": 7,
+   "display": "7",
+   "source": "FINDINGS.md",
+   "where": "line 31"
+  },
+  "fresh.old.hi": {
+   "value": 14,
+   "display": "14",
+   "source": "FINDINGS.md",
+   "where": "line 31"
+  },
+  "fresh.old.lo": {
+   "value": 8,
+   "display": "8",
+   "source": "FINDINGS.md",
+   "where": "line 31"
+  },
+  "gap.people.FL": {
+   "value": 13.4,
+   "display": "13.4 million",
+   "source": "coverage_gaps.csv",
+   "where": "FL.population_2020 × share_people_no_site_in_county"
+  },
+  "gap.people.GA": {
+   "value": 5,
+   "display": "5.0 million",
+   "source": "coverage_gaps.csv",
+   "where": "GA.population_2020 × share_people_no_site_in_county"
+  },
+  "gap.people.LA": {
+   "value": 4.3,
+   "display": "4.3 million",
+   "source": "coverage_gaps.csv",
+   "where": "LA.population_2020 × share_people_no_site_in_county"
+  },
+  "gap.people.NC": {
+   "value": 4.2,
+   "display": "4.2 million",
+   "source": "coverage_gaps.csv",
+   "where": "NC.population_2020 × share_people_no_site_in_county"
+  },
+  "gap.people.TX": {
+   "value": 11.1,
+   "display": "11.1 million",
+   "source": "coverage_gaps.csv",
+   "where": "TX.population_2020 × share_people_no_site_in_county"
+  },
+  "gap.share.AR": {
+   "value": 71,
+   "display": "71%",
+   "source": "coverage_gaps.csv",
+   "where": "AR.share_people_no_site_in_county"
+  },
+  "gap.share.FL": {
+   "value": 62,
+   "display": "62%",
+   "source": "coverage_gaps.csv",
+   "where": "FL.share_people_no_site_in_county"
+  },
+  "gap.share.GA": {
+   "value": 47,
+   "display": "47%",
+   "source": "coverage_gaps.csv",
+   "where": "GA.share_people_no_site_in_county"
+  },
+  "gap.share.LA": {
+   "value": 92,
+   "display": "92%",
+   "source": "coverage_gaps.csv",
+   "where": "LA.share_people_no_site_in_county"
+  },
+  "gap.share.MS": {
+   "value": 79,
+   "display": "79%",
+   "source": "coverage_gaps.csv",
+   "where": "MS.share_people_no_site_in_county"
+  },
+  "gap.share.MT": {
+   "value": 85,
+   "display": "85%",
+   "source": "coverage_gaps.csv",
+   "where": "MT.share_people_no_site_in_county"
+  },
+  "gap.share.NC": {
+   "value": 40,
+   "display": "40%",
+   "source": "coverage_gaps.csv",
+   "where": "NC.share_people_no_site_in_county"
+  },
+  "gap.share.ND": {
+   "value": 100,
+   "display": "100%",
+   "source": "coverage_gaps.csv",
+   "where": "ND.share_people_no_site_in_county"
+  },
+  "gap.share.OK": {
+   "value": 57,
+   "display": "57%",
+   "source": "coverage_gaps.csv",
+   "where": "OK.share_people_no_site_in_county"
+  },
+  "gap.share.SD": {
+   "value": 62,
+   "display": "62%",
+   "source": "coverage_gaps.csv",
+   "where": "SD.share_people_no_site_in_county"
+  },
+  "gap.share.TN": {
+   "value": 60,
+   "display": "60%",
+   "source": "coverage_gaps.csv",
+   "where": "TN.share_people_no_site_in_county"
+  },
+  "gap.share.TX": {
+   "value": 38,
+   "display": "38%",
+   "source": "coverage_gaps.csv",
+   "where": "TX.share_people_no_site_in_county"
+  },
+  "gap.share.WY": {
+   "value": 57,
+   "display": "57%",
+   "source": "coverage_gaps.csv",
+   "where": "WY.share_people_no_site_in_county"
+  },
+  "h3.county.COVID": {
+   "value": 38,
+   "display": "38%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county COVID"
+  },
+  "h3.county.COVID.hi": {
+   "value": 40,
+   "display": "40%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county COVID"
+  },
+  "h3.county.COVID.lo": {
+   "value": 36,
+   "display": "36",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county COVID"
+  },
+  "h3.county.COVID.units": {
+   "value": 784,
+   "display": "784",
+   "source": "three_virus.csv",
+   "where": "county COVID"
+  },
+  "h3.county.COVID.zero": {
+   "value": 145,
+   "display": "145",
+   "source": "three_virus.csv",
+   "where": "county COVID"
+  },
+  "h3.county.RSV": {
+   "value": 36,
+   "display": "36%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county RSV"
+  },
+  "h3.county.RSV.hi": {
+   "value": 37,
+   "display": "37%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county RSV"
+  },
+  "h3.county.RSV.lo": {
+   "value": 34,
+   "display": "34",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county RSV"
+  },
+  "h3.county.RSV.units": {
+   "value": 702,
+   "display": "702",
+   "source": "three_virus.csv",
+   "where": "county RSV"
+  },
+  "h3.county.RSV.zero": {
+   "value": 84,
+   "display": "84",
+   "source": "three_virus.csv",
+   "where": "county RSV"
+  },
+  "h3.county.any3": {
+   "value": 60,
+   "display": "60%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county any of COVID+FluA+RSV"
+  },
+  "h3.county.any3.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county any of COVID+FluA+RSV"
+  },
+  "h3.county.any3.lo": {
+   "value": 58,
+   "display": "58",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county any of COVID+FluA+RSV"
+  },
+  "h3.county.any3.units": {
+   "value": 788,
+   "display": "788",
+   "source": "three_virus.csv",
+   "where": "county any of COVID+FluA+RSV"
+  },
+  "h3.county.any3.zero": {
+   "value": 18,
+   "display": "18",
+   "source": "three_virus.csv",
+   "where": "county any of COVID+FluA+RSV"
+  },
+  "h3.county.covrsv": {
+   "value": 55,
+   "display": "55%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county any of COVID+RSV"
+  },
+  "h3.county.covrsv.hi": {
+   "value": 57,
+   "display": "57%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county any of COVID+RSV"
+  },
+  "h3.county.covrsv.lo": {
+   "value": 54,
+   "display": "54",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "county any of COVID+RSV"
+  },
+  "h3.county.covrsv.units": {
+   "value": 784,
+   "display": "784",
+   "source": "three_virus.csv",
+   "where": "county any of COVID+RSV"
+  },
+  "h3.county.covrsv.zero": {
+   "value": 27,
+   "display": "27",
+   "source": "three_virus.csv",
+   "where": "county any of COVID+RSV"
+  },
+  "h3.state.COVID": {
+   "value": 29,
+   "display": "29%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state COVID"
+  },
+  "h3.state.COVID.hi": {
+   "value": 36,
+   "display": "36%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state COVID"
+  },
+  "h3.state.COVID.lo": {
+   "value": 21,
+   "display": "21",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state COVID"
+  },
+  "h3.state.COVID.units": {
+   "value": 52,
+   "display": "52",
+   "source": "three_virus.csv",
+   "where": "state COVID"
+  },
+  "h3.state.COVID.zero": {
+   "value": 19,
+   "display": "19",
+   "source": "three_virus.csv",
+   "where": "state COVID"
+  },
+  "h3.state.RSV": {
+   "value": 34,
+   "display": "34%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state RSV"
+  },
+  "h3.state.RSV.hi": {
+   "value": 41,
+   "display": "41%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state RSV"
+  },
+  "h3.state.RSV.lo": {
+   "value": 27,
+   "display": "27",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state RSV"
+  },
+  "h3.state.RSV.units": {
+   "value": 52,
+   "display": "52",
+   "source": "three_virus.csv",
+   "where": "state RSV"
+  },
+  "h3.state.RSV.zero": {
+   "value": 12,
+   "display": "12",
+   "source": "three_virus.csv",
+   "where": "state RSV"
+  },
+  "h3.state.any3": {
+   "value": 54,
+   "display": "54%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state any of COVID+FluA+RSV"
+  },
+  "h3.state.any3.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state any of COVID+FluA+RSV"
+  },
+  "h3.state.any3.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state any of COVID+FluA+RSV"
+  },
+  "h3.state.any3.units": {
+   "value": 52,
+   "display": "52",
+   "source": "three_virus.csv",
+   "where": "state any of COVID+FluA+RSV"
+  },
+  "h3.state.any3.zero": {
+   "value": 2,
+   "display": "2",
+   "source": "three_virus.csv",
+   "where": "state any of COVID+FluA+RSV"
+  },
+  "h3.state.covrsv": {
+   "value": 51,
+   "display": "51%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state any of COVID+RSV"
+  },
+  "h3.state.covrsv.hi": {
+   "value": 58,
+   "display": "58%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state any of COVID+RSV"
+  },
+  "h3.state.covrsv.lo": {
+   "value": 43,
+   "display": "43",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "state any of COVID+RSV"
+  },
+  "h3.state.covrsv.units": {
+   "value": 52,
+   "display": "52",
+   "source": "three_virus.csv",
+   "where": "state any of COVID+RSV"
+  },
+  "h3.state.covrsv.zero": {
+   "value": 5,
+   "display": "5",
+   "source": "three_virus.csv",
+   "where": "state any of COVID+RSV"
+  },
+  "head.county.n": {
+   "value": 788,
+   "display": "788",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.county.unweighted": {
+   "value": 60,
+   "display": "60%",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.county.unweighted.hi": {
+   "value": 66,
+   "display": "66%",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.county.unweighted.lo": {
+   "value": 54,
+   "display": "54",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.county.weighted": {
+   "value": 63,
+   "display": "63%",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.county.weighted.hi": {
+   "value": 68,
+   "display": "68%",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.county.weighted.lo": {
+   "value": 56,
+   "display": "56",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.county.weighted.n": {
+   "value": 781,
+   "display": "781",
+   "source": "FINDINGS.md",
+   "where": "line 9"
+  },
+  "head.course4.q14.county": {
+   "value": 92,
+   "display": "92%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q14.county.hi": {
+   "value": 96,
+   "display": "96%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q14.county.lo": {
+   "value": 87,
+   "display": "87",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q14.state": {
+   "value": 83,
+   "display": "83%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q14.state.hi": {
+   "value": 90,
+   "display": "90%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q14.state.lo": {
+   "value": 75,
+   "display": "75",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q21.county": {
+   "value": 92,
+   "display": "92%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q21.county.hi": {
+   "value": 96,
+   "display": "96%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q21.county.lo": {
+   "value": 86,
+   "display": "86",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q21.state": {
+   "value": 85,
+   "display": "85%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q21.state.hi": {
+   "value": 92,
+   "display": "92%",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.course4.q21.state.lo": {
+   "value": 77,
+   "display": "77",
+   "source": "FINDINGS.md",
+   "where": "line 10"
+  },
+  "head.state.n": {
+   "value": 52,
+   "display": "52",
+   "source": "FINDINGS.md",
+   "where": "line 8"
+  },
+  "head.state.unweighted": {
+   "value": 54,
+   "display": "54%",
+   "source": "FINDINGS.md",
+   "where": "line 8"
+  },
+  "head.state.unweighted.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "FINDINGS.md",
+   "where": "line 8"
+  },
+  "head.state.unweighted.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "FINDINGS.md",
+   "where": "line 8"
+  },
+  "head.state.weighted": {
+   "value": 53,
+   "display": "53%",
+   "source": "FINDINGS.md",
+   "where": "line 8"
+  },
+  "head.state.weighted.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "FINDINGS.md",
+   "where": "line 8"
+  },
+  "head.state.weighted.lo": {
+   "value": 45,
+   "display": "45",
+   "source": "FINDINGS.md",
+   "where": "line 8"
+  },
+  "head.virus.COVID": {
+   "value": 29,
+   "display": "29%",
+   "source": "FINDINGS.md",
+   "where": "line 11"
+  },
+  "head.virus.FluA": {
+   "value": 18,
+   "display": "18%",
+   "source": "FINDINGS.md",
+   "where": "line 11"
+  },
+  "head.virus.RSV": {
+   "value": 34,
+   "display": "34%",
+   "source": "FINDINGS.md",
+   "where": "line 11"
+  },
+  "held.2023-24.county.diff": {
+   "value": 22,
+   "display": "22",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2023-24.county.diff.hi": {
+   "value": 33,
+   "display": "33",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2023-24.county.diff.lo": {
+   "value": 11,
+   "display": "11",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2023-24.county.n": {
+   "value": 651,
+   "display": "651",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2023-24.county.new": {
+   "value": 60,
+   "display": "60%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, 2025-26"
+  },
+  "held.2023-24.county.new.ct": {
+   "value": 15.7,
+   "display": "15.7%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, new winter, can't tell"
+  },
+  "held.2023-24.county.new.hi": {
+   "value": 66,
+   "display": "66%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, 2025-26"
+  },
+  "held.2023-24.county.new.lo": {
+   "value": 52,
+   "display": "52",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, 2025-26"
+  },
+  "held.2023-24.county.old": {
+   "value": 82,
+   "display": "82%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, older winter"
+  },
+  "held.2023-24.county.old.ct": {
+   "value": 15.1,
+   "display": "15.1%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, old winter, can't tell"
+  },
+  "held.2023-24.county.old.hi": {
+   "value": 89,
+   "display": "89%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, older winter"
+  },
+  "held.2023-24.county.old.lo": {
+   "value": 73,
+   "display": "73",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, older winter"
+  },
+  "held.2023-24.county.people": {
+   "value": 61,
+   "display": "61%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, county, saturdays, places in both winters, share_people_in_places"
+  },
+  "held.2023-24.state.diff": {
+   "value": 36,
+   "display": "36",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2023-24.state.diff.hi": {
+   "value": 42,
+   "display": "42",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2023-24.state.diff.lo": {
+   "value": 29,
+   "display": "29",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2023-24.state.n": {
+   "value": 50,
+   "display": "50",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2023-24.state.new": {
+   "value": 55,
+   "display": "55%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, 2025-26"
+  },
+  "held.2023-24.state.new.ct": {
+   "value": 0,
+   "display": "0.0%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, new winter, can't tell"
+  },
+  "held.2023-24.state.new.hi": {
+   "value": 62,
+   "display": "62%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, 2025-26"
+  },
+  "held.2023-24.state.new.lo": {
+   "value": 49,
+   "display": "49",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, 2025-26"
+  },
+  "held.2023-24.state.old": {
+   "value": 91,
+   "display": "91%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, older winter"
+  },
+  "held.2023-24.state.old.ct": {
+   "value": 2.1,
+   "display": "2.1%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, old winter, can't tell"
+  },
+  "held.2023-24.state.old.hi": {
+   "value": 94,
+   "display": "94%",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, older winter"
+  },
+  "held.2023-24.state.old.lo": {
+   "value": 87,
+   "display": "87",
+   "source": "held_out.csv",
+   "where": "2023-24 against 2025-26, state, saturdays, places in both winters, older winter"
+  },
+  "held.2024-25.county.diff": {
+   "value": 17,
+   "display": "17",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2024-25.county.diff.hi": {
+   "value": 29,
+   "display": "29",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2024-25.county.diff.lo": {
+   "value": 4,
+   "display": "4",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2024-25.county.n": {
+   "value": 738,
+   "display": "738",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters"
+  },
+  "held.2024-25.county.new": {
+   "value": 60,
+   "display": "60%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, 2025-26"
+  },
+  "held.2024-25.county.new.ct": {
+   "value": 15.5,
+   "display": "15.5%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, new winter, can't tell"
+  },
+  "held.2024-25.county.new.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, 2025-26"
+  },
+  "held.2024-25.county.new.lo": {
+   "value": 53,
+   "display": "53",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, 2025-26"
+  },
+  "held.2024-25.county.old": {
+   "value": 76,
+   "display": "76%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, older winter"
+  },
+  "held.2024-25.county.old.ct": {
+   "value": 13.7,
+   "display": "13.7%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, old winter, can't tell"
+  },
+  "held.2024-25.county.old.hi": {
+   "value": 84,
+   "display": "84%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, older winter"
+  },
+  "held.2024-25.county.old.lo": {
+   "value": 66,
+   "display": "66",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, older winter"
+  },
+  "held.2024-25.county.people": {
+   "value": 67,
+   "display": "67%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, county, saturdays, places in both winters, share_people_in_places"
+  },
+  "held.2024-25.state.diff": {
+   "value": 26,
+   "display": "26",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2024-25.state.diff.hi": {
+   "value": 35,
+   "display": "35",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2024-25.state.diff.lo": {
+   "value": 18,
+   "display": "18",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2024-25.state.n": {
+   "value": 51,
+   "display": "51",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters"
+  },
+  "held.2024-25.state.new": {
+   "value": 55,
+   "display": "55%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, 2025-26"
+  },
+  "held.2024-25.state.new.ct": {
+   "value": 0,
+   "display": "0.0%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, new winter, can't tell"
+  },
+  "held.2024-25.state.new.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, 2025-26"
+  },
+  "held.2024-25.state.new.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, 2025-26"
+  },
+  "held.2024-25.state.old": {
+   "value": 81,
+   "display": "81%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, older winter"
+  },
+  "held.2024-25.state.old.ct": {
+   "value": 1.5,
+   "display": "1.5%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, old winter, can't tell"
+  },
+  "held.2024-25.state.old.hi": {
+   "value": 86,
+   "display": "86%",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, older winter"
+  },
+  "held.2024-25.state.old.lo": {
+   "value": 76,
+   "display": "76",
+   "source": "held_out.csv",
+   "where": "2024-25 against 2025-26, state, saturdays, places in both winters, older winter"
+  },
+  "hosp.COVID.l0": {
+   "value": 0.74,
+   "display": "0.74",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0"
+  },
+  "hosp.COVID.l0.hi": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0"
+  },
+  "hosp.COVID.l0.lo": {
+   "value": 0.69,
+   "display": "0.69",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0"
+  },
+  "hosp.COVID.l0.us": {
+   "value": 0.88,
+   "display": "0.88",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0, whole-US columns"
+  },
+  "hosp.COVID.l0.us.hi": {
+   "value": 0.94,
+   "display": "0.94",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0, whole-US columns"
+  },
+  "hosp.COVID.l0.us.lo": {
+   "value": 0.7,
+   "display": "0.70",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0, whole-US columns"
+  },
+  "hosp.COVID.l0.us.weeks": {
+   "value": 62,
+   "display": "62",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0, whole-US columns"
+  },
+  "hosp.COVID.l1": {
+   "value": 0.79,
+   "display": "0.79",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 1"
+  },
+  "hosp.COVID.l1.hi": {
+   "value": 0.81,
+   "display": "0.81",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 1"
+  },
+  "hosp.COVID.l1.lo": {
+   "value": 0.74,
+   "display": "0.74",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 1"
+  },
+  "hosp.COVID.l1.us": {
+   "value": 0.93,
+   "display": "0.93",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 1, whole-US columns"
+  },
+  "hosp.COVID.l1.us.hi": {
+   "value": 0.97,
+   "display": "0.97",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 1, whole-US columns"
+  },
+  "hosp.COVID.l1.us.lo": {
+   "value": 0.81,
+   "display": "0.81",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 1, whole-US columns"
+  },
+  "hosp.COVID.l1.us.weeks": {
+   "value": 62,
+   "display": "62",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 1, whole-US columns"
+  },
+  "hosp.COVID.l2": {
+   "value": 0.8,
+   "display": "0.80",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 2"
+  },
+  "hosp.COVID.l2.hi": {
+   "value": 0.83,
+   "display": "0.83",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 2"
+  },
+  "hosp.COVID.l2.lo": {
+   "value": 0.76,
+   "display": "0.76",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 2"
+  },
+  "hosp.COVID.l2.us": {
+   "value": 0.96,
+   "display": "0.96",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 2, whole-US columns"
+  },
+  "hosp.COVID.l2.us.hi": {
+   "value": 0.98,
+   "display": "0.98",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 2, whole-US columns"
+  },
+  "hosp.COVID.l2.us.lo": {
+   "value": 0.87,
+   "display": "0.87",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 2, whole-US columns"
+  },
+  "hosp.COVID.l2.us.weeks": {
+   "value": 61,
+   "display": "61",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 2, whole-US columns"
+  },
+  "hosp.COVID.l3": {
+   "value": 0.76,
+   "display": "0.76",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 3"
+  },
+  "hosp.COVID.l3.hi": {
+   "value": 0.82,
+   "display": "0.82",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 3"
+  },
+  "hosp.COVID.l3.lo": {
+   "value": 0.73,
+   "display": "0.73",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 3"
+  },
+  "hosp.COVID.l3.us": {
+   "value": 0.93,
+   "display": "0.93",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 3, whole-US columns"
+  },
+  "hosp.COVID.l3.us.hi": {
+   "value": 0.98,
+   "display": "0.98",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 3, whole-US columns"
+  },
+  "hosp.COVID.l3.us.lo": {
+   "value": 0.79,
+   "display": "0.79",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 3, whole-US columns"
+  },
+  "hosp.COVID.l3.us.weeks": {
+   "value": 60,
+   "display": "60",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 3, whole-US columns"
+  },
+  "hosp.COVID.stateRange.hi": {
+   "value": 0.91,
+   "display": "0.91",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 42"
+  },
+  "hosp.COVID.stateRange.lo": {
+   "value": 0.08,
+   "display": "0.08",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 42"
+  },
+  "hosp.COVID.states": {
+   "value": 51,
+   "display": "51",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row COVID-19, lag 0"
+  },
+  "hosp.FluA.l0": {
+   "value": 0.73,
+   "display": "0.73",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0"
+  },
+  "hosp.FluA.l0.hi": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0"
+  },
+  "hosp.FluA.l0.lo": {
+   "value": 0.69,
+   "display": "0.69",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0"
+  },
+  "hosp.FluA.l0.us": {
+   "value": 0.8,
+   "display": "0.80",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0, whole-US columns"
+  },
+  "hosp.FluA.l0.us.hi": {
+   "value": 0.92,
+   "display": "0.92",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0, whole-US columns"
+  },
+  "hosp.FluA.l0.us.lo": {
+   "value": 0.5,
+   "display": "0.50",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0, whole-US columns"
+  },
+  "hosp.FluA.l0.us.weeks": {
+   "value": 62,
+   "display": "62",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0, whole-US columns"
+  },
+  "hosp.FluA.l1": {
+   "value": 0.75,
+   "display": "0.75",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 1"
+  },
+  "hosp.FluA.l1.hi": {
+   "value": 0.8,
+   "display": "0.80",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 1"
+  },
+  "hosp.FluA.l1.lo": {
+   "value": 0.71,
+   "display": "0.71",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 1"
+  },
+  "hosp.FluA.l1.us": {
+   "value": 0.81,
+   "display": "0.81",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 1, whole-US columns"
+  },
+  "hosp.FluA.l1.us.hi": {
+   "value": 0.93,
+   "display": "0.93",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 1, whole-US columns"
+  },
+  "hosp.FluA.l1.us.lo": {
+   "value": 0.55,
+   "display": "0.55",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 1, whole-US columns"
+  },
+  "hosp.FluA.l1.us.weeks": {
+   "value": 62,
+   "display": "62",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 1, whole-US columns"
+  },
+  "hosp.FluA.l2": {
+   "value": 0.72,
+   "display": "0.72",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 2"
+  },
+  "hosp.FluA.l2.hi": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 2"
+  },
+  "hosp.FluA.l2.lo": {
+   "value": 0.7,
+   "display": "0.70",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 2"
+  },
+  "hosp.FluA.l2.us": {
+   "value": 0.79,
+   "display": "0.79",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 2, whole-US columns"
+  },
+  "hosp.FluA.l2.us.hi": {
+   "value": 0.9,
+   "display": "0.90",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 2, whole-US columns"
+  },
+  "hosp.FluA.l2.us.lo": {
+   "value": 0.52,
+   "display": "0.52",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 2, whole-US columns"
+  },
+  "hosp.FluA.l2.us.weeks": {
+   "value": 61,
+   "display": "61",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 2, whole-US columns"
+  },
+  "hosp.FluA.l3": {
+   "value": 0.68,
+   "display": "0.68",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 3"
+  },
+  "hosp.FluA.l3.hi": {
+   "value": 0.75,
+   "display": "0.75",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 3"
+  },
+  "hosp.FluA.l3.lo": {
+   "value": 0.63,
+   "display": "0.63",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 3"
+  },
+  "hosp.FluA.l3.us": {
+   "value": 0.75,
+   "display": "0.75",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 3, whole-US columns"
+  },
+  "hosp.FluA.l3.us.hi": {
+   "value": 0.85,
+   "display": "0.85",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 3, whole-US columns"
+  },
+  "hosp.FluA.l3.us.lo": {
+   "value": 0.46,
+   "display": "0.46",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 3, whole-US columns"
+  },
+  "hosp.FluA.l3.us.weeks": {
+   "value": 60,
+   "display": "60",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 3, whole-US columns"
+  },
+  "hosp.FluA.stateRange.hi": {
+   "value": 0.93,
+   "display": "0.93",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 42"
+  },
+  "hosp.FluA.stateRange.lo": {
+   "value": 0.17,
+   "display": "0.17",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 42"
+  },
+  "hosp.FluA.states": {
+   "value": 50,
+   "display": "50",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row Flu A, lag 0"
+  },
+  "hosp.RSV.l0": {
+   "value": 0.7,
+   "display": "0.70",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0"
+  },
+  "hosp.RSV.l0.hi": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0"
+  },
+  "hosp.RSV.l0.lo": {
+   "value": 0.61,
+   "display": "0.61",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0"
+  },
+  "hosp.RSV.l0.us": {
+   "value": 0.76,
+   "display": "0.76",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0, whole-US columns"
+  },
+  "hosp.RSV.l0.us.hi": {
+   "value": 0.9,
+   "display": "0.90",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0, whole-US columns"
+  },
+  "hosp.RSV.l0.us.lo": {
+   "value": 0.47,
+   "display": "0.47",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0, whole-US columns"
+  },
+  "hosp.RSV.l0.us.weeks": {
+   "value": 62,
+   "display": "62",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0, whole-US columns"
+  },
+  "hosp.RSV.l1": {
+   "value": 0.68,
+   "display": "0.68",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 1"
+  },
+  "hosp.RSV.l1.hi": {
+   "value": 0.78,
+   "display": "0.78",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 1"
+  },
+  "hosp.RSV.l1.lo": {
+   "value": 0.61,
+   "display": "0.61",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 1"
+  },
+  "hosp.RSV.l1.us": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 1, whole-US columns"
+  },
+  "hosp.RSV.l1.us.hi": {
+   "value": 0.91,
+   "display": "0.91",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 1, whole-US columns"
+  },
+  "hosp.RSV.l1.us.lo": {
+   "value": 0.47,
+   "display": "0.47",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 1, whole-US columns"
+  },
+  "hosp.RSV.l1.us.weeks": {
+   "value": 62,
+   "display": "62",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 1, whole-US columns"
+  },
+  "hosp.RSV.l2": {
+   "value": 0.71,
+   "display": "0.71",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 2"
+  },
+  "hosp.RSV.l2.hi": {
+   "value": 0.76,
+   "display": "0.76",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 2"
+  },
+  "hosp.RSV.l2.lo": {
+   "value": 0.61,
+   "display": "0.61",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 2"
+  },
+  "hosp.RSV.l2.us": {
+   "value": 0.76,
+   "display": "0.76",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 2, whole-US columns"
+  },
+  "hosp.RSV.l2.us.hi": {
+   "value": 0.91,
+   "display": "0.91",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 2, whole-US columns"
+  },
+  "hosp.RSV.l2.us.lo": {
+   "value": 0.47,
+   "display": "0.47",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 2, whole-US columns"
+  },
+  "hosp.RSV.l2.us.weeks": {
+   "value": 61,
+   "display": "61",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 2, whole-US columns"
+  },
+  "hosp.RSV.l3": {
+   "value": 0.72,
+   "display": "0.72",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 3"
+  },
+  "hosp.RSV.l3.hi": {
+   "value": 0.74,
+   "display": "0.74",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 3"
+  },
+  "hosp.RSV.l3.lo": {
+   "value": 0.58,
+   "display": "0.58",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 3"
+  },
+  "hosp.RSV.l3.us": {
+   "value": 0.74,
+   "display": "0.74",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 3, whole-US columns"
+  },
+  "hosp.RSV.l3.us.hi": {
+   "value": 0.87,
+   "display": "0.87",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 3, whole-US columns"
+  },
+  "hosp.RSV.l3.us.lo": {
+   "value": 0.46,
+   "display": "0.46",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 3, whole-US columns"
+  },
+  "hosp.RSV.l3.us.weeks": {
+   "value": 60,
+   "display": "60",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 3, whole-US columns"
+  },
+  "hosp.RSV.stateRange.hi": {
+   "value": 0.94,
+   "display": "0.94",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 42"
+  },
+  "hosp.RSV.stateRange.lo": {
+   "value": 0.03,
+   "display": "0.03",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 42"
+  },
+  "hosp.RSV.states": {
+   "value": 46,
+   "display": "46",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table row RSV, lag 0"
+  },
+  "hosp.gaps": {
+   "value": 171,
+   "display": "171",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 27"
+  },
+  "hosp.positive": {
+   "value": 100,
+   "display": "100%",
+   "source": "HOSPITAL-TIE.md",
+   "where": "table, 'States with rho>0' column is 100% in every row (re-checked in hospital_tie_by_state.csv)"
+  },
+  "hosp.range.hi": {
+   "value": 0.8,
+   "display": "0.80",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 6"
+  },
+  "hosp.range.lo": {
+   "value": 0.68,
+   "display": "0.68",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 6"
+  },
+  "hosp.weakest": {
+   "value": 0.03,
+   "display": "0.03",
+   "source": "HOSPITAL-TIE.md",
+   "where": "line 6"
+  },
+  "lag.COVID.best0": {
+   "value": 10,
+   "display": "10",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.best1": {
+   "value": 17,
+   "display": "17",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.best2": {
+   "value": 10,
+   "display": "10",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.best3": {
+   "value": 2,
+   "display": "2",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.best4": {
+   "value": 5,
+   "display": "5",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l0": {
+   "value": 0.68,
+   "display": "0.68",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l0.hi": {
+   "value": 0.76,
+   "display": "0.76",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l0.lo": {
+   "value": 0.64,
+   "display": "0.64",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l1": {
+   "value": 0.76,
+   "display": "0.76",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l1.hi": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l1.lo": {
+   "value": 0.71,
+   "display": "0.71",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l2": {
+   "value": 0.72,
+   "display": "0.72",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l2.hi": {
+   "value": 0.78,
+   "display": "0.78",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l2.lo": {
+   "value": 0.64,
+   "display": "0.64",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l3": {
+   "value": 0.62,
+   "display": "0.62",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l3.hi": {
+   "value": 0.67,
+   "display": "0.67",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l3.lo": {
+   "value": 0.54,
+   "display": "0.54",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l4": {
+   "value": 0.49,
+   "display": "0.49",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l4.hi": {
+   "value": 0.59,
+   "display": "0.59",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.l4.lo": {
+   "value": 0.43,
+   "display": "0.43",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.COVID.states": {
+   "value": 44,
+   "display": "44",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row COVID"
+  },
+  "lag.FluA.best0": {
+   "value": 9,
+   "display": "9",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.best1": {
+   "value": 30,
+   "display": "30",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.best2": {
+   "value": 10,
+   "display": "10",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.best3": {
+   "value": 1,
+   "display": "1",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.best4": {
+   "value": 0,
+   "display": "0",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l0": {
+   "value": 0.82,
+   "display": "0.82",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l0.hi": {
+   "value": 0.86,
+   "display": "0.86",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l0.lo": {
+   "value": 0.78,
+   "display": "0.78",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l1": {
+   "value": 0.86,
+   "display": "0.86",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l1.hi": {
+   "value": 0.88,
+   "display": "0.88",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l1.lo": {
+   "value": 0.81,
+   "display": "0.81",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l2": {
+   "value": 0.82,
+   "display": "0.82",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l2.hi": {
+   "value": 0.85,
+   "display": "0.85",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l2.lo": {
+   "value": 0.79,
+   "display": "0.79",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l3": {
+   "value": 0.74,
+   "display": "0.74",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l3.hi": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l3.lo": {
+   "value": 0.7,
+   "display": "0.70",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l4": {
+   "value": 0.62,
+   "display": "0.62",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l4.hi": {
+   "value": 0.67,
+   "display": "0.67",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.l4.lo": {
+   "value": 0.57,
+   "display": "0.57",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.FluA.states": {
+   "value": 50,
+   "display": "50",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row Flu A"
+  },
+  "lag.RSV.best0": {
+   "value": 7,
+   "display": "7",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.best1": {
+   "value": 10,
+   "display": "10",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.best2": {
+   "value": 13,
+   "display": "13",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.best3": {
+   "value": 4,
+   "display": "4",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.best4": {
+   "value": 3,
+   "display": "3",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l0": {
+   "value": 0.73,
+   "display": "0.73",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l0.hi": {
+   "value": 0.84,
+   "display": "0.84",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l0.lo": {
+   "value": 0.58,
+   "display": "0.58",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l1": {
+   "value": 0.77,
+   "display": "0.77",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l1.hi": {
+   "value": 0.86,
+   "display": "0.86",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l1.lo": {
+   "value": 0.58,
+   "display": "0.58",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l2": {
+   "value": 0.72,
+   "display": "0.72",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l2.hi": {
+   "value": 0.82,
+   "display": "0.82",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l2.lo": {
+   "value": 0.62,
+   "display": "0.62",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l3": {
+   "value": 0.72,
+   "display": "0.72",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l3.hi": {
+   "value": 0.81,
+   "display": "0.81",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l3.lo": {
+   "value": 0.56,
+   "display": "0.56",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l4": {
+   "value": 0.64,
+   "display": "0.64",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l4.hi": {
+   "value": 0.74,
+   "display": "0.74",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.l4.lo": {
+   "value": 0.49,
+   "display": "0.49",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "lag.RSV.states": {
+   "value": 37,
+   "display": "37",
+   "source": "VALIDATION.md",
+   "where": "§3 lag table, row RSV"
+  },
+  "m.boot.n": {
+   "value": 5000,
+   "display": "5,000",
+   "source": "DATA-DICTIONARY.md",
+   "where": "replication.csv section"
+  },
+  "m.boot.seed": {
+   "value": 20261218,
+   "display": "20261218",
+   "source": "DATA-DICTIONARY.md",
+   "where": "replication.csv section"
+  },
+  "m.cycles.a": {
+   "value": 4,
+   "display": "4",
+   "source": "DATA-DICTIONARY.md",
+   "where": "overlap_4_cycles / overlap_6_cycles"
+  },
+  "m.cycles.b": {
+   "value": 6,
+   "display": "6",
+   "source": "DATA-DICTIONARY.md",
+   "where": "overlap_4_cycles / overlap_6_cycles"
+  },
+  "m.fever": {
+   "value": 100.4,
+   "display": "100.4",
+   "source": "PAPER-DRAFT.md",
+   "where": "§1 Introduction (CDC fever line)"
+  },
+  "m.minweeks": {
+   "value": 12,
+   "display": "12",
+   "source": "DATA-DICTIONARY.md",
+   "where": "overlap.csv rules (data in at least 12 of the 18 winter weeks)"
+  },
+  "m.q.a": {
+   "value": 14,
+   "display": "14",
+   "source": "DATA-DICTIONARY.md",
+   "where": "schedule column"
+  },
+  "m.q.b": {
+   "value": 21,
+   "display": "21",
+   "source": "DATA-DICTIONARY.md",
+   "where": "schedule column"
+  },
+  "m.saturdays": {
+   "value": 18,
+   "display": "18",
+   "source": "DATA-DICTIONARY.md",
+   "where": "overlap.csv section"
+  },
+  "m.window.hi": {
+   "value": 12,
+   "display": "12",
+   "source": "DATA-DICTIONARY.md",
+   "where": "overlap.csv section"
+  },
+  "m.window.lo": {
+   "value": 7,
+   "display": "7",
+   "source": "DATA-DICTIONARY.md",
+   "where": "overlap.csv section"
+  },
+  "outlook.clearlyWorse": {
+   "value": 14,
+   "display": "14",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 66"
+  },
+  "outlook.comparisons": {
+   "value": 18,
+   "display": "18",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 66"
+  },
+  "outlook.stateLevel": {
+   "value": 4,
+   "display": "4",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 66"
+  },
+  "outlook.stateUnits": {
+   "value": 52,
+   "display": "52",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 66"
+  },
+  "outlook.stay.hi": {
+   "value": 64,
+   "display": "64%",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 66"
+  },
+  "outlook.stay.lo": {
+   "value": 50,
+   "display": "50",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 66"
+  },
+  "refresh.county.level": {
+   "value": 1138,
+   "display": "1,138",
+   "source": "FINDINGS.md",
+   "where": "line 39"
+  },
+  "refresh.county.rows": {
+   "value": 130768,
+   "display": "130,768",
+   "source": "FINDINGS.md",
+   "where": "line 39"
+  },
+  "refresh.state.changed": {
+   "value": 791,
+   "display": "791",
+   "source": "FINDINGS.md",
+   "where": "line 39"
+  },
+  "refresh.state.level": {
+   "value": 91,
+   "display": "91",
+   "source": "FINDINGS.md",
+   "where": "line 39"
+  },
+  "refresh.state.rows": {
+   "value": 9494,
+   "display": "9,494",
+   "source": "FINDINGS.md",
+   "where": "line 39"
+  },
+  "reg.ac.2023-24": {
+   "value": 84,
+   "display": "84%",
+   "source": "by_regimen.csv",
+   "where": "regimen ac, 2023-24, state, 1 cycle"
+  },
+  "reg.ac.2024-25": {
+   "value": 76,
+   "display": "76%",
+   "source": "by_regimen.csv",
+   "where": "regimen ac, 2024-25, state, 1 cycle"
+  },
+  "reg.ac.2025-26": {
+   "value": 45,
+   "display": "45%",
+   "source": "by_regimen.csv",
+   "where": "regimen ac, 2025-26, state, 1 cycle"
+  },
+  "reg.capecitabine.2023-24": {
+   "value": 91,
+   "display": "91%",
+   "source": "by_regimen.csv",
+   "where": "regimen capecitabine, 2023-24, state, 1 cycle"
+  },
+  "reg.capecitabine.2024-25": {
+   "value": 81,
+   "display": "81%",
+   "source": "by_regimen.csv",
+   "where": "regimen capecitabine, 2024-25, state, 1 cycle"
+  },
+  "reg.capecitabine.2025-26": {
+   "value": 54,
+   "display": "54%",
+   "source": "by_regimen.csv",
+   "where": "regimen capecitabine, 2025-26, state, 1 cycle"
+  },
+  "reg.capox.2023-24": {
+   "value": 91,
+   "display": "91%",
+   "source": "by_regimen.csv",
+   "where": "regimen capox, 2023-24, state, 1 cycle"
+  },
+  "reg.capox.2024-25": {
+   "value": 81,
+   "display": "81%",
+   "source": "by_regimen.csv",
+   "where": "regimen capox, 2024-25, state, 1 cycle"
+  },
+  "reg.capox.2025-26": {
+   "value": 54,
+   "display": "54%",
+   "source": "by_regimen.csv",
+   "where": "regimen capox, 2025-26, state, 1 cycle"
+  },
+  "reg.carbo-paclitaxel-d11.2023-24": {
+   "value": 84,
+   "display": "84%",
+   "source": "by_regimen.csv",
+   "where": "regimen carbo-paclitaxel-d11, 2023-24, state, 1 cycle"
+  },
+  "reg.carbo-paclitaxel-d11.2024-25": {
+   "value": 76,
+   "display": "76%",
+   "source": "by_regimen.csv",
+   "where": "regimen carbo-paclitaxel-d11, 2024-25, state, 1 cycle"
+  },
+  "reg.carbo-paclitaxel-d11.2025-26": {
+   "value": 45,
+   "display": "45%",
+   "source": "by_regimen.csv",
+   "where": "regimen carbo-paclitaxel-d11, 2025-26, state, 1 cycle"
+  },
+  "reg.carbo-paclitaxel-d21.2023-24": {
+   "value": 81,
+   "display": "81%",
+   "source": "by_regimen.csv",
+   "where": "regimen carbo-paclitaxel-d21, 2023-24, state, 1 cycle"
+  },
+  "reg.carbo-paclitaxel-d21.2024-25": {
+   "value": 77,
+   "display": "77%",
+   "source": "by_regimen.csv",
+   "where": "regimen carbo-paclitaxel-d21, 2024-25, state, 1 cycle"
+  },
+  "reg.carbo-paclitaxel-d21.2025-26": {
+   "value": 46,
+   "display": "46%",
+   "source": "by_regimen.csv",
+   "where": "regimen carbo-paclitaxel-d21, 2025-26, state, 1 cycle"
+  },
+  "reg.carboplatin-single.2023-24": {
+   "value": 81,
+   "display": "81%",
+   "source": "by_regimen.csv",
+   "where": "regimen carboplatin-single, 2023-24, state, 1 cycle"
+  },
+  "reg.carboplatin-single.2024-25": {
+   "value": 77,
+   "display": "77%",
+   "source": "by_regimen.csv",
+   "where": "regimen carboplatin-single, 2024-25, state, 1 cycle"
+  },
+  "reg.carboplatin-single.2025-26": {
+   "value": 46,
+   "display": "46%",
+   "source": "by_regimen.csv",
+   "where": "regimen carboplatin-single, 2025-26, state, 1 cycle"
+  },
+  "reg.cisplatin-pemetrexed.2023-24": {
+   "value": 86,
+   "display": "86%",
+   "source": "by_regimen.csv",
+   "where": "regimen cisplatin-pemetrexed, 2023-24, state, 1 cycle"
+  },
+  "reg.cisplatin-pemetrexed.2024-25": {
+   "value": 85,
+   "display": "85%",
+   "source": "by_regimen.csv",
+   "where": "regimen cisplatin-pemetrexed, 2024-25, state, 1 cycle"
+  },
+  "reg.cisplatin-pemetrexed.2025-26": {
+   "value": 58,
+   "display": "58%",
+   "source": "by_regimen.csv",
+   "where": "regimen cisplatin-pemetrexed, 2025-26, state, 1 cycle"
+  },
+  "reg.ct.hi": {
+   "value": 3.2,
+   "display": "3.2%",
+   "source": "sensitivity.csv",
+   "where": "state, saturdays, all winters, treatment windows, share_cant_tell: highest"
+  },
+  "reg.ct.lo": {
+   "value": 1,
+   "display": "1.0",
+   "source": "sensitivity.csv",
+   "where": "state, saturdays, all winters, treatment windows, share_cant_tell: lowest"
+  },
+  "reg.default.2023-24": {
+   "value": 91,
+   "display": "91%",
+   "source": "by_regimen.csv",
+   "where": "regimen default, 2023-24, state, 1 cycle"
+  },
+  "reg.default.2024-25": {
+   "value": 81,
+   "display": "81%",
+   "source": "by_regimen.csv",
+   "where": "regimen default, 2024-25, state, 1 cycle"
+  },
+  "reg.default.2025-26": {
+   "value": 54,
+   "display": "54%",
+   "source": "by_regimen.csv",
+   "where": "regimen default, 2025-26, state, 1 cycle"
+  },
+  "reg.folfirinox.2023-24": {
+   "value": 84,
+   "display": "84%",
+   "source": "by_regimen.csv",
+   "where": "regimen folfirinox, 2023-24, state, 1 cycle"
+  },
+  "reg.folfirinox.2024-25": {
+   "value": 76,
+   "display": "76%",
+   "source": "by_regimen.csv",
+   "where": "regimen folfirinox, 2024-25, state, 1 cycle"
+  },
+  "reg.folfirinox.2025-26": {
+   "value": 45,
+   "display": "45%",
+   "source": "by_regimen.csv",
+   "where": "regimen folfirinox, 2025-26, state, 1 cycle"
+  },
+  "reg.folfox.2023-24": {
+   "value": 84,
+   "display": "84%",
+   "source": "by_regimen.csv",
+   "where": "regimen folfox, 2023-24, state, 1 cycle"
+  },
+  "reg.folfox.2024-25": {
+   "value": 76,
+   "display": "76%",
+   "source": "by_regimen.csv",
+   "where": "regimen folfox, 2024-25, state, 1 cycle"
+  },
+  "reg.folfox.2025-26": {
+   "value": 45,
+   "display": "45%",
+   "source": "by_regimen.csv",
+   "where": "regimen folfox, 2025-26, state, 1 cycle"
+  },
+  "reg.gemcitabine.2023-24": {
+   "value": 91,
+   "display": "91%",
+   "source": "by_regimen.csv",
+   "where": "regimen gemcitabine, 2023-24, state, 1 cycle"
+  },
+  "reg.gemcitabine.2024-25": {
+   "value": 81,
+   "display": "81%",
+   "source": "by_regimen.csv",
+   "where": "regimen gemcitabine, 2024-25, state, 1 cycle"
+  },
+  "reg.gemcitabine.2025-26": {
+   "value": 54,
+   "display": "54%",
+   "source": "by_regimen.csv",
+   "where": "regimen gemcitabine, 2025-26, state, 1 cycle"
+  },
+  "reg.r-chop.2023-24": {
+   "value": 84,
+   "display": "84%",
+   "source": "by_regimen.csv",
+   "where": "regimen r-chop, 2023-24, state, 1 cycle"
+  },
+  "reg.r-chop.2024-25": {
+   "value": 76,
+   "display": "76%",
+   "source": "by_regimen.csv",
+   "where": "regimen r-chop, 2024-25, state, 1 cycle"
+  },
+  "reg.r-chop.2025-26": {
+   "value": 45,
+   "display": "45%",
+   "source": "by_regimen.csv",
+   "where": "regimen r-chop, 2025-26, state, 1 cycle"
+  },
+  "reg.tc.2023-24": {
+   "value": 91,
+   "display": "91%",
+   "source": "by_regimen.csv",
+   "where": "regimen tc, 2023-24, state, 1 cycle"
+  },
+  "reg.tc.2024-25": {
+   "value": 81,
+   "display": "81%",
+   "source": "by_regimen.csv",
+   "where": "regimen tc, 2024-25, state, 1 cycle"
+  },
+  "reg.tc.2025-26": {
+   "value": 54,
+   "display": "54%",
+   "source": "by_regimen.csv",
+   "where": "regimen tc, 2025-26, state, 1 cycle"
+  },
+  "rep.2023-24.county": {
+   "value": 82,
+   "display": "82%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level county, q14x1"
+  },
+  "rep.2023-24.county.hi": {
+   "value": 84,
+   "display": "84%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level county, q14x1"
+  },
+  "rep.2023-24.county.lo": {
+   "value": 80,
+   "display": "80",
+   "source": "replication.csv",
+   "where": "season 2023-24, level county, q14x1"
+  },
+  "rep.2023-24.county.n": {
+   "value": 676,
+   "display": "676",
+   "source": "replication.csv",
+   "where": "season 2023-24, level county"
+  },
+  "rep.2023-24.county.q14x4": {
+   "value": 92,
+   "display": "92%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level county, q14x4"
+  },
+  "rep.2023-24.county.q21x4": {
+   "value": 91,
+   "display": "91%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level county, q21x4"
+  },
+  "rep.2023-24.county.saturdays": {
+   "value": 17,
+   "display": "17",
+   "source": "replication.csv",
+   "where": "season 2023-24"
+  },
+  "rep.2023-24.state": {
+   "value": 91,
+   "display": "91%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level state, q14x1"
+  },
+  "rep.2023-24.state.hi": {
+   "value": 94,
+   "display": "94%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level state, q14x1"
+  },
+  "rep.2023-24.state.lo": {
+   "value": 87,
+   "display": "87",
+   "source": "replication.csv",
+   "where": "season 2023-24, level state, q14x1"
+  },
+  "rep.2023-24.state.n": {
+   "value": 50,
+   "display": "50",
+   "source": "replication.csv",
+   "where": "season 2023-24, level state"
+  },
+  "rep.2023-24.state.q14x4": {
+   "value": 94,
+   "display": "94%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level state, q14x4"
+  },
+  "rep.2023-24.state.q21x4": {
+   "value": 94,
+   "display": "94%",
+   "source": "replication.csv",
+   "where": "season 2023-24, level state, q21x4"
+  },
+  "rep.2023-24.state.saturdays": {
+   "value": 17,
+   "display": "17",
+   "source": "replication.csv",
+   "where": "season 2023-24"
+  },
+  "rep.2024-25.county": {
+   "value": 76,
+   "display": "76%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level county, q14x1"
+  },
+  "rep.2024-25.county.hi": {
+   "value": 78,
+   "display": "78%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level county, q14x1"
+  },
+  "rep.2024-25.county.lo": {
+   "value": 74,
+   "display": "74",
+   "source": "replication.csv",
+   "where": "season 2024-25, level county, q14x1"
+  },
+  "rep.2024-25.county.n": {
+   "value": 763,
+   "display": "763",
+   "source": "replication.csv",
+   "where": "season 2024-25, level county"
+  },
+  "rep.2024-25.county.q14x4": {
+   "value": 93,
+   "display": "93%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level county, q14x4"
+  },
+  "rep.2024-25.county.q21x4": {
+   "value": 93,
+   "display": "93%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level county, q21x4"
+  },
+  "rep.2024-25.county.saturdays": {
+   "value": 17,
+   "display": "17",
+   "source": "replication.csv",
+   "where": "season 2024-25"
+  },
+  "rep.2024-25.state": {
+   "value": 81,
+   "display": "81%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level state, q14x1"
+  },
+  "rep.2024-25.state.hi": {
+   "value": 86,
+   "display": "86%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level state, q14x1"
+  },
+  "rep.2024-25.state.lo": {
+   "value": 76,
+   "display": "76",
+   "source": "replication.csv",
+   "where": "season 2024-25, level state, q14x1"
+  },
+  "rep.2024-25.state.n": {
+   "value": 51,
+   "display": "51",
+   "source": "replication.csv",
+   "where": "season 2024-25, level state"
+  },
+  "rep.2024-25.state.q14x4": {
+   "value": 98,
+   "display": "98%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level state, q14x4"
+  },
+  "rep.2024-25.state.q21x4": {
+   "value": 98,
+   "display": "98%",
+   "source": "replication.csv",
+   "where": "season 2024-25, level state, q21x4"
+  },
+  "rep.2024-25.state.saturdays": {
+   "value": 17,
+   "display": "17",
+   "source": "replication.csv",
+   "where": "season 2024-25"
+  },
+  "rep.2025-26.county": {
+   "value": 60,
+   "display": "60%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level county, q14x1"
+  },
+  "rep.2025-26.county.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level county, q14x1"
+  },
+  "rep.2025-26.county.lo": {
+   "value": 58,
+   "display": "58",
+   "source": "replication.csv",
+   "where": "season 2025-26, level county, q14x1"
+  },
+  "rep.2025-26.county.n": {
+   "value": 788,
+   "display": "788",
+   "source": "replication.csv",
+   "where": "season 2025-26, level county"
+  },
+  "rep.2025-26.county.q14x4": {
+   "value": 91,
+   "display": "91%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level county, q14x4"
+  },
+  "rep.2025-26.county.q21x4": {
+   "value": 90,
+   "display": "90%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level county, q21x4"
+  },
+  "rep.2025-26.county.saturdays": {
+   "value": 18,
+   "display": "18",
+   "source": "replication.csv",
+   "where": "season 2025-26"
+  },
+  "rep.2025-26.state": {
+   "value": 54,
+   "display": "54%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level state, q14x1"
+  },
+  "rep.2025-26.state.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level state, q14x1"
+  },
+  "rep.2025-26.state.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "replication.csv",
+   "where": "season 2025-26, level state, q14x1"
+  },
+  "rep.2025-26.state.n": {
+   "value": 52,
+   "display": "52",
+   "source": "replication.csv",
+   "where": "season 2025-26, level state"
+  },
+  "rep.2025-26.state.q14x4": {
+   "value": 84,
+   "display": "84%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level state, q14x4"
+  },
+  "rep.2025-26.state.q21x4": {
+   "value": 86,
+   "display": "86%",
+   "source": "replication.csv",
+   "where": "season 2025-26, level state, q21x4"
+  },
+  "rep.2025-26.state.saturdays": {
+   "value": 18,
+   "display": "18",
+   "source": "replication.csv",
+   "where": "season 2025-26"
+  },
+  "rep.range.hi": {
+   "value": 91,
+   "display": "91%",
+   "source": "replication.csv",
+   "where": "state, q14x1, three winters: highest"
+  },
+  "rep.range.lo": {
+   "value": 54,
+   "display": "54%",
+   "source": "replication.csv",
+   "where": "state, q14x1, three winters: lowest"
+  },
+  "rep.spread.windows.max": {
+   "value": 13,
+   "display": "13",
+   "source": "by_regimen.csv",
+   "where": "one infusion, state: gap between the highest and lowest regimen window in one winter; largest of the three winters"
+  },
+  "rep.spread.winters.hi": {
+   "value": 39,
+   "display": "39",
+   "source": "by_regimen.csv",
+   "where": "same; largest"
+  },
+  "rep.spread.winters.lo": {
+   "value": 28,
+   "display": "28",
+   "source": "by_regimen.csv",
+   "where": "one infusion, state: change from the best to the worst winter, per regimen window; smallest"
+  },
+  "rsv.anysite": {
+   "value": 82,
+   "display": "82%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 28"
+  },
+  "rsv.floor.MT": {
+   "value": 94,
+   "display": "94%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 27"
+  },
+  "rsv.floor.OH": {
+   "value": 83,
+   "display": "83%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 27"
+  },
+  "rsv.floor.OK": {
+   "value": 89,
+   "display": "89%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 27"
+  },
+  "rsv.floor.SC": {
+   "value": 83,
+   "display": "83%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 27"
+  },
+  "rsv.floor.UT": {
+   "value": 82,
+   "display": "82%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 27"
+  },
+  "rsv.floor.all": {
+   "value": 16087,
+   "display": "16,087",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 26"
+  },
+  "rsv.floor.n": {
+   "value": 8329,
+   "display": "8,329",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 26"
+  },
+  "rsv.floor.pct": {
+   "value": 52,
+   "display": "52%",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 26"
+  },
+  "rsv.floor.value": {
+   "value": 1,
+   "display": "1.0",
+   "source": "HEADLINE-3VIRUS.md",
+   "where": "line 26"
+  },
+  "sens.ac.2025-26.county.sat": {
+   "value": 46,
+   "display": "46%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, saturdays"
+  },
+  "sens.ac.2025-26.county.sat.ct": {
+   "value": 17.5,
+   "display": "17.5%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, saturdays, share_cant_tell"
+  },
+  "sens.ac.2025-26.county.sat.hi": {
+   "value": 52,
+   "display": "52%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, saturdays"
+  },
+  "sens.ac.2025-26.county.sat.lo": {
+   "value": 40,
+   "display": "40",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, saturdays"
+  },
+  "sens.ac.2025-26.county.wk": {
+   "value": 57,
+   "display": "57%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, mon-fri"
+  },
+  "sens.ac.2025-26.county.wk.ct": {
+   "value": 15.9,
+   "display": "15.9%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, mon-fri, share_cant_tell"
+  },
+  "sens.ac.2025-26.county.wk.hi": {
+   "value": 62,
+   "display": "62%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, mon-fri"
+  },
+  "sens.ac.2025-26.county.wk.lo": {
+   "value": 50,
+   "display": "50",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, county, mon-fri"
+  },
+  "sens.ac.2025-26.state.sat": {
+   "value": 45,
+   "display": "45%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, saturdays"
+  },
+  "sens.ac.2025-26.state.sat.ct": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, saturdays, share_cant_tell"
+  },
+  "sens.ac.2025-26.state.sat.hi": {
+   "value": 51,
+   "display": "51%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, saturdays"
+  },
+  "sens.ac.2025-26.state.sat.lo": {
+   "value": 38,
+   "display": "38",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, saturdays"
+  },
+  "sens.ac.2025-26.state.wk": {
+   "value": 53,
+   "display": "53%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, mon-fri"
+  },
+  "sens.ac.2025-26.state.wk.ct": {
+   "value": 1.2,
+   "display": "1.2%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, mon-fri, share_cant_tell"
+  },
+  "sens.ac.2025-26.state.wk.hi": {
+   "value": 60,
+   "display": "60%",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, mon-fri"
+  },
+  "sens.ac.2025-26.state.wk.lo": {
+   "value": 47,
+   "display": "47",
+   "source": "sensitivity.csv",
+   "where": "ac, 2025-26, state, mon-fri"
+  },
+  "sens.boot.n": {
+   "value": 50000,
+   "display": "50,000",
+   "source": "sensitivity.py",
+   "where": "line 33"
+  },
+  "sens.carboplatin-single.2025-26.county.sat": {
+   "value": 48,
+   "display": "48%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, saturdays"
+  },
+  "sens.carboplatin-single.2025-26.county.sat.ct": {
+   "value": 16.9,
+   "display": "16.9%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, saturdays, share_cant_tell"
+  },
+  "sens.carboplatin-single.2025-26.county.sat.hi": {
+   "value": 53,
+   "display": "53%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, saturdays"
+  },
+  "sens.carboplatin-single.2025-26.county.sat.lo": {
+   "value": 42,
+   "display": "42",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, saturdays"
+  },
+  "sens.carboplatin-single.2025-26.county.wk": {
+   "value": 50,
+   "display": "50%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, mon-fri"
+  },
+  "sens.carboplatin-single.2025-26.county.wk.ct": {
+   "value": 16.6,
+   "display": "16.6%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, mon-fri, share_cant_tell"
+  },
+  "sens.carboplatin-single.2025-26.county.wk.hi": {
+   "value": 56,
+   "display": "56%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, mon-fri"
+  },
+  "sens.carboplatin-single.2025-26.county.wk.lo": {
+   "value": 43,
+   "display": "43",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, county, mon-fri"
+  },
+  "sens.carboplatin-single.2025-26.state.sat": {
+   "value": 46,
+   "display": "46%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, saturdays"
+  },
+  "sens.carboplatin-single.2025-26.state.sat.ct": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, saturdays, share_cant_tell"
+  },
+  "sens.carboplatin-single.2025-26.state.sat.hi": {
+   "value": 52,
+   "display": "52%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, saturdays"
+  },
+  "sens.carboplatin-single.2025-26.state.sat.lo": {
+   "value": 39,
+   "display": "39",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, saturdays"
+  },
+  "sens.carboplatin-single.2025-26.state.wk": {
+   "value": 48,
+   "display": "48%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, mon-fri"
+  },
+  "sens.carboplatin-single.2025-26.state.wk.ct": {
+   "value": 1,
+   "display": "1.0%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, mon-fri, share_cant_tell"
+  },
+  "sens.carboplatin-single.2025-26.state.wk.hi": {
+   "value": 55,
+   "display": "55%",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, mon-fri"
+  },
+  "sens.carboplatin-single.2025-26.state.wk.lo": {
+   "value": 41,
+   "display": "41",
+   "source": "sensitivity.csv",
+   "where": "carboplatin-single, 2025-26, state, mon-fri"
+  },
+  "sens.ceiling.county": {
+   "value": 75,
+   "display": "75%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, saturdays, share_hit + share_cant_tell"
+  },
+  "sens.ceiling.state": {
+   "value": 56,
+   "display": "56%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, saturdays, share_hit + share_cant_tell"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.sat": {
+   "value": 63,
+   "display": "63%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, saturdays"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.sat.ct": {
+   "value": 14.6,
+   "display": "14.6%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, saturdays, share_cant_tell"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.sat.hi": {
+   "value": 69,
+   "display": "69%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, saturdays"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.sat.lo": {
+   "value": 56,
+   "display": "56",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, saturdays"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.wk": {
+   "value": 59,
+   "display": "59%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, mon-fri"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.wk.ct": {
+   "value": 15.3,
+   "display": "15.3%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, mon-fri, share_cant_tell"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.wk.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, mon-fri"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.county.wk.lo": {
+   "value": 52,
+   "display": "52",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, county, mon-fri"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.sat": {
+   "value": 58,
+   "display": "58%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, saturdays"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.sat.ct": {
+   "value": 1.3,
+   "display": "1.3%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, saturdays, share_cant_tell"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.sat.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, saturdays"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.sat.lo": {
+   "value": 51,
+   "display": "51",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, saturdays"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.wk": {
+   "value": 55,
+   "display": "55%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, mon-fri"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.wk.ct": {
+   "value": 1.2,
+   "display": "1.2%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, mon-fri, share_cant_tell"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.wk.hi": {
+   "value": 62,
+   "display": "62%",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, mon-fri"
+  },
+  "sens.cisplatin-pemetrexed.2025-26.state.wk.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "sensitivity.csv",
+   "where": "cisplatin-pemetrexed, 2025-26, state, mon-fri"
+  },
+  "sens.ct.county.sat.hi": {
+   "value": 17.5,
+   "display": "17.5%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, saturdays, share_cant_tell: highest of all windows"
+  },
+  "sens.ct.county.sat.lo": {
+   "value": 14.6,
+   "display": "14.6",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, saturdays, share_cant_tell: lowest of all windows"
+  },
+  "sens.ct.county.wk.hi": {
+   "value": 16.6,
+   "display": "16.6%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, mon-fri, share_cant_tell: highest of all windows"
+  },
+  "sens.ct.county.wk.lo": {
+   "value": 15.1,
+   "display": "15.1",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, mon-fri, share_cant_tell: lowest of all windows"
+  },
+  "sens.ct.state.sat.hi": {
+   "value": 1.3,
+   "display": "1.3%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, saturdays, share_cant_tell: highest of all windows"
+  },
+  "sens.ct.state.sat.lo": {
+   "value": 1.1,
+   "display": "1.1",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, saturdays, share_cant_tell: lowest of all windows"
+  },
+  "sens.ct.state.wk.hi": {
+   "value": 1.2,
+   "display": "1.2%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, mon-fri, share_cant_tell: highest of all windows"
+  },
+  "sens.ct.state.wk.lo": {
+   "value": 1,
+   "display": "1.0",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, mon-fri, share_cant_tell: lowest of all windows"
+  },
+  "sens.default.2023-24.county.sat": {
+   "value": 82,
+   "display": "82%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, saturdays"
+  },
+  "sens.default.2023-24.county.sat.ct": {
+   "value": 15.2,
+   "display": "15.2%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, saturdays, share_cant_tell"
+  },
+  "sens.default.2023-24.county.sat.hi": {
+   "value": 89,
+   "display": "89%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, saturdays"
+  },
+  "sens.default.2023-24.county.sat.lo": {
+   "value": 73,
+   "display": "73",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, saturdays"
+  },
+  "sens.default.2023-24.county.wk": {
+   "value": 79,
+   "display": "79%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, mon-fri"
+  },
+  "sens.default.2023-24.county.wk.ct": {
+   "value": 16.7,
+   "display": "16.7%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, mon-fri, share_cant_tell"
+  },
+  "sens.default.2023-24.county.wk.hi": {
+   "value": 86,
+   "display": "86%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, mon-fri"
+  },
+  "sens.default.2023-24.county.wk.lo": {
+   "value": 71,
+   "display": "71",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, mon-fri"
+  },
+  "sens.default.2023-24.state.sat": {
+   "value": 91,
+   "display": "91%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, saturdays"
+  },
+  "sens.default.2023-24.state.sat.ct": {
+   "value": 2.1,
+   "display": "2.1%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, saturdays, share_cant_tell"
+  },
+  "sens.default.2023-24.state.sat.hi": {
+   "value": 94,
+   "display": "94%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, saturdays"
+  },
+  "sens.default.2023-24.state.sat.lo": {
+   "value": 87,
+   "display": "87",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, saturdays"
+  },
+  "sens.default.2023-24.state.wk": {
+   "value": 89,
+   "display": "89%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, mon-fri"
+  },
+  "sens.default.2023-24.state.wk.ct": {
+   "value": 2.3,
+   "display": "2.3%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, mon-fri, share_cant_tell"
+  },
+  "sens.default.2023-24.state.wk.hi": {
+   "value": 92,
+   "display": "92%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, mon-fri"
+  },
+  "sens.default.2023-24.state.wk.lo": {
+   "value": 85,
+   "display": "85",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, mon-fri"
+  },
+  "sens.default.2024-25.county.sat": {
+   "value": 76,
+   "display": "76%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, saturdays"
+  },
+  "sens.default.2024-25.county.sat.ct": {
+   "value": 14.2,
+   "display": "14.2%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, saturdays, share_cant_tell"
+  },
+  "sens.default.2024-25.county.sat.hi": {
+   "value": 83,
+   "display": "83%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, saturdays"
+  },
+  "sens.default.2024-25.county.sat.lo": {
+   "value": 66,
+   "display": "66",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, saturdays"
+  },
+  "sens.default.2024-25.county.wk": {
+   "value": 75,
+   "display": "75%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, mon-fri"
+  },
+  "sens.default.2024-25.county.wk.ct": {
+   "value": 14.7,
+   "display": "14.7%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, mon-fri, share_cant_tell"
+  },
+  "sens.default.2024-25.county.wk.hi": {
+   "value": 82,
+   "display": "82%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, mon-fri"
+  },
+  "sens.default.2024-25.county.wk.lo": {
+   "value": 65,
+   "display": "65",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, mon-fri"
+  },
+  "sens.default.2024-25.state.sat": {
+   "value": 81,
+   "display": "81%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, saturdays"
+  },
+  "sens.default.2024-25.state.sat.ct": {
+   "value": 1.5,
+   "display": "1.5%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, saturdays, share_cant_tell"
+  },
+  "sens.default.2024-25.state.sat.hi": {
+   "value": 86,
+   "display": "86%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, saturdays"
+  },
+  "sens.default.2024-25.state.sat.lo": {
+   "value": 76,
+   "display": "76",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, saturdays"
+  },
+  "sens.default.2024-25.state.wk": {
+   "value": 82,
+   "display": "82%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, mon-fri"
+  },
+  "sens.default.2024-25.state.wk.ct": {
+   "value": 1.4,
+   "display": "1.4%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, mon-fri, share_cant_tell"
+  },
+  "sens.default.2024-25.state.wk.hi": {
+   "value": 86,
+   "display": "86%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, mon-fri"
+  },
+  "sens.default.2024-25.state.wk.lo": {
+   "value": 76,
+   "display": "76",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, mon-fri"
+  },
+  "sens.default.2025-26.county.sat": {
+   "value": 60,
+   "display": "60%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, saturdays"
+  },
+  "sens.default.2025-26.county.sat.ct": {
+   "value": 15.6,
+   "display": "15.6%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, saturdays, share_cant_tell"
+  },
+  "sens.default.2025-26.county.sat.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, saturdays"
+  },
+  "sens.default.2025-26.county.sat.lo": {
+   "value": 53,
+   "display": "53",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, saturdays"
+  },
+  "sens.default.2025-26.county.wk": {
+   "value": 59,
+   "display": "59%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, mon-fri"
+  },
+  "sens.default.2025-26.county.wk.ct": {
+   "value": 15.6,
+   "display": "15.6%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, mon-fri, share_cant_tell"
+  },
+  "sens.default.2025-26.county.wk.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, mon-fri"
+  },
+  "sens.default.2025-26.county.wk.lo": {
+   "value": 53,
+   "display": "53",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, mon-fri"
+  },
+  "sens.default.2025-26.state.sat": {
+   "value": 54,
+   "display": "54%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, saturdays"
+  },
+  "sens.default.2025-26.state.sat.ct": {
+   "value": 1.3,
+   "display": "1.3%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, saturdays, share_cant_tell"
+  },
+  "sens.default.2025-26.state.sat.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, saturdays"
+  },
+  "sens.default.2025-26.state.sat.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, saturdays"
+  },
+  "sens.default.2025-26.state.wk": {
+   "value": 55,
+   "display": "55%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, mon-fri"
+  },
+  "sens.default.2025-26.state.wk.ct": {
+   "value": 1.2,
+   "display": "1.2%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, mon-fri, share_cant_tell"
+  },
+  "sens.default.2025-26.state.wk.hi": {
+   "value": 62,
+   "display": "62%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, mon-fri"
+  },
+  "sens.default.2025-26.state.wk.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, mon-fri"
+  },
+  "sens.folfox.2025-26.county.sat": {
+   "value": 46,
+   "display": "46%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, saturdays"
+  },
+  "sens.folfox.2025-26.county.sat.ct": {
+   "value": 17.5,
+   "display": "17.5%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, saturdays, share_cant_tell"
+  },
+  "sens.folfox.2025-26.county.sat.hi": {
+   "value": 52,
+   "display": "52%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, saturdays"
+  },
+  "sens.folfox.2025-26.county.sat.lo": {
+   "value": 40,
+   "display": "40",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, saturdays"
+  },
+  "sens.folfox.2025-26.county.wk": {
+   "value": 60,
+   "display": "60%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, mon-fri"
+  },
+  "sens.folfox.2025-26.county.wk.ct": {
+   "value": 15.5,
+   "display": "15.5%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, mon-fri, share_cant_tell"
+  },
+  "sens.folfox.2025-26.county.wk.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, mon-fri"
+  },
+  "sens.folfox.2025-26.county.wk.lo": {
+   "value": 53,
+   "display": "53",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, county, mon-fri"
+  },
+  "sens.folfox.2025-26.state.sat": {
+   "value": 45,
+   "display": "45%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, saturdays"
+  },
+  "sens.folfox.2025-26.state.sat.ct": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, saturdays, share_cant_tell"
+  },
+  "sens.folfox.2025-26.state.sat.hi": {
+   "value": 51,
+   "display": "51%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, saturdays"
+  },
+  "sens.folfox.2025-26.state.sat.lo": {
+   "value": 38,
+   "display": "38",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, saturdays"
+  },
+  "sens.folfox.2025-26.state.wk": {
+   "value": 55,
+   "display": "55%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, mon-fri"
+  },
+  "sens.folfox.2025-26.state.wk.ct": {
+   "value": 1.2,
+   "display": "1.2%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, mon-fri, share_cant_tell"
+  },
+  "sens.folfox.2025-26.state.wk.hi": {
+   "value": 62,
+   "display": "62%",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, mon-fri"
+  },
+  "sens.folfox.2025-26.state.wk.lo": {
+   "value": 49,
+   "display": "49",
+   "source": "sensitivity.csv",
+   "where": "folfox, 2025-26, state, mon-fri"
+  },
+  "sens.n.2023-24.county": {
+   "value": 676,
+   "display": "676",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, saturdays"
+  },
+  "sens.n.2023-24.state": {
+   "value": 50,
+   "display": "50",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, state, saturdays"
+  },
+  "sens.n.2024-25.county": {
+   "value": 763,
+   "display": "763",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, saturdays"
+  },
+  "sens.n.2024-25.state": {
+   "value": 51,
+   "display": "51",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, state, saturdays"
+  },
+  "sens.n.2025-26.county": {
+   "value": 788,
+   "display": "788",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, saturdays"
+  },
+  "sens.n.2025-26.state": {
+   "value": 52,
+   "display": "52",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, state, saturdays"
+  },
+  "sens.narrow.2025-26.county.sat": {
+   "value": 46,
+   "display": "46%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, saturdays"
+  },
+  "sens.narrow.2025-26.county.sat.ct": {
+   "value": 17.5,
+   "display": "17.5%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, saturdays, share_cant_tell"
+  },
+  "sens.narrow.2025-26.county.sat.hi": {
+   "value": 52,
+   "display": "52%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, saturdays"
+  },
+  "sens.narrow.2025-26.county.sat.lo": {
+   "value": 40,
+   "display": "40",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, saturdays"
+  },
+  "sens.narrow.2025-26.county.wk": {
+   "value": 59,
+   "display": "59%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, mon-fri"
+  },
+  "sens.narrow.2025-26.county.wk.ct": {
+   "value": 15.6,
+   "display": "15.6%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, mon-fri, share_cant_tell"
+  },
+  "sens.narrow.2025-26.county.wk.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, mon-fri"
+  },
+  "sens.narrow.2025-26.county.wk.lo": {
+   "value": 53,
+   "display": "53",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, county, mon-fri"
+  },
+  "sens.narrow.2025-26.state.sat": {
+   "value": 45,
+   "display": "45%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, saturdays"
+  },
+  "sens.narrow.2025-26.state.sat.ct": {
+   "value": 1.1,
+   "display": "1.1%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, saturdays, share_cant_tell"
+  },
+  "sens.narrow.2025-26.state.sat.hi": {
+   "value": 51,
+   "display": "51%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, saturdays"
+  },
+  "sens.narrow.2025-26.state.sat.lo": {
+   "value": 38,
+   "display": "38",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, saturdays"
+  },
+  "sens.narrow.2025-26.state.wk": {
+   "value": 55,
+   "display": "55%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, mon-fri"
+  },
+  "sens.narrow.2025-26.state.wk.ct": {
+   "value": 1.2,
+   "display": "1.2%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, mon-fri, share_cant_tell"
+  },
+  "sens.narrow.2025-26.state.wk.hi": {
+   "value": 62,
+   "display": "62%",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, mon-fri"
+  },
+  "sens.narrow.2025-26.state.wk.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "sensitivity.csv",
+   "where": "narrow, 2025-26, state, mon-fri"
+  },
+  "sens.people.2023-24": {
+   "value": 63,
+   "display": "63%",
+   "source": "sensitivity.csv",
+   "where": "default, 2023-24, county, saturdays, share_people_in_counted_counties"
+  },
+  "sens.people.2024-25": {
+   "value": 68,
+   "display": "68%",
+   "source": "sensitivity.csv",
+   "where": "default, 2024-25, county, saturdays, share_people_in_counted_counties"
+  },
+  "sens.people.2025-26": {
+   "value": 69,
+   "display": "69%",
+   "source": "sensitivity.csv",
+   "where": "default, 2025-26, county, saturdays, share_people_in_counted_counties"
+  },
+  "sens.range.county.sat.hi": {
+   "value": 63,
+   "display": "63%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, saturdays, share_hit: highest of all windows"
+  },
+  "sens.range.county.sat.lo": {
+   "value": 46,
+   "display": "46%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, saturdays, share_hit: lowest of all windows"
+  },
+  "sens.range.county.wk.hi": {
+   "value": 62,
+   "display": "62%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, mon-fri, share_hit: highest of all windows"
+  },
+  "sens.range.county.wk.lo": {
+   "value": 50,
+   "display": "50%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, county, mon-fri, share_hit: lowest of all windows"
+  },
+  "sens.range.state.sat.hi": {
+   "value": 58,
+   "display": "58%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, saturdays, share_hit: highest of all windows"
+  },
+  "sens.range.state.sat.lo": {
+   "value": 45,
+   "display": "45%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, saturdays, share_hit: lowest of all windows"
+  },
+  "sens.range.state.wk.hi": {
+   "value": 57,
+   "display": "57%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, mon-fri, share_hit: highest of all windows"
+  },
+  "sens.range.state.wk.lo": {
+   "value": 48,
+   "display": "48%",
+   "source": "sensitivity.csv",
+   "where": "2025-26, state, mon-fri, share_hit: lowest of all windows"
+  },
+  "sens.wide.2025-26.county.sat": {
+   "value": 60,
+   "display": "60%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, saturdays"
+  },
+  "sens.wide.2025-26.county.sat.ct": {
+   "value": 15.6,
+   "display": "15.6%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, saturdays, share_cant_tell"
+  },
+  "sens.wide.2025-26.county.sat.hi": {
+   "value": 65,
+   "display": "65%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, saturdays"
+  },
+  "sens.wide.2025-26.county.sat.lo": {
+   "value": 53,
+   "display": "53",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, saturdays"
+  },
+  "sens.wide.2025-26.county.wk": {
+   "value": 62,
+   "display": "62%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, mon-fri"
+  },
+  "sens.wide.2025-26.county.wk.ct": {
+   "value": 15.1,
+   "display": "15.1%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, mon-fri, share_cant_tell"
+  },
+  "sens.wide.2025-26.county.wk.hi": {
+   "value": 68,
+   "display": "68%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, mon-fri"
+  },
+  "sens.wide.2025-26.county.wk.lo": {
+   "value": 56,
+   "display": "56",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, county, mon-fri"
+  },
+  "sens.wide.2025-26.state.sat": {
+   "value": 54,
+   "display": "54%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, saturdays"
+  },
+  "sens.wide.2025-26.state.sat.ct": {
+   "value": 1.3,
+   "display": "1.3%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, saturdays, share_cant_tell"
+  },
+  "sens.wide.2025-26.state.sat.hi": {
+   "value": 61,
+   "display": "61%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, saturdays"
+  },
+  "sens.wide.2025-26.state.sat.lo": {
+   "value": 48,
+   "display": "48",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, saturdays"
+  },
+  "sens.wide.2025-26.state.wk": {
+   "value": 57,
+   "display": "57%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, mon-fri"
+  },
+  "sens.wide.2025-26.state.wk.ct": {
+   "value": 1.2,
+   "display": "1.2%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, mon-fri, share_cant_tell"
+  },
+  "sens.wide.2025-26.state.wk.hi": {
+   "value": 64,
+   "display": "64%",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, mon-fri"
+  },
+  "sens.wide.2025-26.state.wk.lo": {
+   "value": 50,
+   "display": "50",
+   "source": "sensitivity.csv",
+   "where": "wide, 2025-26, state, mon-fri"
+  },
+  "spread.max": {
+   "value": 94,
+   "display": "94%",
+   "source": "FINDINGS.md",
+   "where": "line 12"
+  },
+  "spread.median": {
+   "value": 58,
+   "display": "58%",
+   "source": "FINDINGS.md",
+   "where": "line 12"
+  },
+  "spread.min": {
+   "value": 0,
+   "display": "0%",
+   "source": "FINDINGS.md",
+   "where": "line 12"
+  },
+  "state.AK": {
+   "value": 61,
+   "display": "61%",
+   "source": "s3_states.csv",
+   "where": "state AK, virus any, share_q14x1"
+  },
+  "state.AL": {
+   "value": 78,
+   "display": "78%",
+   "source": "s3_states.csv",
+   "where": "state AL, virus any, share_q14x1"
+  },
+  "state.AR": {
+   "value": 83,
+   "display": "83%",
+   "source": "s3_states.csv",
+   "where": "state AR, virus any, share_q14x1"
+  },
+  "state.AZ": {
+   "value": 0,
+   "display": "0%",
+   "source": "s3_states.csv",
+   "where": "state AZ, virus any, share_q14x1"
+  },
+  "state.CA": {
+   "value": 61,
+   "display": "61%",
+   "source": "s3_states.csv",
+   "where": "state CA, virus any, share_q14x1"
+  },
+  "state.CO": {
+   "value": 28,
+   "display": "28%",
+   "source": "s3_states.csv",
+   "where": "state CO, virus any, share_q14x1"
+  },
+  "state.CT": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state CT, virus any, share_q14x1"
+  },
+  "state.DC": {
+   "value": 61,
+   "display": "61%",
+   "source": "s3_states.csv",
+   "where": "state DC, virus any, share_q14x1"
+  },
+  "state.DE": {
+   "value": 61,
+   "display": "61%",
+   "source": "s3_states.csv",
+   "where": "state DE, virus any, share_q14x1"
+  },
+  "state.FL": {
+   "value": 78,
+   "display": "78%",
+   "source": "s3_states.csv",
+   "where": "state FL, virus any, share_q14x1"
+  },
+  "state.GA": {
+   "value": 39,
+   "display": "39%",
+   "source": "s3_states.csv",
+   "where": "state GA, virus any, share_q14x1"
+  },
+  "state.GU": {
+   "value": 33,
+   "display": "33%",
+   "source": "s3_states.csv",
+   "where": "state GU, virus any, share_q14x1"
+  },
+  "state.HI": {
+   "value": 56,
+   "display": "56%",
+   "source": "s3_states.csv",
+   "where": "state HI, virus any, share_q14x1"
+  },
+  "state.IA": {
+   "value": 67,
+   "display": "67%",
+   "source": "s3_states.csv",
+   "where": "state IA, virus any, share_q14x1"
+  },
+  "state.ID": {
+   "value": 33,
+   "display": "33%",
+   "source": "s3_states.csv",
+   "where": "state ID, virus any, share_q14x1"
+  },
+  "state.IL": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state IL, virus any, share_q14x1"
+  },
+  "state.IN": {
+   "value": 83,
+   "display": "83%",
+   "source": "s3_states.csv",
+   "where": "state IN, virus any, share_q14x1"
+  },
+  "state.KS": {
+   "value": 78,
+   "display": "78%",
+   "source": "s3_states.csv",
+   "where": "state KS, virus any, share_q14x1"
+  },
+  "state.KY": {
+   "value": 50,
+   "display": "50%",
+   "source": "s3_states.csv",
+   "where": "state KY, virus any, share_q14x1"
+  },
+  "state.LA": {
+   "value": 94,
+   "display": "94%",
+   "source": "s3_states.csv",
+   "where": "state LA, virus any, share_q14x1"
+  },
+  "state.MA": {
+   "value": 83,
+   "display": "83%",
+   "source": "s3_states.csv",
+   "where": "state MA, virus any, share_q14x1"
+  },
+  "state.MD": {
+   "value": 78,
+   "display": "78%",
+   "source": "s3_states.csv",
+   "where": "state MD, virus any, share_q14x1"
+  },
+  "state.ME": {
+   "value": 67,
+   "display": "67%",
+   "source": "s3_states.csv",
+   "where": "state ME, virus any, share_q14x1"
+  },
+  "state.MI": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state MI, virus any, share_q14x1"
+  },
+  "state.MN": {
+   "value": 50,
+   "display": "50%",
+   "source": "s3_states.csv",
+   "where": "state MN, virus any, share_q14x1"
+  },
+  "state.MO": {
+   "value": 56,
+   "display": "56%",
+   "source": "s3_states.csv",
+   "where": "state MO, virus any, share_q14x1"
+  },
+  "state.MS": {
+   "value": 67,
+   "display": "67%",
+   "source": "s3_states.csv",
+   "where": "state MS, virus any, share_q14x1"
+  },
+  "state.MT": {
+   "value": 22,
+   "display": "22%",
+   "source": "s3_states.csv",
+   "where": "state MT, virus any, share_q14x1"
+  },
+  "state.NC": {
+   "value": 28,
+   "display": "28%",
+   "source": "s3_states.csv",
+   "where": "state NC, virus any, share_q14x1"
+  },
+  "state.NE": {
+   "value": 78,
+   "display": "78%",
+   "source": "s3_states.csv",
+   "where": "state NE, virus any, share_q14x1"
+  },
+  "state.NH": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state NH, virus any, share_q14x1"
+  },
+  "state.NJ": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state NJ, virus any, share_q14x1"
+  },
+  "state.NM": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state NM, virus any, share_q14x1"
+  },
+  "state.NV": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state NV, virus any, share_q14x1"
+  },
+  "state.NY": {
+   "value": 50,
+   "display": "50%",
+   "source": "s3_states.csv",
+   "where": "state NY, virus any, share_q14x1"
+  },
+  "state.OH": {
+   "value": 50,
+   "display": "50%",
+   "source": "s3_states.csv",
+   "where": "state OH, virus any, share_q14x1"
+  },
+  "state.OK": {
+   "value": 56,
+   "display": "56%",
+   "source": "s3_states.csv",
+   "where": "state OK, virus any, share_q14x1"
+  },
+  "state.OR": {
+   "value": 17,
+   "display": "17%",
+   "source": "s3_states.csv",
+   "where": "state OR, virus any, share_q14x1"
+  },
+  "state.PA": {
+   "value": 17,
+   "display": "17%",
+   "source": "s3_states.csv",
+   "where": "state PA, virus any, share_q14x1"
+  },
+  "state.RI": {
+   "value": 44,
+   "display": "44%",
+   "source": "s3_states.csv",
+   "where": "state RI, virus any, share_q14x1"
+  },
+  "state.SC": {
+   "value": 0,
+   "display": "0%",
+   "source": "s3_states.csv",
+   "where": "state SC, virus any, share_q14x1"
+  },
+  "state.SD": {
+   "value": 72,
+   "display": "72%",
+   "source": "s3_states.csv",
+   "where": "state SD, virus any, share_q14x1"
+  },
+  "state.TN": {
+   "value": 94,
+   "display": "94%",
+   "source": "s3_states.csv",
+   "where": "state TN, virus any, share_q14x1"
+  },
+  "state.TX": {
+   "value": 33,
+   "display": "33%",
+   "source": "s3_states.csv",
+   "where": "state TX, virus any, share_q14x1"
+  },
+  "state.UT": {
+   "value": 22,
+   "display": "22%",
+   "source": "s3_states.csv",
+   "where": "state UT, virus any, share_q14x1"
+  },
+  "state.VA": {
+   "value": 22,
+   "display": "22%",
+   "source": "s3_states.csv",
+   "where": "state VA, virus any, share_q14x1"
+  },
+  "state.VI": {
+   "value": 22,
+   "display": "22%",
+   "source": "s3_states.csv",
+   "where": "state VI, virus any, share_q14x1"
+  },
+  "state.VT": {
+   "value": 83,
+   "display": "83%",
+   "source": "s3_states.csv",
+   "where": "state VT, virus any, share_q14x1"
+  },
+  "state.WA": {
+   "value": 28,
+   "display": "28%",
+   "source": "s3_states.csv",
+   "where": "state WA, virus any, share_q14x1"
+  },
+  "state.WI": {
+   "value": 44,
+   "display": "44%",
+   "source": "s3_states.csv",
+   "where": "state WI, virus any, share_q14x1"
+  },
+  "state.WV": {
+   "value": 39,
+   "display": "39%",
+   "source": "s3_states.csv",
+   "where": "state WV, virus any, share_q14x1"
+  },
+  "state.WY": {
+   "value": 56,
+   "display": "56%",
+   "source": "s3_states.csv",
+   "where": "state WY, virus any, share_q14x1"
+  },
+  "tai.cost": {
+   "value": 2.7,
+   "display": "$2.7 billion",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 10"
+  },
+  "tai.days": {
+   "value": 9.6,
+   "display": "9.6",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 10"
+  },
+  "tai.stays": {
+   "value": 108419,
+   "display": "108,419",
+   "source": "PAPER-DRAFT.md",
+   "where": "line 10"
+  },
+  "val.boot.n": {
+   "value": 5000,
+   "display": "5,000",
+   "source": "VALIDATION.md",
+   "where": "line 23"
+  },
+  "val.boot.seed": {
+   "value": 20261218,
+   "display": "20261218",
+   "source": "VALIDATION.md",
+   "where": "line 23"
+  },
+  "val.mismatches": {
+   "value": 0,
+   "display": "0",
+   "source": "VALIDATION.md",
+   "where": "line 5"
+  },
+  "val.recheck.n": {
+   "value": 10,
+   "display": "10",
+   "source": "VALIDATION.md",
+   "where": "line 9"
+  },
+  "val.recheck.seed": {
+   "value": 20261218,
+   "display": "20261218",
+   "source": "VALIDATION.md",
+   "where": "line 9"
+  },
+  "val.siteweeks": {
+   "value": 188734,
+   "display": "188,734",
+   "source": "VALIDATION.md",
+   "where": "line 5"
+  },
+  "win.ac.hi": {
+   "value": 14,
+   "display": "14",
+   "source": "sensitivity.csv",
+   "where": "window_id ac, last day"
+  },
+  "win.ac.lo": {
+   "value": 10,
+   "display": "10",
+   "source": "sensitivity.csv",
+   "where": "window_id ac, first day"
+  },
+  "win.carboplatin-single.hi": {
+   "value": 21,
+   "display": "21",
+   "source": "sensitivity.csv",
+   "where": "window_id carboplatin-single, last day"
+  },
+  "win.carboplatin-single.lo": {
+   "value": 21,
+   "display": "21",
+   "source": "sensitivity.csv",
+   "where": "window_id carboplatin-single, first day"
+  },
+  "win.cisplatin-pemetrexed.hi": {
+   "value": 23,
+   "display": "23",
+   "source": "sensitivity.csv",
+   "where": "window_id cisplatin-pemetrexed, last day"
+  },
+  "win.cisplatin-pemetrexed.lo": {
+   "value": 18,
+   "display": "18",
+   "source": "sensitivity.csv",
+   "where": "window_id cisplatin-pemetrexed, first day"
+  },
+  "win.default.hi": {
+   "value": 12,
+   "display": "12",
+   "source": "sensitivity.csv",
+   "where": "window_id default, last day"
+  },
+  "win.default.lo": {
+   "value": 7,
+   "display": "7",
+   "source": "sensitivity.csv",
+   "where": "window_id default, first day"
+  },
+  "win.folfox.hi": {
+   "value": 14,
+   "display": "14",
+   "source": "sensitivity.csv",
+   "where": "window_id folfox, last day"
+  },
+  "win.folfox.lo": {
+   "value": 9,
+   "display": "9",
+   "source": "sensitivity.csv",
+   "where": "window_id folfox, first day"
+  },
+  "win.narrow.hi": {
+   "value": 12,
+   "display": "12",
+   "source": "sensitivity.csv",
+   "where": "window_id narrow, last day"
+  },
+  "win.narrow.lo": {
+   "value": 8,
+   "display": "8",
+   "source": "sensitivity.csv",
+   "where": "window_id narrow, first day"
+  },
+  "win.wide.hi": {
+   "value": 14,
+   "display": "14",
+   "source": "sensitivity.csv",
+   "where": "window_id wide, last day"
+  },
+  "win.wide.lo": {
+   "value": 6,
+   "display": "6",
+   "source": "sensitivity.csv",
+   "where": "window_id wide, first day"
+  }
+ }
+}

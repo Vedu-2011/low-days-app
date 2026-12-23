@@ -1,0 +1,5 @@
+Docetaxel / cyclophosphamide (TC), 4 cycles
+C1D1: 2027-01-05
+C2D1: 2027-01-26
+C3D1: 2027-02-16
+C4D1: 2027-03-09

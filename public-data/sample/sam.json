@@ -1,0 +1,8 @@
+{
+  "_note": "SAMPLE. Sam is a made-up patient. FOLFOX every 2 weeks. ZIP 94110 is only used to pick a county for the demo.",
+  "name": "Sam",
+  "dates": ["2026-12-14", "2026-12-28"],
+  "zip": "94110",
+  "regimen": "FOLFOX",
+  "oxaliplatin": "yes"
+}

@@ -1,0 +1,999 @@
+{
+ "source": "data/research-pack state_week.csv + county_week.csv + DATA-DICTIONARY.md",
+ "cutoffs": {
+  "FluA": [
+   2.4,
+   5.5,
+   10.2,
+   15.6
+  ],
+  "COVID": [
+   2.6,
+   4.9,
+   7.9,
+   11.6
+  ],
+  "RSV": [
+   1.7,
+   3.4,
+   5.4,
+   8.1
+  ]
+ },
+ "order": [
+  "Very Low",
+  "Low",
+  "Moderate",
+  "High",
+  "Very High"
+ ],
+ "boundary_rule": "value > cutoff moves up; value == cutoff stays lower",
+ "cutoff_cases": [
+  {
+   "pathogen": "FluA",
+   "median_wval": 2.4,
+   "level": "Very Low",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 2.41,
+   "level": "Low"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 5.5,
+   "level": "Low",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 5.51,
+   "level": "Moderate"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 10.2,
+   "level": "Moderate",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 10.21,
+   "level": "High"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 15.6,
+   "level": "High",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 15.61,
+   "level": "Very High"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 0.0,
+   "level": "Very Low"
+  },
+  {
+   "pathogen": "FluA",
+   "median_wval": 99.0,
+   "level": "Very High"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 2.6,
+   "level": "Very Low",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 2.61,
+   "level": "Low"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 4.9,
+   "level": "Low",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 4.91,
+   "level": "Moderate"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 7.9,
+   "level": "Moderate",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 7.91,
+   "level": "High"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 11.6,
+   "level": "High",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 11.61,
+   "level": "Very High"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 0.0,
+   "level": "Very Low"
+  },
+  {
+   "pathogen": "COVID",
+   "median_wval": 99.0,
+   "level": "Very High"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 1.7,
+   "level": "Very Low",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 1.71,
+   "level": "Low"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 3.4,
+   "level": "Low",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 3.41,
+   "level": "Moderate"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 5.4,
+   "level": "Moderate",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 5.41,
+   "level": "High"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 8.1,
+   "level": "High",
+   "note": "exactly on a cutoff stays in the LOWER level (checked: 9,494 state rows, 7 sit on a cutoff)"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 8.11,
+   "level": "Very High"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 0.0,
+   "level": "Very Low"
+  },
+  {
+   "pathogen": "RSV",
+   "median_wval": 99.0,
+   "level": "Very High"
+  }
+ ],
+ "week_start_cases": [
+  {
+   "date": "2026-12-13",
+   "week_start": "2026-12-13",
+   "weekday": "Sunday"
+  },
+  {
+   "date": "2026-12-14",
+   "week_start": "2026-12-13",
+   "weekday": "Monday"
+  },
+  {
+   "date": "2026-12-19",
+   "week_start": "2026-12-13",
+   "weekday": "Saturday"
+  },
+  {
+   "date": "2026-12-20",
+   "week_start": "2026-12-20",
+   "weekday": "Sunday"
+  },
+  {
+   "date": "2026-12-31",
+   "week_start": "2026-12-27",
+   "weekday": "Thursday"
+  },
+  {
+   "date": "2027-01-01",
+   "week_start": "2026-12-27",
+   "weekday": "Friday"
+  },
+  {
+   "date": "2027-01-03",
+   "week_start": "2027-01-03",
+   "weekday": "Sunday"
+  },
+  {
+   "date": "2028-02-29",
+   "week_start": "2028-02-27",
+   "weekday": "Tuesday"
+  }
+ ],
+ "real_row_lookups": [
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Low",
+   "median_wval": 2.42,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2026-05-03",
+   "level": "Very Low",
+   "median_wval": 2.31,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2026-11-29",
+   "level": "Very High",
+   "median_wval": 17.78,
+   "n_sites": 2,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "Moderate",
+   "median_wval": 5.78,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2026-05-03",
+   "level": "Very Low",
+   "median_wval": 0.865,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 6.82,
+   "n_sites": 2,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Low",
+   "median_wval": 2.205,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2026-05-03",
+   "level": "Moderate",
+   "median_wval": 3.655,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06075",
+   "county": "San Francisco County",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2026-11-29",
+   "level": "Very High",
+   "median_wval": 8.64,
+   "n_sites": 2,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.85,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2026-05-03",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 6,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 6.97,
+   "n_sites": 5,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "Moderate",
+   "median_wval": 6.62,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2026-05-03",
+   "level": "Low",
+   "median_wval": 2.745,
+   "n_sites": 6,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2026-11-29",
+   "level": "High",
+   "median_wval": 9.92,
+   "n_sites": 5,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2026-05-03",
+   "level": "Low",
+   "median_wval": 2.465,
+   "n_sites": 6,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "06001",
+   "county": "Alameda County",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 4.6,
+   "n_sites": 5,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.11,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "FluA",
+   "week_start": "2026-04-19",
+   "level": "Very Low",
+   "median_wval": 1.12,
+   "n_sites": 32,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "FluA",
+   "week_start": "2026-11-08",
+   "level": "Low",
+   "median_wval": 5.44,
+   "n_sites": 5,
+   "stale_flag": "cant_tell"
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "Low",
+   "median_wval": 2.94,
+   "n_sites": 27,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "COVID",
+   "week_start": "2026-03-29",
+   "level": "Very Low",
+   "median_wval": 1.72,
+   "n_sites": 34,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "COVID",
+   "week_start": "2026-11-08",
+   "level": "Very Low",
+   "median_wval": 1.95,
+   "n_sites": 5,
+   "stale_flag": "cant_tell"
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.19,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "RSV",
+   "week_start": "2026-04-19",
+   "level": "Very Low",
+   "median_wval": 1.08,
+   "n_sites": 32,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "48201",
+   "county": "Harris County",
+   "state": "TX",
+   "pathogen": "RSV",
+   "week_start": "2026-11-08",
+   "level": "Very Low",
+   "median_wval": 1.19,
+   "n_sites": 5,
+   "stale_flag": "cant_tell"
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "FluA",
+   "week_start": "2026-04-12",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 1,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "FluA",
+   "week_start": "2026-11-15",
+   "level": "Moderate",
+   "median_wval": 7.385,
+   "n_sites": 2,
+   "stale_flag": "a_little_old"
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "Moderate",
+   "median_wval": 5.465,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "COVID",
+   "week_start": "2026-04-12",
+   "level": "Low",
+   "median_wval": 2.7,
+   "n_sites": 1,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "COVID",
+   "week_start": "2026-11-15",
+   "level": "Moderate",
+   "median_wval": 6.705,
+   "n_sites": 2,
+   "stale_flag": "a_little_old"
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 2,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "RSV",
+   "week_start": "2026-04-19",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 1,
+   "stale_flag": ""
+  },
+  {
+   "scope": "county",
+   "county_fips": "36061",
+   "county": "New York County",
+   "state": "NY",
+   "pathogen": "RSV",
+   "week_start": "2026-11-15",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 2,
+   "stale_flag": "a_little_old"
+  },
+  {
+   "scope": "state",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 80,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "CA",
+   "pathogen": "FluA",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 9.545,
+   "n_sites": 72,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "High",
+   "median_wval": 8.155,
+   "n_sites": 80,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "CA",
+   "pathogen": "COVID",
+   "week_start": "2026-11-29",
+   "level": "High",
+   "median_wval": 9.39,
+   "n_sites": 72,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 80,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "CA",
+   "pathogen": "RSV",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 4.22,
+   "n_sites": 72,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "TX",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 42,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "TX",
+   "pathogen": "FluA",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 9.93,
+   "n_sites": 39,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "TX",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "Low",
+   "median_wval": 3.89,
+   "n_sites": 64,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "TX",
+   "pathogen": "COVID",
+   "week_start": "2026-11-29",
+   "level": "High",
+   "median_wval": 11.17,
+   "n_sites": 39,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "TX",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.225,
+   "n_sites": 42,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "TX",
+   "pathogen": "RSV",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 5.04,
+   "n_sites": 39,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "NY",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 18,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "NY",
+   "pathogen": "FluA",
+   "week_start": "2026-11-29",
+   "level": "Low",
+   "median_wval": 2.9,
+   "n_sites": 58,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "NY",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "Low",
+   "median_wval": 4.75,
+   "n_sites": 137,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "NY",
+   "pathogen": "COVID",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 7.88,
+   "n_sites": 107,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "NY",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 18,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "NY",
+   "pathogen": "RSV",
+   "week_start": "2026-11-29",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 57,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "AK",
+   "pathogen": "FluA",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "AK",
+   "pathogen": "FluA",
+   "week_start": "2026-11-29",
+   "level": "Moderate",
+   "median_wval": 6.0,
+   "n_sites": 6,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "AK",
+   "pathogen": "COVID",
+   "week_start": "2025-09-28",
+   "level": "Moderate",
+   "median_wval": 5.8,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "AK",
+   "pathogen": "COVID",
+   "week_start": "2026-11-29",
+   "level": "Very High",
+   "median_wval": 15.3,
+   "n_sites": 6,
+   "stale_flag": "fresh"
+  },
+  {
+   "scope": "state",
+   "state": "AK",
+   "pathogen": "RSV",
+   "week_start": "2025-09-28",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 5,
+   "stale_flag": ""
+  },
+  {
+   "scope": "state",
+   "state": "AK",
+   "pathogen": "RSV",
+   "week_start": "2026-11-29",
+   "level": "Very Low",
+   "median_wval": 1.0,
+   "n_sites": 6,
+   "stale_flag": "fresh"
+  }
+ ],
+ "freshness_cases": [
+  {
+   "age_days": 0,
+   "freshness": "fresh"
+  },
+  {
+   "age_days": 7,
+   "freshness": "fresh"
+  },
+  {
+   "age_days": 8,
+   "freshness": "a_little_old"
+  },
+  {
+   "age_days": 14,
+   "freshness": "a_little_old"
+  },
+  {
+   "age_days": 15,
+   "freshness": "cant_tell"
+  },
+  {
+   "age_days": 30,
+   "freshness": "cant_tell"
+  }
+ ],
+ "real_freshness_examples": [
+  {
+   "county_fips": "01003",
+   "county": "Baldwin County",
+   "state": "AL",
+   "pathogen": "COVID",
+   "latest_week_start": "2026-11-22",
+   "newest_published_week": "2026-11-29",
+   "stale_flag": "fresh",
+   "level": "Very High"
+  },
+  {
+   "county_fips": "01003",
+   "county": "Baldwin County",
+   "state": "AL",
+   "pathogen": "FluA",
+   "latest_week_start": "2026-11-22",
+   "newest_published_week": "2026-11-29",
+   "stale_flag": "fresh",
+   "level": "Moderate"
+  },
+  {
+   "county_fips": "13057",
+   "county": "Cherokee County",
+   "state": "GA",
+   "pathogen": "COVID",
+   "latest_week_start": "2026-11-15",
+   "newest_published_week": "2026-11-29",
+   "stale_flag": "a_little_old",
+   "level": "Very High"
+  },
+  {
+   "county_fips": "13057",
+   "county": "Cherokee County",
+   "state": "GA",
+   "pathogen": "FluA",
+   "latest_week_start": "2026-11-15",
+   "newest_published_week": "2026-11-29",
+   "stale_flag": "a_little_old",
+   "level": "Very Low"
+  },
+  {
+   "county_fips": "01081",
+   "county": "Lee County",
+   "state": "AL",
+   "pathogen": "COVID",
+   "latest_week_start": "2026-09-06",
+   "newest_published_week": "2026-11-29",
+   "stale_flag": "cant_tell",
+   "level": "Low"
+  },
+  {
+   "county_fips": "01081",
+   "county": "Lee County",
+   "state": "AL",
+   "pathogen": "FluA",
+   "latest_week_start": "2026-09-06",
+   "newest_published_week": "2026-11-29",
+   "stale_flag": "cant_tell",
+   "level": "Very Low"
+  }
+ ]
+}

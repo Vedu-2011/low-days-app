@@ -1,0 +1,365 @@
+{
+ "note": "extra_care needs immune in {usual_low,care_team_low} AND virus High/Very High AND freshness != cant_tell (BUILD-SPEC 4.4). state null = not extra care.",
+ "rows": [
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Low",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Low",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Low",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Moderate",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Moderate",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Moderate",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "High",
+   "freshness": "fresh",
+   "state": "extra_care"
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "High",
+   "freshness": "a_little_old",
+   "state": "extra_care"
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Very High",
+   "freshness": "fresh",
+   "state": "extra_care"
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Very High",
+   "freshness": "a_little_old",
+   "state": "extra_care"
+  },
+  {
+   "immune": "usual_low",
+   "worst_virus_level": "Very High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Low",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Low",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Low",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Moderate",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Moderate",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Moderate",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "High",
+   "freshness": "fresh",
+   "state": "extra_care"
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "High",
+   "freshness": "a_little_old",
+   "state": "extra_care"
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Very High",
+   "freshness": "fresh",
+   "state": "extra_care"
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Very High",
+   "freshness": "a_little_old",
+   "state": "extra_care"
+  },
+  {
+   "immune": "care_team_low",
+   "worst_virus_level": "Very High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Low",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Low",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Low",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Moderate",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Moderate",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Moderate",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "High",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "High",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Very High",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Very High",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "later_possible",
+   "worst_virus_level": "Very High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Low",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Low",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Low",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Moderate",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Moderate",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Moderate",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "High",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "High",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Very High",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Very High",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "other",
+   "worst_virus_level": "Very High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Low",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Low",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Low",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Moderate",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Moderate",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Moderate",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "High",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "High",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "High",
+   "freshness": "cant_tell",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Very High",
+   "freshness": "fresh",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Very High",
+   "freshness": "a_little_old",
+   "state": null
+  },
+  {
+   "immune": "cant_tell",
+   "worst_virus_level": "Very High",
+   "freshness": "cant_tell",
+   "state": null
+  }
+ ]
+}

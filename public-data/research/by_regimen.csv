@@ -1,0 +1,277 @@
+regimen_id,label,window_days_after_infusion,cycle_days,n_cycles,season,level,n_units,mean_share,ci95_low,ci95_high,window_source
+default,Default usual range (app default),7-12,,1,2023-24,state,50,0.9094,0.8706,0.9436,"default, not a source"
+default,Default usual range (app default),7-12,,1,2023-24,county,676,0.8185,0.8006,0.8361,"default, not a source"
+default,Default usual range (app default),7-12,,1,2024-25,state,51,0.8131,0.7636,0.857,"default, not a source"
+default,Default usual range (app default),7-12,,1,2024-25,county,763,0.759,0.741,0.776,"default, not a source"
+default,Default usual range (app default),7-12,,1,2025-26,state,52,0.5438,0.4744,0.6068,"default, not a source"
+default,Default usual range (app default),7-12,,1,2025-26,county,788,0.598,0.5818,0.6144,"default, not a source"
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,1,2023-24,state,50,0.8388,0.7871,0.8847,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,2,2023-24,state,50,0.8941,0.8506,0.9306,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,4,2023-24,state,50,0.9094,0.8706,0.9424,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,6,2023-24,state,50,0.9129,0.8753,0.9447,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,1,2023-24,county,676,0.7091,0.6879,0.7293,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,2,2023-24,county,676,0.8141,0.7955,0.8317,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,4,2023-24,county,676,0.8669,0.8515,0.8821,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,6,2023-24,county,676,0.8773,0.8619,0.8922,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,1,2024-25,state,51,0.7566,0.6967,0.8097,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,2,2024-25,state,51,0.8616,0.8143,0.9043,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,4,2024-25,state,51,0.9389,0.9089,0.9654,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,6,2024-25,state,51,0.9493,0.9216,0.9712,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,1,2024-25,county,763,0.6544,0.636,0.6727,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,2,2024-25,county,763,0.8033,0.7854,0.8212,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,4,2024-25,county,763,0.8935,0.8768,0.9097,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,6,2024-25,county,763,0.9147,0.8984,0.9301,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,1,2025-26,state,52,0.4455,0.3825,0.5107,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,2,2025-26,state,52,0.5962,0.5235,0.6677,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,4,2025-26,state,52,0.7671,0.6912,0.8387,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,6,2025-26,state,52,0.8024,0.734,0.8643,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,1,2025-26,county,788,0.4626,0.4471,0.4782,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,2,2025-26,county,788,0.6454,0.6286,0.6626,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,4,2025-26,county,788,0.817,0.8001,0.833,fluorouracil label: nadir commonly 9-14 days
+folfox,FOLFOX (5-FU nadir 9-14),9-14,14,6,2025-26,county,788,0.8587,0.8436,0.8735,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,1,2023-24,state,50,0.8388,0.7871,0.8847,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,2,2023-24,state,50,0.8941,0.8518,0.9329,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,4,2023-24,state,50,0.9094,0.8718,0.9424,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,6,2023-24,state,50,0.9129,0.8765,0.9459,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,1,2023-24,county,676,0.7091,0.6894,0.7288,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,2,2023-24,county,676,0.8141,0.796,0.8316,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,4,2023-24,county,676,0.8669,0.851,0.882,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,6,2023-24,county,676,0.8773,0.8616,0.8924,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,1,2024-25,state,51,0.7566,0.6978,0.8108,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,2,2024-25,state,51,0.8616,0.8143,0.9031,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,4,2024-25,state,51,0.9389,0.9077,0.9666,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,6,2024-25,state,51,0.9493,0.9227,0.9712,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,1,2024-25,county,763,0.6544,0.636,0.6717,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,2,2024-25,county,763,0.8033,0.7846,0.8212,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,4,2024-25,county,763,0.8935,0.8762,0.9097,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,6,2024-25,county,763,0.9147,0.8987,0.9297,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,1,2025-26,state,52,0.4455,0.3803,0.5075,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,2,2025-26,state,52,0.5962,0.5235,0.6688,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,4,2025-26,state,52,0.7671,0.6923,0.8365,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,6,2025-26,state,52,0.8024,0.7307,0.8665,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,1,2025-26,county,788,0.4626,0.4466,0.4781,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,2,2025-26,county,788,0.6454,0.6284,0.6619,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,4,2025-26,county,788,0.817,0.8008,0.8332,fluorouracil label: nadir commonly 9-14 days
+folfirinox,FOLFIRINOX (5-FU nadir 9-14),9-14,14,6,2025-26,county,788,0.8587,0.8435,0.8732,fluorouracil label: nadir commonly 9-14 days
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,1,2023-24,state,50,0.9094,0.8694,0.9435,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,2,2023-24,state,50,0.9412,0.9094,0.9694,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,4,2023-24,state,50,0.9424,0.9106,0.9694,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,6,2023-24,state,50,0.9612,0.9353,0.9824,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,1,2023-24,county,676,0.8185,0.8004,0.8361,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,2,2023-24,county,676,0.891,0.876,0.9052,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,4,2023-24,county,676,0.9132,0.8993,0.9262,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,6,2023-24,county,676,0.921,0.9079,0.9333,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,1,2024-25,state,51,0.8131,0.7612,0.8593,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,2,2024-25,state,51,0.9366,0.8997,0.9666,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,4,2024-25,state,51,0.9769,0.9608,0.9908,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,6,2024-25,state,51,0.9815,0.9689,0.9931,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,1,2024-25,county,763,0.759,0.7412,0.7767,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,2,2024-25,county,763,0.8846,0.8672,0.9009,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,4,2024-25,county,763,0.9333,0.9175,0.9478,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,6,2024-25,county,763,0.9413,0.9265,0.9551,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,1,2025-26,state,52,0.5438,0.4776,0.6079,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,2,2025-26,state,52,0.7179,0.6474,0.7831,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,4,2025-26,state,52,0.8568,0.7927,0.9124,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,6,2025-26,state,52,0.8793,0.8194,0.9316,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,1,2025-26,county,788,0.598,0.5819,0.6136,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,2,2025-26,county,788,0.7888,0.7725,0.8044,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,4,2025-26,county,788,0.9017,0.888,0.9146,"default, not a source"
+capox,CAPOX/XELOX (no nadir in label; default),7-12,21,6,2025-26,county,788,0.9157,0.9024,0.9282,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,1,2023-24,state,50,0.9094,0.8706,0.9436,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,2,2023-24,state,50,0.9412,0.9094,0.9682,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,4,2023-24,state,50,0.9424,0.9106,0.9694,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,6,2023-24,state,50,0.9612,0.9353,0.9812,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,1,2023-24,county,676,0.8185,0.8,0.8364,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,2,2023-24,county,676,0.891,0.8758,0.9053,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,4,2023-24,county,676,0.9132,0.8991,0.926,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,6,2023-24,county,676,0.921,0.9076,0.9335,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,1,2024-25,state,51,0.8131,0.7636,0.8593,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,2,2024-25,state,51,0.9366,0.9008,0.9666,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,4,2024-25,state,51,0.9769,0.9619,0.9908,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,6,2024-25,state,51,0.9815,0.9688,0.9931,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,1,2024-25,county,763,0.759,0.7415,0.7759,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,2,2024-25,county,763,0.8846,0.8676,0.9012,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,4,2024-25,county,763,0.9333,0.918,0.9483,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,6,2024-25,county,763,0.9413,0.9266,0.9548,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,1,2025-26,state,52,0.5438,0.4776,0.6079,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,2,2025-26,state,52,0.7179,0.6474,0.7831,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,4,2025-26,state,52,0.8568,0.7916,0.9113,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,6,2025-26,state,52,0.8793,0.8162,0.9316,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,1,2025-26,county,788,0.598,0.5822,0.6136,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,2,2025-26,county,788,0.7888,0.7722,0.8042,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,4,2025-26,county,788,0.9017,0.8878,0.915,"default, not a source"
+capecitabine,Capecitabine (default),7-12,21,6,2025-26,county,788,0.9157,0.9021,0.9285,"default, not a source"
+gemcitabine,"Gemcitabine (default, cycle unknown)",7-12,,1,2023-24,state,50,0.9094,0.8717,0.9459,"default, not a source"
+gemcitabine,"Gemcitabine (default, cycle unknown)",7-12,,1,2023-24,county,676,0.8185,0.7999,0.8364,"default, not a source"
+gemcitabine,"Gemcitabine (default, cycle unknown)",7-12,,1,2024-25,state,51,0.8131,0.7601,0.8593,"default, not a source"
+gemcitabine,"Gemcitabine (default, cycle unknown)",7-12,,1,2024-25,county,763,0.759,0.7402,0.7765,"default, not a source"
+gemcitabine,"Gemcitabine (default, cycle unknown)",7-12,,1,2025-26,state,52,0.5438,0.4786,0.609,"default, not a source"
+gemcitabine,"Gemcitabine (default, cycle unknown)",7-12,,1,2025-26,county,788,0.598,0.5825,0.6142,"default, not a source"
+ac,AC (doxorubicin nadir 10-14),10-14,21,1,2023-24,state,50,0.8388,0.7882,0.8847,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,2,2023-24,state,50,0.8965,0.8553,0.9329,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,4,2023-24,state,50,0.9012,0.8612,0.9376,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,6,2023-24,state,50,0.9247,0.8894,0.9553,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,1,2023-24,county,676,0.7091,0.6884,0.7295,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,2,2023-24,county,676,0.8142,0.7961,0.8319,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,4,2023-24,county,676,0.8516,0.8349,0.8679,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,6,2023-24,county,676,0.8673,0.8509,0.8835,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,1,2024-25,state,51,0.7566,0.699,0.8108,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,2,2024-25,state,51,0.8939,0.8489,0.9343,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,4,2024-25,state,51,0.9412,0.9077,0.9689,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,6,2024-25,state,51,0.9481,0.9193,0.9735,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,1,2024-25,county,763,0.6544,0.6367,0.6729,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,2,2024-25,county,763,0.821,0.8021,0.8388,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,4,2024-25,county,763,0.8935,0.876,0.9096,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,6,2024-25,county,763,0.9056,0.889,0.9213,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,1,2025-26,state,52,0.4455,0.3825,0.5085,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,2,2025-26,state,52,0.6293,0.5545,0.6998,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,4,2025-26,state,52,0.7767,0.7051,0.8429,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,6,2025-26,state,52,0.7991,0.7308,0.8611,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,1,2025-26,county,788,0.4626,0.4468,0.4781,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,2,2025-26,county,788,0.6652,0.6473,0.6825,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,4,2025-26,county,788,0.807,0.7895,0.8235,doxorubicin label: nadir 10-14 days
+ac,AC (doxorubicin nadir 10-14),10-14,21,6,2025-26,county,788,0.8311,0.8142,0.8478,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,1,2023-24,state,50,0.8388,0.7894,0.8859,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,2,2023-24,state,50,0.8965,0.8553,0.9329,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,4,2023-24,state,50,0.9012,0.86,0.9365,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,6,2023-24,state,50,0.9247,0.8894,0.9553,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,1,2023-24,county,676,0.7091,0.6887,0.7292,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,2,2023-24,county,676,0.8142,0.7962,0.8319,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,4,2023-24,county,676,0.8516,0.8349,0.8675,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,6,2023-24,county,676,0.8673,0.8508,0.884,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,1,2024-25,state,51,0.7566,0.6978,0.8108,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,2,2024-25,state,51,0.8939,0.8477,0.9354,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,4,2024-25,state,51,0.9412,0.9089,0.9689,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,6,2024-25,state,51,0.9481,0.9193,0.9723,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,1,2024-25,county,763,0.6544,0.6366,0.6719,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,2,2024-25,county,763,0.821,0.8027,0.8389,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,4,2024-25,county,763,0.8935,0.8763,0.9096,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,6,2024-25,county,763,0.9056,0.8884,0.9213,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,1,2025-26,state,52,0.4455,0.3814,0.5107,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,2,2025-26,state,52,0.6293,0.5556,0.6987,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,4,2025-26,state,52,0.7767,0.7073,0.8451,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,6,2025-26,state,52,0.7991,0.7308,0.8643,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,1,2025-26,county,788,0.4626,0.4468,0.4781,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,2,2025-26,county,788,0.6652,0.6475,0.6825,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,4,2025-26,county,788,0.807,0.7895,0.8235,doxorubicin label: nadir 10-14 days
+r-chop,R-CHOP (doxorubicin nadir 10-14),10-14,21,6,2025-26,county,788,0.8311,0.8143,0.8473,doxorubicin label: nadir 10-14 days
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,1,2023-24,state,50,0.9094,0.8694,0.9435,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,2,2023-24,state,50,0.9412,0.9082,0.9682,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,4,2023-24,state,50,0.9424,0.9094,0.9694,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,6,2023-24,state,50,0.9612,0.9353,0.9812,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,1,2023-24,county,676,0.8185,0.7997,0.8367,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,2,2023-24,county,676,0.891,0.8763,0.9056,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,4,2023-24,county,676,0.9132,0.899,0.9266,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,6,2023-24,county,676,0.921,0.9075,0.934,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,1,2024-25,state,51,0.8131,0.7624,0.8593,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,2,2024-25,state,51,0.9366,0.9008,0.9666,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,4,2024-25,state,51,0.9769,0.9608,0.9908,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,6,2024-25,state,51,0.9815,0.9677,0.9931,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,1,2024-25,county,763,0.759,0.7407,0.7758,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,2,2024-25,county,763,0.8846,0.8675,0.9009,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,4,2024-25,county,763,0.9333,0.9177,0.9476,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,6,2024-25,county,763,0.9413,0.9269,0.9546,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,1,2025-26,state,52,0.5438,0.4776,0.609,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,2,2025-26,state,52,0.7179,0.6485,0.7842,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,4,2025-26,state,52,0.8568,0.7927,0.9113,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,6,2025-26,state,52,0.8793,0.8162,0.9306,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,1,2025-26,county,788,0.598,0.5819,0.6139,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,2,2025-26,county,788,0.7888,0.7731,0.8046,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,4,2025-26,county,788,0.9017,0.8879,0.9155,docetaxel label: median nadir 7 days (window 7-12 is the default)
+tc,TC (docetaxel median nadir day 7; default 7-12),7-12,21,6,2025-26,county,788,0.9157,0.9023,0.9282,docetaxel label: median nadir 7 days (window 7-12 is the default)
+carbo-paclitaxel-d11,"Carboplatin+paclitaxel, paclitaxel nadir day 11",11-11,,1,2023-24,state,50,0.8388,0.7871,0.8859,paclitaxel label: median nadir 11 days
+carbo-paclitaxel-d11,"Carboplatin+paclitaxel, paclitaxel nadir day 11",11-11,,1,2023-24,county,676,0.7091,0.6884,0.7294,paclitaxel label: median nadir 11 days
+carbo-paclitaxel-d11,"Carboplatin+paclitaxel, paclitaxel nadir day 11",11-11,,1,2024-25,state,51,0.7566,0.6967,0.8086,paclitaxel label: median nadir 11 days
+carbo-paclitaxel-d11,"Carboplatin+paclitaxel, paclitaxel nadir day 11",11-11,,1,2024-25,county,763,0.6544,0.6364,0.6729,paclitaxel label: median nadir 11 days
+carbo-paclitaxel-d11,"Carboplatin+paclitaxel, paclitaxel nadir day 11",11-11,,1,2025-26,state,52,0.4455,0.3814,0.5085,paclitaxel label: median nadir 11 days
+carbo-paclitaxel-d11,"Carboplatin+paclitaxel, paclitaxel nadir day 11",11-11,,1,2025-26,county,788,0.4626,0.4471,0.4785,paclitaxel label: median nadir 11 days
+carbo-paclitaxel-d21,"Carboplatin+paclitaxel, carboplatin nadir day 21",21-21,,1,2023-24,state,50,0.8094,0.7588,0.8565,carboplatin label: median nadir day 21
+carbo-paclitaxel-d21,"Carboplatin+paclitaxel, carboplatin nadir day 21",21-21,,1,2023-24,county,676,0.6908,0.6703,0.7103,carboplatin label: median nadir day 21
+carbo-paclitaxel-d21,"Carboplatin+paclitaxel, carboplatin nadir day 21",21-21,,1,2024-25,state,51,0.7739,0.714,0.827,carboplatin label: median nadir day 21
+carbo-paclitaxel-d21,"Carboplatin+paclitaxel, carboplatin nadir day 21",21-21,,1,2024-25,county,763,0.669,0.6501,0.6869,carboplatin label: median nadir day 21
+carbo-paclitaxel-d21,"Carboplatin+paclitaxel, carboplatin nadir day 21",21-21,,1,2025-26,state,52,0.4562,0.391,0.5235,carboplatin label: median nadir day 21
+carbo-paclitaxel-d21,"Carboplatin+paclitaxel, carboplatin nadir day 21",21-21,,1,2025-26,county,788,0.4774,0.4616,0.4937,carboplatin label: median nadir day 21
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,1,2023-24,state,50,0.8612,0.8165,0.9,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,2,2023-24,state,50,0.8753,0.8329,0.9118,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,4,2023-24,state,50,0.8824,0.8435,0.9176,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,6,2023-24,state,50,0.9271,0.8929,0.9576,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,1,2023-24,county,676,0.7899,0.7712,0.808,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,2,2023-24,county,676,0.8493,0.8335,0.865,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,4,2023-24,county,676,0.8697,0.8535,0.8847,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,6,2023-24,county,676,0.8908,0.8755,0.9053,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,1,2024-25,state,51,0.8512,0.8028,0.895,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,2,2024-25,state,51,0.9216,0.8847,0.9527,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,4,2024-25,state,51,0.9423,0.9181,0.9642,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,6,2024-25,state,51,0.9481,0.9239,0.97,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,1,2024-25,county,763,0.7925,0.7746,0.8105,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,2,2024-25,county,763,0.884,0.8669,0.9001,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,4,2024-25,county,763,0.9178,0.9022,0.9322,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,6,2024-25,county,763,0.926,0.911,0.9396,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,1,2025-26,state,52,0.5769,0.5064,0.6464,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,2,2025-26,state,52,0.7297,0.656,0.7981,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,4,2025-26,state,52,0.8056,0.7404,0.8643,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,6,2025-26,state,52,0.8216,0.7585,0.8782,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,1,2025-26,county,788,0.6344,0.617,0.6515,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,2,2025-26,county,788,0.8005,0.7841,0.8171,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,4,2025-26,county,788,0.8683,0.8538,0.8822,cisplatin label: nadirs between days 18 to 23
+cisplatin-pemetrexed,Cisplatin+pemetrexed (cisplatin nadir day 18-23),18-23,21,6,2025-26,county,788,0.8797,0.8654,0.8937,cisplatin label: nadirs between days 18 to 23
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,1,2023-24,state,50,0.8094,0.76,0.8565,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,2,2023-24,state,50,0.8541,0.8082,0.8953,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,4,2023-24,state,50,0.8729,0.8306,0.9094,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,6,2023-24,state,50,0.9518,0.9165,0.9788,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,1,2023-24,county,676,0.6908,0.6699,0.7108,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,2,2023-24,county,676,0.7846,0.766,0.8032,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,4,2023-24,county,676,0.8144,0.7973,0.8325,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,6,2023-24,county,676,0.8688,0.8515,0.8851,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,1,2024-25,state,51,0.7739,0.7151,0.8293,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,2,2024-25,state,51,0.8847,0.8397,0.925,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,4,2024-25,state,51,0.9135,0.872,0.9469,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,6,2024-25,state,51,0.9262,0.8847,0.9596,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,1,2024-25,county,763,0.669,0.6507,0.6871,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,2,2024-25,county,763,0.8137,0.7952,0.8312,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,4,2024-25,county,763,0.8706,0.8531,0.8872,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,6,2024-25,county,763,0.8838,0.8674,0.8995,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,1,2025-26,state,52,0.4562,0.3889,0.5225,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,2,2025-26,state,52,0.6485,0.5726,0.7244,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,4,2025-26,state,52,0.7254,0.6506,0.7959,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,6,2025-26,state,52,0.7404,0.6667,0.8109,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,1,2025-26,county,788,0.4774,0.4614,0.4938,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,2,2025-26,county,788,0.6791,0.6615,0.6968,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,4,2025-26,county,788,0.7659,0.7479,0.7833,carboplatin label: median nadir day 21
+carboplatin-single,Carboplatin single (median nadir day 21),21-21,28,6,2025-26,county,788,0.78,0.7624,0.7977,carboplatin label: median nadir day 21
+generic-q14,"Generic q14 days, default window",7-12,14,2,2023-24,state,50,0.94,0.9071,0.9682,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,4,2023-24,state,50,0.9447,0.9118,0.9718,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,6,2023-24,state,50,0.9471,0.9153,0.9718,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,2,2023-24,county,676,0.8882,0.8731,0.9025,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,4,2023-24,county,676,0.9218,0.9086,0.9345,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,6,2023-24,county,676,0.9263,0.9132,0.9391,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,2,2024-25,state,51,0.9089,0.8696,0.9412,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,4,2024-25,state,51,0.9758,0.9585,0.9896,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,6,2024-25,state,51,0.9839,0.9712,0.9942,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,2,2024-25,county,763,0.87,0.8531,0.8856,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,4,2024-25,county,763,0.9315,0.9156,0.9458,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,6,2024-25,county,763,0.9445,0.9294,0.9585,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,2,2025-26,state,52,0.6774,0.6068,0.7436,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,4,2025-26,state,52,0.8355,0.7682,0.8964,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,6,2025-26,state,52,0.8739,0.8109,0.9263,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,2,2025-26,county,788,0.7639,0.7485,0.779,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,4,2025-26,county,788,0.9057,0.8923,0.9186,"default, not a source"
+generic-q14,"Generic q14 days, default window",7-12,14,6,2025-26,county,788,0.932,0.9196,0.9437,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,2,2023-24,state,50,0.9412,0.9082,0.9682,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,4,2023-24,state,50,0.9424,0.9106,0.9706,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,6,2023-24,state,50,0.9612,0.9353,0.9824,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,2,2023-24,county,676,0.891,0.8757,0.9051,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,4,2023-24,county,676,0.9132,0.8993,0.9266,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,6,2023-24,county,676,0.921,0.9081,0.934,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,2,2024-25,state,51,0.9366,0.8985,0.9666,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,4,2024-25,state,51,0.9769,0.9608,0.9908,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,6,2024-25,state,51,0.9815,0.9689,0.9931,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,2,2024-25,county,763,0.8846,0.867,0.9006,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,4,2024-25,county,763,0.9333,0.918,0.9473,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,6,2024-25,county,763,0.9413,0.9263,0.9551,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,2,2025-26,state,52,0.7179,0.6464,0.7821,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,4,2025-26,state,52,0.8568,0.7927,0.9135,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,6,2025-26,state,52,0.8793,0.8152,0.9316,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,2,2025-26,county,788,0.7888,0.7724,0.8046,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,4,2025-26,county,788,0.9017,0.8884,0.915,"default, not a source"
+generic-q21,"Generic q21 days, default window",7-12,21,6,2025-26,county,788,0.9157,0.9024,0.9282,"default, not a source"

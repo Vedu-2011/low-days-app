@@ -1,0 +1,6 @@
+gem/cis?? hmm not sure
+C1D1 - 12.10.26
+C1D8 - 12.17.26
+C2D1 - 1.7.27
+C2D8 - 1.14.27
+(cis only on D1)

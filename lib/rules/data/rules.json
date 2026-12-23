@@ -1,0 +1,309 @@
+[
+  {
+    "id": "nadir-cdc",
+    "kind": "nadir",
+    "start_day": 7,
+    "end_day": 12,
+    "text": "Your white blood cell count is usually lowest about 7 to 12 days after chemo. Your care team can tell you your own days.",
+    "source_url": "https://www.cdc.gov/cancer-preventing-infections/patients/neutropenia.html",
+    "quote": "Neutropenia often occurs between 7 and 12 days after you receive chemotherapy.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "nadir-oncolink",
+    "kind": "nadir",
+    "start_day": 7,
+    "end_day": 12,
+    "text": "OncoLink says the same: low counts happen about 7 to 12 days after treatment.",
+    "source_url": "https://www.oncolink.org/support/side-effects/low-blood-counts/neutropenia",
+    "quote": "For chemotherapy, low counts happen about 7-12 days after treatment.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "nadir-oncolink-narrow",
+    "kind": "nadir",
+    "start_day": 7,
+    "end_day": 10,
+    "text": "Another OncoLink page says 7 to 10 days. The app uses the wider 7 to 12 so it never under-warns.",
+    "source_url": "https://www.oncolink.org/support/side-effects/low-blood-counts/all-about-neutropenia",
+    "quote": "Nadir often occurs 7-10 days after chemotherapy.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "nadir-varies",
+    "kind": "nadir-note",
+    "start_day": null,
+    "end_day": null,
+    "text": "The usual range can be different for different chemo drugs. Your care team knows yours.",
+    "source_url": "https://www.cdc.gov/cancer-preventing-infections/patients/neutropenia.html",
+    "quote": "This period can be different depending upon the chemotherapy you get.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "platinum-later-cisplatin",
+    "kind": "nadir-later",
+    "start_day": 18,
+    "end_day": 23,
+    "text": "If you take cisplatin, your lowest days may be later than 7 to 12. The drug label says days 18 to 23, and as late as day 45 for some people. Yours may be later. Ask your care team.",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00396546-6a80-4b9f-a5f8-c22c1d1bb173",
+    "quote": "occur between days 18 to 23 (range 7.5 to 45)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "platinum-later-carboplatin",
+    "kind": "nadir-later",
+    "start_day": 21,
+    "end_day": 21,
+    "text": "If you take carboplatin, your lowest day may be later than 7 to 12. The drug label says about day 21. Yours may be later. Ask your care team.",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48aa7ef3-9f44-2a08-e054-00144ff88e88",
+    "quote": "Median nadir occurs at day 21",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "fever-call",
+    "kind": "fever",
+    "start_day": null,
+    "end_day": null,
+    "text": "A temperature of 100.4°F (38°C) or higher during chemo is an emergency. Call your care team right away, even at night.",
+    "source_url": "https://www.cdc.gov/cancer-preventing-infections/patients/fever.html",
+    "quote": "Call your doctor immediately if you have a temperature of 100.4ºF (38ºC) or higher.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "fever-night",
+    "kind": "fever",
+    "start_day": null,
+    "end_day": null,
+    "text": "Do not wait until morning. Keep your care team's after-hours number with you.",
+    "source_url": "https://www.cdc.gov/cancer-preventing-infections/patients/index.html",
+    "quote": "Call your doctor right away, even if this happens in the middle of the night.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "cold-window",
+    "kind": "cold",
+    "start_day": 0,
+    "end_day": 6,
+    "text": "If your regimen has oxaliplatin, cold can set off tingling or pain in hands, feet, mouth and throat. In one study it was worst around day 3.",
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/26282635/",
+    "quote": "Acute symptoms peaked at day 3 and improved",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "cold-label-onset",
+    "kind": "cold",
+    "start_day": 0,
+    "end_day": 14,
+    "text": "The drug label says cold sensitivity starts within hours or 2 days of a dose and can take up to 14 days to go away.",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e51a62ba-d163-4c57-835c-8c86cf097e40",
+    "quote": "occurs within hours or 2 days following a dose, resolves within 14 days",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "cold-avoid",
+    "kind": "precaution",
+    "start_day": 0,
+    "end_day": 6,
+    "text": "With oxaliplatin: avoid cold air, cold drinks, ice and cold objects. Wear a scarf, gloves and warm clothes outside.",
+    "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e51a62ba-d163-4c57-835c-8c86cf097e40",
+    "quote": "Avoid cold temperatures and cold objects.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "pre-hands",
+    "kind": "precaution",
+    "start_day": null,
+    "end_day": null,
+    "text": "Wash your hands often with soap and water, and ask visitors and people at home to do the same.",
+    "source_url": "https://www.cdc.gov/cancer-preventing-infections/patients/clean-hands.html",
+    "quote": "Use soap and water to wash your hands.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "pre-crowds",
+    "kind": "precaution",
+    "start_day": 7,
+    "end_day": 12,
+    "text": "When your counts are low, stay away from big crowds. If you must go out, go when it is quiet.",
+    "source_url": "https://www.oncolink.org/support/side-effects/low-blood-counts/neutropenia",
+    "quote": "Avoid large crowds where you may come in contact with germs",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "pre-crowds-cdc",
+    "kind": "precaution",
+    "start_day": 7,
+    "end_day": 12,
+    "text": "CDC's fact sheet says the same: try to avoid crowded places and people who are sick.",
+    "source_url": "https://www.cdc.gov/cancer-preventing-infections/media/pdf/neutropenia.pdf",
+    "quote": "Try to avoid crowded places and contact with people who are sick.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "pre-sick",
+    "kind": "precaution",
+    "start_day": 7,
+    "end_day": 12,
+    "text": "Stay away from anyone who is sick, even someone in your own home.",
+    "source_url": "https://www.oncolink.org/support/side-effects/low-blood-counts/neutropenia",
+    "quote": "Avoid anyone who is sick, including other people in your household who are sick.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "pre-household-flu-shot",
+    "kind": "precaution",
+    "start_day": null,
+    "end_day": null,
+    "text": "People who live with you or care for you should get a yearly flu shot (the shot, not the nasal spray). It helps protect you.",
+    "source_url": "https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment",
+    "quote": "Get the regular flu shot, not the nasal spray.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "pre-household-flu-cdc",
+    "kind": "precaution",
+    "start_day": null,
+    "end_day": null,
+    "text": "CDC agrees: the people around you getting a flu shot may keep you from getting sick.",
+    "source_url": "https://www.cdc.gov/flu/highrisk/flu-cancer.html",
+    "quote": "people who live with or care for cancer patients to be vaccinated against seasonal flu",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "pre-own-vaccines",
+    "kind": "precaution",
+    "start_day": null,
+    "end_day": null,
+    "text": "Ask your care team before you get any vaccine yourself. The app never tells you to get or skip one.",
+    "source_url": "https://www.oncolink.org/support/side-effects/low-blood-counts/neutropenia",
+    "quote": "Do not get any vaccines without first talking with your healthcare team.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "act-mask",
+    "kind": "action",
+    "start_day": null,
+    "end_day": null,
+    "text": "Wear a mask if you go out, and to clinic or hospital visits.",
+    "source_url": "https://www.cancer.org/cancer/side-effects/infections.html",
+    "quote": "Avoid large crowds and people who are sick. Wear a mask if you go out.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "act-mask-clinic",
+    "kind": "action",
+    "start_day": null,
+    "end_day": null,
+    "text": "Wear a face mask at the doctor, clinic or emergency room. It protects you from other sick people.",
+    "source_url": "https://www.cancer.org/cancer/side-effects/infections.html",
+    "quote": "wear a face mask to protect yourself from other sick people.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "act-crowds-nci",
+    "kind": "action",
+    "start_day": null,
+    "end_day": null,
+    "text": "Stay away from people who are sick or have a cold. Skip crowds.",
+    "source_url": "https://www.cancer.gov/about-cancer/treatment/side-effects/infection",
+    "quote": "Stay away from people who are sick or have a cold. Avoid crowds",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "act-household-vax",
+    "kind": "action",
+    "start_day": null,
+    "end_day": null,
+    "text": "People who live with you or spend a lot of time with you should keep their own vaccines up to date. This helps protect you.",
+    "source_url": "https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment",
+    "quote": "stay up to date on your own vaccines. This helps protect them.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "act-own-vax-timing",
+    "kind": "action",
+    "start_day": null,
+    "end_day": null,
+    "text": "Ask your care team when is the best time for your own flu and COVID shots.",
+    "source_url": "https://www.cancer.org/cancer/side-effects/infections/vaccination-during-cancer-treatment",
+    "quote": "Your cancer care team will tell you the best time to get vaccinated.",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "override-care-team",
+    "kind": "override",
+    "start_day": null,
+    "end_day": null,
+    "text": "If you type the low days your care team gave you, the app uses them instead of 7 to 12 for that cycle and says \"from your care team\".",
+    "decision": "A choice made for this app: your care team's numbers win over the usual range, and no unmarked day is ever treated as a promise that nothing can happen.",
+    "source_url": null,
+    "quote": null,
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "phone-device-only",
+    "kind": "privacy",
+    "start_day": null,
+    "end_day": null,
+    "text": "The care team phone number you type stays on your phone. It is never sent anywhere.",
+    "decision": "A choice made for this app: your care team's number stays on your own phone.",
+    "source_url": null,
+    "quote": null,
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "photo-not-kept",
+    "kind": "privacy",
+    "start_day": null,
+    "end_day": null,
+    "text": "A calendar photo is read once and thrown away. Only the dates you confirm are used.",
+    "decision": "A choice made for this app: a photo is read once by an AI reader and then thrown away.",
+    "source_url": null,
+    "quote": null,
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "share-link-opaque",
+    "kind": "privacy",
+    "start_day": null,
+    "end_day": null,
+    "text": "A share link does not show your ZIP code or dates in plain words.",
+    "decision": "A choice made for this app: a share link holds a short code, not your dates or ZIP code.",
+    "source_url": null,
+    "quote": null,
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "virus-weekly",
+    "kind": "display",
+    "start_day": null,
+    "end_day": null,
+    "text": "Virus levels in sewer water are shown by week, never by day.",
+    "decision": "A choice made for this app: CDC wastewater is sampled about 1 to 2 times a week, so the app shows weekly levels only.",
+    "source_url": null,
+    "quote": null,
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "no-delay-treatment",
+    "kind": "limit",
+    "start_day": null,
+    "end_day": null,
+    "text": "The app never suggests delaying, skipping or changing treatment. If asked, it says: talk to your care team.",
+    "decision": "A choice made for this app: it never tells anyone to pause or change treatment. Ask your care team.",
+    "source_url": null,
+    "quote": null,
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "clinic-line",
+    "kind": "display",
+    "start_day": null,
+    "end_day": null,
+    "text": "A clinic view shows one line only. See CLINIC-LINE.md.",
+    "decision": "A choice made for this app: the clinic line shows only what someone can act on.",
+    "source_url": null,
+    "quote": null,
+    "date_checked": "2026-12-17"
+  }
+]

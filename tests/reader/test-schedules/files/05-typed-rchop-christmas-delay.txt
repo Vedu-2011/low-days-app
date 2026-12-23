@@ -1,0 +1,7 @@
+R-CHOP, 6 cycles. Cycle 3 moved 2 days later because of the clinic holiday schedule.
+Cycle 1: Mon Nov 16, 2026
+Cycle 2: Mon Dec 7, 2026
+Cycle 3: Wed Dec 30, 2026
+Cycle 4: Wed Jan 20, 2027
+Cycle 5: Wed Feb 10, 2027
+Cycle 6: Wed Mar 3, 2027

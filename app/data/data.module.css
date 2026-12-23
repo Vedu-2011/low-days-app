@@ -1,0 +1,10 @@
+/* /data page only. Download links get a 44px tap row; the "start here" box is a tinted card, no border. */
+.files a { display: inline-flex; align-items: center; min-height: 44px; padding-block: 4px; overflow-wrap: anywhere; }
+.start { background: var(--chemo-tint); border-radius: 16px; padding: 16px 20px; margin: 16px 0 24px; }
+.start h2 { margin-top: 0; }
+.start ul { margin: 0; padding-left: 1.25rem; list-style: disc; }
+.start li { margin: 0 0 10px; display: list-item; }
+.start li:last-child { margin-bottom: 0; }
+.figs { list-style: none; padding: 0; margin: 0; }
+.figs li { min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; gap: 0 6px; }
+.figs a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }

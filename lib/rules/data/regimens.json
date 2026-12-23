@@ -1,0 +1,348 @@
+[
+  {
+    "id": "folfox",
+    "name": "FOLFOX",
+    "aliases": [
+      "mFOLFOX6",
+      "FOLFOX6",
+      "FOLFOX4"
+    ],
+    "drugs": [
+      "oxaliplatin",
+      "fluorouracil",
+      "leucovorin"
+    ],
+    "has_oxaliplatin": true,
+    "cycle_days": 14,
+    "cycle_note": "Every 2 weeks (oxaliplatin label).",
+    "nadir_range": null,
+    "nadir_note": "No regimen-level nadir in a source I opened. Fluorouracil label: neutrophil nadir commonly 9-14 days after a dose. App shows usual 7-12 plus this note.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e51a62ba-d163-4c57-835c-8c86cf097e40",
+        "quote": "Administer Oxaliplatin in combination with fluorouracil and leucovorin every 2 weeks."
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=beb8c6c5-4b6e-4770-b6d4-718e33c7a2ff",
+        "quote": "The nadir in neutrophil counts commonly occurs between 9 and 14 days after fluorouracil administration."
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "capox",
+    "name": "CAPOX / XELOX",
+    "aliases": [
+      "XELOX",
+      "CapeOx"
+    ],
+    "drugs": [
+      "capecitabine",
+      "oxaliplatin"
+    ],
+    "has_oxaliplatin": true,
+    "cycle_days": 21,
+    "cycle_note": "Capecitabine twice a day for the first 14 days of each 21-day cycle, with oxaliplatin on day 1 (Xeloda label).",
+    "nadir_range": null,
+    "nadir_note": "No nadir days in the capecitabine label I opened. App shows usual 7-12.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5",
+        "quote": "In combination with Oxaliplatin-Containing Regimens: 1,000 mg/m 2 orally twice daily for the first 14 days of each 21-day cycle"
+      },
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5",
+        "quote": "in combination with oxaliplatin 130 mg/m 2 administered intravenously on day 1 of each cycle"
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "ac",
+    "name": "AC",
+    "aliases": [
+      "AC-T",
+      "dose-dense AC"
+    ],
+    "drugs": [
+      "doxorubicin",
+      "cyclophosphamide"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": 21,
+    "cycle_note": "AC every 3 weeks for 4 cycles in the doxorubicin label's adjuvant study. Some centers give it every 2 weeks (dose-dense); no source opened, so the app asks the person for their own dates.",
+    "nadir_range": null,
+    "nadir_note": "Doxorubicin label: with a 21-day schedule, neutrophil nadir 10-14 days, recovery usually by day 21. Cyclophosphamide label: nadir usually weeks 1-2. App shows usual 7-12 plus these notes.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00634b2b-4e48-4178-8877-28582af894ad",
+        "quote": "(AC) every 3 weeks for 4 cycles"
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00634b2b-4e48-4178-8877-28582af894ad",
+        "quote": "the neutrophil count reaches its nadir 10 to 14 days after administration with recovery usually occurring by day 21"
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8627c83f-c057-495d-9f78-8b67bda97b3e",
+        "quote": "The nadirs of the reduction in leukocyte count and thrombocyte count are usually reached in weeks 1 and 2 of treatment."
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "tc",
+    "name": "TC",
+    "aliases": [
+      "Taxotere Cytoxan",
+      "docetaxel cyclophosphamide"
+    ],
+    "drugs": [
+      "docetaxel",
+      "cyclophosphamide"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": 21,
+    "cycle_note": "Every 3 weeks (US Oncology 9735 abstract, J Clin Oncol 2009).",
+    "nadir_range": null,
+    "nadir_note": "Docetaxel label: median time to nadir 7 days. Cyclophosphamide label: weeks 1-2. App shows usual 7-12 plus these notes.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/19204201/",
+        "quote": "administered by intravenous infusion every 3 weeks."
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2fb017fd-e55e-43ef-9024-07f2d412b37b",
+        "quote": "The median time to nadir was 7 days"
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8627c83f-c057-495d-9f78-8b67bda97b3e",
+        "quote": "The nadirs of the reduction in leukocyte count and thrombocyte count are usually reached in weeks 1 and 2 of treatment."
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "carbo-paclitaxel",
+    "name": "Carboplatin + paclitaxel",
+    "aliases": [
+      "carbo/taxol",
+      "TC (ovarian)",
+      "paclitaxel carboplatin"
+    ],
+    "drugs": [
+      "carboplatin",
+      "paclitaxel"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": null,
+    "cycle_note": "No source I opened gives the combination cycle length. The app asks the person for their own dates.",
+    "nadir_range": null,
+    "nadir_note": "Paclitaxel label: neutrophil nadirs at a median of 11 days. Carboplatin label: median nadir at day 21 for single-agent carboplatin, so the low point can be LATER than 7-12. App must say 'ask your care team'.",
+    "sources": [
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ea28753a-8631-460a-bfdc-b101eb8ac84a",
+        "quote": "Neutrophil nadirs occurred at a median of 11 days."
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48aa7ef3-9f44-2a08-e054-00144ff88e88",
+        "quote": "Median nadir occurs at day 21 in patients receiving single agent carboplatin."
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "r-chop",
+    "name": "R-CHOP",
+    "aliases": [
+      "CHOP-R",
+      "RCHOP",
+      "R CHOP"
+    ],
+    "drugs": [
+      "rituximab",
+      "cyclophosphamide",
+      "doxorubicin",
+      "vincristine",
+      "prednisone"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": 21,
+    "cycle_note": "Each CHOP cycle lasting 21 days in the rituximab label's lymphoma study.",
+    "nadir_range": null,
+    "nadir_note": "Doxorubicin label: nadir 10-14 days on a 21-day schedule. Cyclophosphamide label: weeks 1-2. Vincristine label: none found. App shows usual 7-12 plus these notes.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b172773b-3905-4a1c-ad95-bab4b6126563",
+        "quote": "each cycle lasting 21 days"
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00634b2b-4e48-4178-8877-28582af894ad",
+        "quote": "the neutrophil count reaches its nadir 10 to 14 days after administration with recovery usually occurring by day 21"
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8627c83f-c057-495d-9f78-8b67bda97b3e",
+        "quote": "The nadirs of the reduction in leukocyte count and thrombocyte count are usually reached in weeks 1 and 2 of treatment."
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "folfirinox",
+    "name": "FOLFIRINOX",
+    "aliases": [
+      "mFOLFIRINOX"
+    ],
+    "drugs": [
+      "oxaliplatin",
+      "irinotecan",
+      "leucovorin",
+      "fluorouracil"
+    ],
+    "has_oxaliplatin": true,
+    "cycle_days": 14,
+    "cycle_note": "Every 2 weeks (Conroy, N Engl J Med 2011, abstract).",
+    "nadir_range": null,
+    "nadir_note": "No regimen-level nadir in a source I opened. Fluorouracil label: commonly 9-14 days. Irinotecan label: no nadir days found. App shows usual 7-12 plus this note.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/21561347/",
+        "quote": "a 46-hour continuous infusion, every 2 weeks)"
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=beb8c6c5-4b6e-4770-b6d4-718e33c7a2ff",
+        "quote": "The nadir in neutrophil counts commonly occurs between 9 and 14 days after fluorouracil administration."
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "gemcitabine",
+    "name": "Gemcitabine",
+    "aliases": [
+      "Gemzar",
+      "gem"
+    ],
+    "drugs": [
+      "gemcitabine"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": null,
+    "cycle_note": "Depends on cancer type. Label: ovarian and breast = days 1 and 8 of each 21-day cycle; lung = days 1, 8, 15 of each 28-day cycle (or days 1 and 8 of 21). App asks the person.",
+    "nadir_range": null,
+    "nadir_note": "No nadir days in the label I opened. App shows usual 7-12.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e18ed1cb-7dd0-4001-bfda-17d1f4587fb8",
+        "quote": "on Days 1 and 8 of each 21-day cycle."
+      },
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e18ed1cb-7dd0-4001-bfda-17d1f4587fb8",
+        "quote": "Days 1, 8, and 15 of each 28-day cycle"
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "cisplatin-pemetrexed",
+    "name": "Cisplatin + pemetrexed",
+    "aliases": [
+      "Alimta cisplatin",
+      "pem/cis"
+    ],
+    "drugs": [
+      "cisplatin",
+      "pemetrexed"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": 21,
+    "cycle_note": "Every 21 days (Vogelzang, J Clin Oncol 2003, abstract).",
+    "nadir_range": null,
+    "nadir_note": "Cisplatin label: nadirs between days 18 to 23 (range 7.5 to 45), so the low point is usually LATER than 7-12. Pemetrexed label gives no day number. App must say 'ask your care team'.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/12860938/",
+        "quote": "Both regimens were given intravenously every 21 days."
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00396546-6a80-4b9f-a5f8-c22c1d1bb173",
+        "quote": "The nadirs in circulating platelets and leukocytes occur between days 18 to 23 (range 7.5 to 45)"
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "capecitabine",
+    "name": "Capecitabine (single drug)",
+    "aliases": [
+      "Xeloda"
+    ],
+    "drugs": [
+      "capecitabine"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": 21,
+    "cycle_note": "Twice a day for the first 14 days of each 21-day cycle (Xeloda label).",
+    "nadir_range": null,
+    "nadir_note": "No nadir days in the label I opened. App shows usual 7-12.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5",
+        "quote": "Single agent: 1,250 mg/m 2 twice daily orally for the first 14 days of each 21-day cycle"
+      }
+    ],
+    "date_checked": "2026-12-17"
+  },
+  {
+    "id": "carboplatin-single",
+    "name": "Carboplatin (single drug)",
+    "aliases": [
+      "Paraplatin"
+    ],
+    "drugs": [
+      "carboplatin"
+    ],
+    "has_oxaliplatin": false,
+    "cycle_days": 28,
+    "cycle_note": "Day 1 every 4 weeks (carboplatin label, recurrent ovarian cancer).",
+    "nadir_range": [
+      21,
+      21
+    ],
+    "nadir_note": "Label: median nadir at day 21 for single-agent carboplatin. This is a median, not a range. App must say 'around day 21, ask your care team'.",
+    "sources": [
+      {
+        "about": "cycle",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48aa7ef3-9f44-2a08-e054-00144ff88e88",
+        "quote": "360 mg/m 2 intravenously on day 1 every 4 weeks"
+      },
+      {
+        "about": "nadir",
+        "source_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=48aa7ef3-9f44-2a08-e054-00144ff88e88",
+        "quote": "Median nadir occurs at day 21 in patients receiving single agent carboplatin."
+      }
+    ],
+    "date_checked": "2026-12-17"
+  }
+]

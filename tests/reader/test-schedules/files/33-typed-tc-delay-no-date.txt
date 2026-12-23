@@ -1,0 +1,5 @@
+TC x 4, every 21 days
+Cycle 1: Nov 9, 2026
+Cycle 2: Nov 30, 2026
+Cycle 3: delayed, new date not set yet
+Cycle 4: ?

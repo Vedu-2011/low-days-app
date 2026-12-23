@@ -1,0 +1,49 @@
+{
+ "asOf": "2026-12-12",
+ "counties": {
+  "66010": {
+   "name": "Guam",
+   "series": {
+    "COVID": [
+     {
+      "level": "High",
+      "median_wval": 9.52,
+      "n_sites": 1,
+      "pop_served": 70486,
+      "source_mix": "CDC_Verily:1",
+      "stale_flag": "cant_tell",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-08-30"
+     }
+    ],
+    "FluA": [
+     {
+      "level": "Very Low",
+      "median_wval": 1.0,
+      "n_sites": 1,
+      "pop_served": 70486,
+      "source_mix": "CDC_Verily:1",
+      "stale_flag": "cant_tell",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-08-30"
+     }
+    ],
+    "RSV": [
+     {
+      "level": "High",
+      "median_wval": 6.68,
+      "n_sites": 1,
+      "pop_served": 70486,
+      "source_mix": "CDC_Verily:1",
+      "stale_flag": "cant_tell",
+      "wastewaterscan_share": 0.0,
+      "week_start": "2026-08-30"
+     }
+    ]
+   }
+  }
+ },
+ "label": "computed by Low Days using CDC's method (median of the county's site WVALs)",
+ "scope": "county",
+ "state": "GU"
+}

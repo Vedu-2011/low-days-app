@@ -1,0 +1,74 @@
+{
+ "cases": [
+  {
+   "id": "no-county-row",
+   "cases": [
+    {
+     "county_fips": "06003",
+     "expected": "no county row: use state row, fallbackFrom=county, label \"state level\"; if the state has no row either: can't tell"
+    },
+    {
+     "county_fips": "56009",
+     "expected": "no county row: use state row, fallbackFrom=county, label \"state level\"; if the state has no row either: can't tell"
+    },
+    {
+     "county_fips": "38017",
+     "expected": "no county row: use state row, fallbackFrom=county, label \"state level\"; if the state has no row either: can't tell"
+    },
+    {
+     "county_fips": "72001",
+     "expected": "no county row: use state row, fallbackFrom=county, label \"state level\"; if the state has no row either: can't tell"
+    }
+   ]
+  },
+  {
+   "id": "state-without-data",
+   "states": [
+    "ND",
+    "PR",
+    "AS",
+    "MP"
+   ],
+   "expected": "no_data: show \"can't tell\", no extra-care tint, everyday habits still shown (ND has no site per DATA-DICTIONARY)"
+  },
+  {
+   "id": "freshness-over-14",
+   "expected": "cant_tell: no extra care even if level is High"
+  },
+  {
+   "id": "unknown-zip",
+   "input": "00000",
+   "expected": "friendly \"we can't find that ZIP\", no plan guess"
+  },
+  {
+   "id": "zip-format",
+   "input": [
+    "9411",
+    "941100",
+    "abcde"
+   ],
+   "expected": "rejected before lookup"
+  },
+  {
+   "id": "platinum-unknown-timing",
+   "expected": "later_possible shown with \"yours may be later - ask your care team\", never a promise"
+  },
+  {
+   "id": "oxaliplatin-unsure",
+   "expected": "cold days + \"ask your care team if this applies\""
+  },
+  {
+   "id": "one-site-county",
+   "expected": "n_sites=1 shown (\"one site: a noisy number\")"
+  },
+  {
+   "id": "no-year",
+   "input": "12/15",
+   "expected": "reader flags year_missing and asks; never guesses silently"
+  },
+  {
+   "id": "fever",
+   "expected": "any screen: fever >=100.4F -> \"call your care team now\" (rule fever-call)"
+  }
+ ]
+}

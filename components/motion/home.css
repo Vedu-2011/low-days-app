@@ -1,0 +1,134 @@
+/* Low Days home (English + Spanish). Warm cream, a peach glow at the edges, ink type with one orange that means "extra care". */
+.hm { --glow: #FFBC95; --pad: clamp(20px, 4.2vw, 64px); overflow-x: clip; }
+main:has(.hm), .es-root .es-main:has(.hm) { max-width: none; padding: 0; }
+.hm::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; box-shadow: inset 0 0 clamp(36px, 8vw, 130px) color-mix(in srgb, var(--glow) 72%, transparent); }
+.hm p { max-width: none; margin: 0; }
+.hm h2 { margin: 0; font-weight: 800; letter-spacing: -.035em; line-height: 1; text-wrap: balance; }
+.hm .btn.primary { background: var(--ink); width: auto; display: inline-flex; min-height: 64px; padding: 0 34px; font-size: 1.25rem; border-radius: 10px; margin: 0; transition: background-color .2s, transform .2s cubic-bezier(.23,1,.32,1); }
+.hm .btn.primary:hover { background: var(--both-ink); }
+.hm .btn.primary:active { transform: scale(.97); }
+
+/* 1. first screen */
+.mw .hm-hero :is([data-intro=line], [data-intro=block]) { visibility: hidden; }
+/* the number and the button are there from the first paint and rise in CSS, so they never wait for a script */
+@keyframes hm-rise { from { transform: translateY(var(--rise)) rotate(var(--tip, 0deg)); } }
+.mw :is(.hm-num, .hm-way) { animation: hm-rise .95s cubic-bezier(.23,1,.32,1) both; }
+.mw .hm-num { --rise: 38%; --tip: 2.5deg; transform-origin: 0 100%; }
+.mw .hm-way { --rise: 20px; }
+.hm-hero { position: relative; display: flex; flex-direction: column; min-height: calc(100svh - 84px); padding: 10px var(--pad) 28px; }
+.hm-h1 { margin: 0; font: 800 1rem/1 var(--head); letter-spacing: -.045em; color: var(--ink); }
+.hm-num, .hm-line, .hm-num-in, .hm-line-in { display: block; }
+.hm-num-in.claim-num { margin: 0; font: inherit; --num: min(28.5vw, 15.5svh); font-size: var(--num); line-height: .84; letter-spacing: -.055em; word-spacing: .05em; color: var(--both-edge); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hm-line-in { font-size: min(10.9vw, 5.3svh); line-height: 1; margin-top: 12px; text-wrap: balance; }
+.hm-line .hm-ln-mask { padding-bottom: .24em; margin-bottom: -.24em; }
+.hm-block { flex: 1 1 0; min-height: 90px; position: relative; }
+.hm-block-in, .hm-stage { position: absolute; inset: 0; }
+.hm-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.hm-stage.is-live .hm-still { visibility: hidden; }
+.hm-canvas { position: absolute; inset: 0; }
+.hm-stage::before { content: ""; position: absolute; left: 14%; right: -2%; bottom: 9%; height: 24%; border-radius: 50%; background: radial-gradient(closest-side, rgba(107,36,10,.34), rgba(107,36,10,.12) 55%, transparent); transform: rotate(14deg); }
+.hm-way { position: relative; z-index: 2; }
+@media (max-width: 767px) { .hm-way .btn.primary { display: flex; width: 100%; } }
+.es-root .hm-num-in.claim-num { --num: min(16vw, 12svh); }
+.es-root .hm-line-in { font-size: min(9.2vw, 4.3svh); }
+
+/* 2a. what the number means. The call line sits here, inside one scroll of the top. */
+.hm-mean { padding: clamp(28px, 7vh, 80px) var(--pad) clamp(64px, 14vh, 150px); display: grid; gap: 28px; }
+.hm-statement { font: 800 clamp(1.75rem, 7.6vw, 2.1rem)/1.08 var(--head); letter-spacing: -.035em; text-wrap: pretty; }
+.hm-mean-side { display: grid; gap: 20px; align-content: start; }
+.hm-mean .card.always-line { margin: 0; font-size: 1.25rem; line-height: 1.45; padding: 26px 28px; border-radius: 24px; background: #7E1D14; color: #fff; box-shadow: none; }
+
+/* 2b. three steps with the real screens */
+.hm-steps { background: radial-gradient(56% 48% at 76% 50%, #FFB68B, color-mix(in srgb, #FFBC95 55%, transparent) 55%, transparent); }
+.hm-steps-in { padding: clamp(72px, 12vh, 130px) var(--pad); }
+.hm-steps h2 { font-size: clamp(2.6rem, 11vw, 3.4rem); }
+.hm-steps ol { list-style: none; counter-reset: st; margin: 44px 0 0; padding: 0; display: grid; gap: 64px; }
+.hm-steps li { counter-increment: st; }
+.hm-steps li > p { font: 700 1.375rem/1.3 var(--head); letter-spacing: -.012em; display: grid; grid-template-columns: 2.1rem 1fr; }
+.hm-steps li > p::before { content: counter(st); color: var(--virus-ink); font-weight: 800; }
+.hm-clip { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; background: var(--paper); }
+.hm-shot-in { margin-top: 18px; border-radius: 24px; overflow: hidden; box-shadow: var(--s2); }
+.hm-screens { display: none; }
+
+/* 2c. Sam's real sample days, then the tools, in one row */
+.hm-reel { padding: clamp(80px, 13vh, 140px) 0; overflow: clip; }
+.hm-reel-head { padding: 0 var(--pad); display: grid; gap: 16px; }
+.hm-reel-head h2 { font-size: clamp(2.6rem, 11vw, 3.4rem); }
+.hm-tag { background: var(--ink); color: #fff; border-radius: 6px; padding: 3px 9px; font-size: 1rem; }
+.hm-reel-view { position: relative; margin-top: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: var(--pad); }
+@media (pointer: coarse) { .hm-reel-view { scrollbar-width: none; } }
+.hm-pause { min-height: 44px; margin-top: 18px; padding: 0; border: 0; background: none; font: 600 1.0625rem/1.3 var(--body, inherit); color: var(--ink); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.hm-reel-track { display: flex; gap: 14px; width: max-content; padding: 6px var(--pad) 26px; }
+.hm-reel-track > * { flex: none; width: min(78vw, 340px); scroll-snap-align: start; border-radius: 24px; }
+.hm-reel a.row { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 24px; padding: 22px 24px; min-height: 430px; box-shadow: none; }
+.hm-reel a.row .d { font-size: 1.125rem; color: var(--ink); }
+.hm-reel a.row .d b { font: 800 7.5rem/.86 var(--head); letter-spacing: -.06em; color: var(--both-edge); margin: 6px 0 8px; }
+.hm-reel a.row.s-low .d b { color: var(--low-ink); } .hm-reel a.row.s-chemo .d b { color: var(--chemo-ink); } .hm-reel a.row.s-cold .d b { color: var(--cold-ink); }
+.hm-reel a.row .w .l { font-size: 1.375rem; margin-bottom: 6px; }
+.hm-tool { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); background: var(--card); overflow: hidden; box-shadow: var(--s1); padding-bottom: 22px; }
+.hm-tool .hm-clip { aspect-ratio: 1; object-position: top; margin-bottom: 8px; mask-image: linear-gradient(#000 72%, transparent); }
+.hm-tool-t { font: 800 1.375rem/1.15 var(--head); letter-spacing: -.02em; padding: 0 22px; }
+.hm-tool:hover .hm-tool-t, .hm-reel a.row:hover .l { text-decoration: underline; text-underline-offset: 4px; }
+
+/* the reason, the fever card, the close */
+.hm-why { padding: clamp(40px, 8vh, 90px) var(--pad) clamp(72px, 13vh, 140px); display: grid; gap: 22px; }
+.hm-why h2 { font-size: 2rem; }
+.hm-pct { font: 800 clamp(3.4rem, 17vw, 5.4rem)/.9 var(--head); letter-spacing: -.06em; color: var(--both-edge); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hm-why-text { font: 700 1.375rem/1.35 var(--head); letter-spacing: -.012em; max-width: 30em; }
+.hm-why .hm-fine { margin-top: 18px; font-size: 1rem; line-height: 1.55; max-width: 46em; }
+.hm-fever { padding: 0 var(--pad) clamp(24px, 6vh, 64px); }
+.hm-fever .card.fever { border-top: 0; border-radius: 28px; margin: 0; padding: clamp(24px, 4vw, 56px); }
+.hm-close { position: relative; isolation: isolate; overflow: clip; padding: clamp(70px, 14vh, 150px) var(--pad); display: grid; gap: 30px; justify-items: center; text-align: center; }
+.hm-close h2 { font-size: clamp(2.7rem, 7.6vw, 7.4rem); max-width: 12em; line-height: .96; }
+
+.hm-close-block { width: min(62vw, 420px); height: auto; margin-bottom: -10px; }
+.hm-bgword { position: absolute; z-index: -1; left: 0; top: 50%; translate: 0 -50%; white-space: nowrap; }
+.hm-bgword::before { content: attr(data-word); font: 900 25vw/.8 var(--head); letter-spacing: -.07em; color: #FBE3D1; }
+.es-root > .es-main:has(.hm) > .src { max-width: 1216px; margin: 0 auto; padding: 0 20px 24px; }
+.hm-fever .card.fever > * + * { margin-top: 12px; }
+
+@media (min-width: 768px) {
+  .hm-num-in.claim-num { --num: min(21.8vw, 38svh); }
+  .hm-line-in { font-size: min(6.7vw, 11.4svh); line-height: .98; margin-top: min(1.4vw, 2svh); }
+  .es-root .hm-num-in.claim-num { --num: min(11.4vw, 21svh); }
+  .es-root .hm-line-in { font-size: min(5.5vw, 9.2svh); }
+  .hm-hero { justify-content: center; gap: clamp(20px, 3.6svh, 40px); }
+  .hm-block { position: absolute; z-index: 1; right: 0; top: -3svh; width: min(35vw, 62svh); height: min(33vw, 54svh); flex: none; pointer-events: none; }
+  .es-root .hm-block { width: min(29vw, 51svh); height: min(27vw, 46svh); top: -2svh; }
+  .hm-steps li > p { font-size: 1.625rem; }
+}
+@media (min-width: 1024px) {
+  .hm-mean { grid-template-columns: 1.75fr 1fr; gap: clamp(40px, 6vw, 110px); align-items: end; }
+  .hm-statement { font-size: clamp(2.6rem, 4.7vw, 5rem); line-height: 1.02; }
+  .hm-mean-side { font-size: 1.125rem; }
+  .hm-steps h2 { font-size: clamp(3rem, 5.2vw, 5.4rem); }
+  .hm-reel-head h2 { font-size: clamp(3.4rem, 6.4vw, 6.4rem); }
+  .hm-mean-side > p, .hm-reel-head p, .hm-fever .card.fever { font-size: 1.1875rem; }
+  .hm-fever .btn { width: fit-content; padding: 0 28px; }
+  .es-root > .es-main:has(.hm) > .src { padding: 0 48px 24px; }
+  .hm-reel-head { grid-template-columns: 1.4fr 1fr; align-items: end; gap: 48px; }
+  .hm-reel-track > * { width: 350px; }
+  .hm-why { grid-template-columns: 1.3fr 1fr; column-gap: clamp(40px, 6vw, 110px); row-gap: 20px; align-items: end; }
+  .hm-why h2 { grid-column: 1 / -1; }
+  .hm-pct { font-size: min(10vw, 9.5rem); }
+  .hm-why-text { font-size: 1.75rem; }
+  .hm-why .hm-fine { grid-column: 1 / -1; font-size: 1.0625rem; }
+  /* side by side whenever there is room; pinned only when the motion runs */
+  .hm-steps-in { display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(40px, 6vw, 110px); align-items: center; }
+  .is-pinned .hm-steps-in { height: 100vh; padding-top: 88px; padding-bottom: 32px; }
+  .is-pinned .hm-shot-in { display: none; }
+  .is-pinned .hm-screens { display: block; position: relative; justify-self: center; height: min(74vh, 720px); aspect-ratio: 4 / 5; }
+  .hm-steps:not(.is-pinned) .hm-steps-in { display: block; }
+  .hm-steps:not(.is-pinned) ol { grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .hm-screen { position: absolute; inset: 0; border-radius: 28px; overflow: hidden; box-shadow: var(--s2); background: var(--paper); }
+  .hm-screen::after { content: ""; position: absolute; inset: auto 0 0; height: 90px; background: linear-gradient(transparent, #FBF6EE); }
+  .hm-screen .hm-clip { height: 100%; }
+  .is-pinned.hm-steps ol { gap: 24px; margin-top: 30px; }
+  .is-pinned.hm-steps li > p { font-size: clamp(1.4rem, 1.9vw, 1.9rem); line-height: 1.25; grid-template-columns: 2.6rem 1fr; color: #6E5B4F; transition: color .3s; }
+  .is-pinned.hm-steps li.is-on > p { color: var(--ink); }
+  .hm-reel.is-pinned { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 84px 0 20px; }
+  .hm-reel.is-pinned .hm-reel-view { overflow: hidden; }
+}
+@media (prefers-reduced-motion: reduce) { .mw .hm-hero [data-intro] { visibility: visible; animation: none; } .hm-pause { display: none; } }
+@media print { .hm::before, .hm-block, .hm-screens, .hm-clip { display: none; } }
+@media (max-width: 767px) { .hm-still { transform: scale(1.12); } }

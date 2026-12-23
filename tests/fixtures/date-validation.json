@@ -1,0 +1,58 @@
+{
+ "cases": [
+  {
+   "id": "empty",
+   "input": [],
+   "expected": "empty plan, friendly message"
+  },
+  {
+   "id": "feb30",
+   "input": "2026-02-30",
+   "expected": "zod rejects: not a real calendar date"
+  },
+  {
+   "id": "year-1999",
+   "input": "1999-01-01",
+   "expected": "rejected: outside +-1 year of today"
+  },
+  {
+   "id": "old-61",
+   "input": "2026-10-18",
+   "today": "2026-12-18",
+   "expected": "rejected: more than 60 days in the past (61 days)"
+  },
+  {
+   "id": "old-60-ok",
+   "input": "2026-10-19",
+   "today": "2026-12-18",
+   "expected": "accepted (exactly 60 days ago)"
+  },
+  {
+   "id": "far-future",
+   "input": "2028-01-01",
+   "today": "2026-12-18",
+   "expected": "rejected: more than 1 year ahead"
+  },
+  {
+   "id": "dup",
+   "input": [
+    "2026-12-15",
+    "2026-12-15"
+   ],
+   "expected": "one cycle after dedupe"
+  },
+  {
+   "id": "unsorted",
+   "input": [
+    "2026-12-29",
+    "2026-12-15"
+   ],
+   "expected": "sorted ascending"
+  },
+  {
+   "id": "bad-format",
+   "input": "12/15/2026",
+   "expected": "rejected: ISO YYYY-MM-DD only"
+  }
+ ]
+}

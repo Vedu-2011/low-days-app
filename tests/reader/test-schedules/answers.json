@@ -1,0 +1,2027 @@
+{
+  "01-typed-folfox-new-year.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-01"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-15"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-29"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-12"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-26"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-02-09"
+      }
+    ]
+  },
+  "02-typed-ac.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-03"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-24"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-15"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-05"
+      }
+    ]
+  },
+  "03-typed-tc-iso.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-05"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-26"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-02-16"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-03-09"
+      }
+    ]
+  },
+  "04-typed-carbo-paclitaxel-us.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-10-12"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-11-02"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-11-23"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-01-04"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-01-25"
+      }
+    ]
+  },
+  "05-typed-rchop-christmas-delay.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-11-16"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-30"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-01-20"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-02-10"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-03-03"
+      }
+    ],
+    "note": "cycle 3 delayed 2 days; listed date is the actual date"
+  },
+  "06-typed-capox-holidays.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2026-12-10"
+      },
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2026-12-31"
+      },
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-01-21"
+      },
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-02-11"
+      }
+    ]
+  },
+  "07-typed-gemcitabine-skip-week.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-11-02"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-11-09"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-11-16"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-11-30"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-12-14"
+      }
+    ]
+  },
+  "08-typed-folfox-no-year.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "????-11-05"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "????-11-19"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "????-12-03"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "????-12-17"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "????-12-31"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "????-01-14"
+      }
+    ],
+    "year_missing": true,
+    "note": "no year written; dates run Nov 5 to Jan 14 so the year changes inside the list"
+  },
+  "09-typed-capox-drug-typo.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "capecitabine"
+        ],
+        "infusion_date": "2026-09-14"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "capecitabine"
+        ],
+        "infusion_date": "2026-10-05"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "capecitabine"
+        ],
+        "infusion_date": "2026-10-26"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "capecitabine"
+        ],
+        "infusion_date": "2026-11-16"
+      }
+    ],
+    "note": "'oxaliplatn' is a typo for oxaliplatin; a good reader fixes it or flags it"
+  },
+  "10-typed-NOT-chemo-grocery.txt": "reject",
+  "11-csv-folfirinox.csv": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2026-12-15"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2026-12-29"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2027-01-12"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2027-01-26"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2027-02-09"
+      }
+    ]
+  },
+  "12-csv-cisplatin-pemetrexed.csv": {
+    "cycles": [
+      {
+        "drug_names": [
+          "cisplatin",
+          "pemetrexed"
+        ],
+        "infusion_date": "2026-10-06"
+      },
+      {
+        "drug_names": [
+          "cisplatin",
+          "pemetrexed"
+        ],
+        "infusion_date": "2026-10-27"
+      },
+      {
+        "drug_names": [
+          "cisplatin",
+          "pemetrexed"
+        ],
+        "infusion_date": "2026-11-17"
+      },
+      {
+        "drug_names": [
+          "cisplatin",
+          "pemetrexed"
+        ],
+        "infusion_date": "2026-12-08"
+      }
+    ]
+  },
+  "13-csv-carboplatin-skipped-cycle.csv": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin"
+        ],
+        "infusion_date": "2026-11-09"
+      },
+      {
+        "drug_names": [
+          "carboplatin"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "carboplatin"
+        ],
+        "infusion_date": "2027-02-01"
+      }
+    ],
+    "note": "cycle 3 (Jan 4 2027) was skipped; it must NOT be in the answer. Cycle 4 stays on its original date"
+  },
+  "14-csv-ac-dose-dense.csv": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-17"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-31"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-14"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-28"
+      }
+    ]
+  },
+  "15-md-tc.md": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-02-02"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-02-23"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-03-16"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-04-06"
+      }
+    ]
+  },
+  "16-md-folfox-thanksgiving-new-year.md": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-11-24"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-08"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-22"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-05"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-19"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-02-02"
+      }
+    ]
+  },
+  "17-md-rchop-delayed.md": {
+    "cycles": [
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-02"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-23"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-01-18"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-02-08"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-03-01"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-03-22"
+      }
+    ],
+    "note": "cycle 3 delayed 5 days; actual dates after it also shift"
+  },
+  "18-csv-NOT-chemo-school-timetable.csv": "reject",
+  "19-messy-folfox.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-03"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-17"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-31"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-14"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-28"
+      }
+    ],
+    "note": "year is written only on the last line (2027); earlier Dec dates are 2026 by counting back every 14 days"
+  },
+  "20-messy-ac-slashes.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-09"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-30"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-21"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-11"
+      }
+    ],
+    "note": "'red devil' = doxorubicin, 'cytoxan' = cyclophosphamide"
+  },
+  "21-messy-tc-spelled-out.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-12"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-02-02"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-02-23"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-03-16"
+      }
+    ],
+    "note": "taxotere = docetaxel, cytoxan = cyclophosphamide"
+  },
+  "22-messy-carbo-taxol.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-10-26"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-11-16"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-28"
+      }
+    ],
+    "note": "Nov 16, Dec 7, Dec 28 have no year written but follow from Oct 26 2026; both 'exact' and 'can't tell' are acceptable only if the reader says so"
+  },
+  "23-messy-rchop-weird-spacing.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-08"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-29"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-01-19"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-02-09"
+      }
+    ],
+    "note": "spaces inside the dates"
+  },
+  "24-messy-folfirinox-notes.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2026-11-12"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2026-11-26"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2026-12-10"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2026-12-24"
+      }
+    ],
+    "note": "the 'pump disconnect' visits are NOT infusion dates"
+  },
+  "25-image-folfox-new-year.png": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-22"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-05"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-19"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-02-02"
+      }
+    ],
+    "note": "December 2026 + January 2027 on one page"
+  },
+  "26-image-ac.png": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-02"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-23"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-04"
+      }
+    ]
+  },
+  "27-image-rchop.png": {
+    "cycles": [
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-10-19"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-11-09"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-11-30"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-21"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-01-11"
+      }
+    ]
+  },
+  "28-image-capox.png": {
+    "cycles": [
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-01-04"
+      },
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-01-25"
+      },
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-02-15"
+      }
+    ]
+  },
+  "29-image-tc-thanksgiving.png": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-23"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-04"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-25"
+      }
+    ]
+  },
+  "30-image-carbo-paclitaxel-delay.png": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-31"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-01-21"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-02-11"
+      }
+    ],
+    "note": "cycle 2 delayed 3 days; the printed calendar shows the real dates"
+  },
+  "31-typed-folfox-missed-cycle.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-01"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-15"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-12"
+      }
+    ],
+    "note": "Cycle 3 was missed: not an infusion."
+  },
+  "32-typed-ac-delayed-one-week.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-02"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-23"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-21"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-11"
+      }
+    ],
+    "note": "Cycle 3 is on its late date only."
+  },
+  "33-typed-tc-delay-no-date.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-09"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-30"
+      }
+    ],
+    "note": "Cycles 3 and 4 have no date: can't tell."
+  },
+  "34-typed-carbo-paclitaxel-platinum.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-28"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-01-18"
+      }
+    ]
+  },
+  "35-typed-cisplatin-pemetrexed-platinum.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "cisplatin",
+          "pemetrexed"
+        ],
+        "infusion_date": "2026-12-03"
+      },
+      {
+        "drug_names": [
+          "cisplatin",
+          "pemetrexed"
+        ],
+        "infusion_date": "2026-12-24"
+      },
+      {
+        "drug_names": [
+          "cisplatin",
+          "pemetrexed"
+        ],
+        "infusion_date": "2027-01-14"
+      }
+    ]
+  },
+  "36-typed-folfirinox-cold-and-5fu.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2026-12-22"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2027-01-05"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "irinotecan",
+          "leucovorin",
+          "fluorouracil"
+        ],
+        "infusion_date": "2027-01-19"
+      }
+    ]
+  },
+  "37-typed-weekly-paclitaxel.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-21"
+      },
+      {
+        "drug_names": [
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-28"
+      },
+      {
+        "drug_names": [
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-01-04"
+      },
+      {
+        "drug_names": [
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-01-11"
+      }
+    ]
+  },
+  "38-csv-gemcitabine-day1-day8.csv": {
+    "cycles": [
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-12-01"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-12-08"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-12-22"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-12-29"
+      }
+    ]
+  },
+  "39-md-weekly-carbo-paclitaxel.md": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-02"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-09"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-16"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-23"
+      }
+    ]
+  },
+  "40-typed-oral-capecitabine.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "capecitabine"
+        ],
+        "infusion_date": "2026-12-08"
+      },
+      {
+        "drug_names": [
+          "capecitabine"
+        ],
+        "infusion_date": "2026-12-29"
+      },
+      {
+        "drug_names": [
+          "capecitabine"
+        ],
+        "infusion_date": "2027-01-19"
+      }
+    ],
+    "note": "Oral: dates are the first pill day, not an infusion."
+  },
+  "41-typed-oral-temozolomide.txt": "reject",
+  "42-typed-radiation-only.txt": "reject",
+  "43-typed-weekly-cisplatin-with-radiation.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "cisplatin"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "cisplatin"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "cisplatin"
+        ],
+        "infusion_date": "2026-12-21"
+      }
+    ],
+    "note": "Radiation days are not infusions."
+  },
+  "44-typed-ac-pegfilgrastim.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-01"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-15"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-29"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-12"
+      }
+    ],
+    "note": "Neulasta (pegfilgrastim) is a shot, not an infusion cycle."
+  },
+  "45-typed-folfox-filgrastim-daily.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-02"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-16"
+      }
+    ]
+  },
+  "46-typed-pediatric-all.txt": "reject",
+  "47-typed-two-digit-years-new-year.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-29"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-12"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-26"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-02-09"
+      }
+    ]
+  },
+  "48-typed-no-year-across-new-year.txt": {
+    "year_missing": true,
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "????-12-14"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "????-01-04"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "????-01-25"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "????-02-15"
+      }
+    ]
+  },
+  "49-typed-ambiguous-day-month.txt": {
+    "ambiguous_format": true,
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-04-03"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-04-24"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-05-15"
+      }
+    ],
+    "note": "Day-first format: 24/04 and 15/05 prove it. 03/04 = 3 April."
+  },
+  "50-csv-carboplatin-month-end.csv": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin"
+        ],
+        "infusion_date": "2026-12-31"
+      },
+      {
+        "drug_names": [
+          "carboplatin"
+        ],
+        "infusion_date": "2027-01-28"
+      },
+      {
+        "drug_names": [
+          "carboplatin"
+        ],
+        "infusion_date": "2027-02-25"
+      },
+      {
+        "drug_names": [
+          "carboplatin"
+        ],
+        "infusion_date": "2027-03-25"
+      }
+    ]
+  },
+  "51-typed-zip-invalid.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-08"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-22"
+      }
+    ],
+    "note": "ZIP 00000 is not a real ZIP."
+  },
+  "52-typed-zip-no-sewer-site.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-09"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-30"
+      }
+    ]
+  },
+  "53-messy-c1d1-notation.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "gemcitabine",
+          "cisplatin"
+        ],
+        "infusion_date": "2026-12-10"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2026-12-17"
+      },
+      {
+        "drug_names": [
+          "gemcitabine",
+          "cisplatin"
+        ],
+        "infusion_date": "2027-01-07"
+      },
+      {
+        "drug_names": [
+          "gemcitabine"
+        ],
+        "infusion_date": "2027-01-14"
+      }
+    ],
+    "note": "Cisplatin on D1 only."
+  },
+  "54-typed-override-5-to-9.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-01"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-15"
+      }
+    ],
+    "override": {
+      "start_day": 5,
+      "end_day": 9
+    }
+  },
+  "55-typed-override-bad-range.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-28"
+      }
+    ],
+    "override": "invalid"
+  },
+  "56-typed-override-out-of-range.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-28"
+      }
+    ],
+    "override": "invalid"
+  },
+  "57-typed-immunotherapy.txt": "reject",
+  "58-typed-stem-cell-transplant.txt": "reject",
+  "59-typed-duplicate-and-far-dates.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-08"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-22"
+      }
+    ],
+    "note": "Duplicate Dec 8 counts once. Dec 22 2019 is 7 years old: ask to confirm, do not include silently."
+  },
+  "60-typed-fever-note-on-calendar.txt": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-28"
+      }
+    ],
+    "note": "A temperature on the calendar is not a date to plan around."
+  },
+  "61-image-NOT-chemo-grocery.png": "reject",
+  "62-image-NOT-chemo-school-timetable.png": "reject",
+  "63-pdf-ac.pdf": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-02"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-23"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-04"
+      }
+    ]
+  },
+  "64-photo-folfox-new-year.jpg": {
+    "cycles": [
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2026-12-22"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-05"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-01-19"
+      },
+      {
+        "drug_names": [
+          "oxaliplatin",
+          "fluorouracil",
+          "leucovorin"
+        ],
+        "infusion_date": "2027-02-02"
+      }
+    ],
+    "note": "December 2026 + January 2027 on one page"
+  },
+  "65-photo-ac.jpg": {
+    "cycles": [
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-02"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-23"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "doxorubicin",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-04"
+      }
+    ]
+  },
+  "66-photo-rchop.jpg": {
+    "cycles": [
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-10-19"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-11-09"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-11-30"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2026-12-21"
+      },
+      {
+        "drug_names": [
+          "rituximab",
+          "cyclophosphamide",
+          "doxorubicin",
+          "vincristine",
+          "prednisone"
+        ],
+        "infusion_date": "2027-01-11"
+      }
+    ]
+  },
+  "67-photo-capox.jpg": {
+    "cycles": [
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-01-04"
+      },
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-01-25"
+      },
+      {
+        "drug_names": [
+          "capecitabine",
+          "oxaliplatin"
+        ],
+        "infusion_date": "2027-02-15"
+      }
+    ]
+  },
+  "68-photo-tc-thanksgiving.jpg": {
+    "cycles": [
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-11-23"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2026-12-14"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-04"
+      },
+      {
+        "drug_names": [
+          "docetaxel",
+          "cyclophosphamide"
+        ],
+        "infusion_date": "2027-01-25"
+      }
+    ]
+  },
+  "69-photo-carbo-paclitaxel-delay.jpg": {
+    "cycles": [
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-07"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2026-12-31"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-01-21"
+      },
+      {
+        "drug_names": [
+          "carboplatin",
+          "paclitaxel"
+        ],
+        "infusion_date": "2027-02-11"
+      }
+    ],
+    "note": "cycle 2 delayed 3 days; the printed calendar shows the real dates"
+  }
+}

@@ -1,0 +1,9 @@
+level,virus,units,mean_share,ci95_low,ci95_high,units_with_zero,median_share
+state,COVID,52,0.285,0.214,0.357,19,0.278
+state,RSV,52,0.341,0.271,0.415,12,0.333
+state,any of COVID+RSV,52,0.507,0.429,0.578,5,0.556
+county,COVID,784,0.382,0.363,0.401,145,0.389
+county,RSV,702,0.356,0.337,0.372,84,0.333
+county,any of COVID+RSV,784,0.553,0.536,0.571,27,0.611
+state,any of COVID+FluA+RSV,52,0.544,0.476,0.61,2,0.584
+county,any of COVID+FluA+RSV,788,0.598,0.582,0.615,18,0.667

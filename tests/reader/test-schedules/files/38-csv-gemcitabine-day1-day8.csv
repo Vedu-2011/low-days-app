@@ -1,0 +1,6 @@
+cycle,day,date,drug
+1,D1,2026-12-01,Gemcitabine
+1,D8,2026-12-08,Gemcitabine
+1,D15,SKIPPED,Gemcitabine
+2,D1,2026-12-22,Gemcitabine
+2,D8,2026-12-29,Gemcitabine

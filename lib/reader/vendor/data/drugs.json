@@ -1,0 +1,378 @@
+[
+  {
+    "generic": "oxaliplatin",
+    "rxcui": "32592",
+    "rxnorm_name": "oxaliplatin",
+    "brands": [],
+    "brands_retired_in_rxnorm": [
+      "Eloxatin"
+    ],
+    "spelling_variants_verified": [
+      "oxalyplatin",
+      "oxaliplaten",
+      "oxiliplatin",
+      "oxaliplatine",
+      "eloxatin"
+    ],
+    "spelling_guesses_not_matched": [
+      "oxali platin"
+    ],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "fluorouracil",
+    "rxcui": "4492",
+    "rxnorm_name": "fluorouracil",
+    "brands": [
+      "Adrucil",
+      "Carac",
+      "Efudex",
+      "Favlyxa",
+      "Fluoroplex",
+      "Tolak"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "flourouracil",
+      "fluorouracel",
+      "5 fu",
+      "5-fu",
+      "5fu",
+      "fluoruracil"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "leucovorin",
+    "rxcui": "6313",
+    "rxnorm_name": "leucovorin",
+    "brands": [
+      "Vykoura"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "leucovorine",
+      "leukovorin",
+      "leucoverin"
+    ],
+    "spelling_guesses_not_matched": [
+      "folinic acid"
+    ],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "capecitabine",
+    "rxcui": "194000",
+    "rxnorm_name": "capecitabine",
+    "brands": [
+      "Xeloda"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "capecitibine",
+      "capecytabine",
+      "capecitabin",
+      "capecitabene"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "doxorubicin",
+    "rxcui": "3639",
+    "rxnorm_name": "doxorubicin",
+    "brands": [
+      "Adriamycin",
+      "Caelyx",
+      "Doxil",
+      "Oxderys"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "doxorubican",
+      "doxorubisin",
+      "doxarubicin",
+      "adriamycin",
+      "doxorubicine"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "cyclophosphamide",
+    "rxcui": "3002",
+    "rxnorm_name": "cyclophosphamide",
+    "brands": [
+      "Frindovyx"
+    ],
+    "brands_retired_in_rxnorm": [
+      "Cytoxan"
+    ],
+    "spelling_variants_verified": [
+      "cyclophosphimide",
+      "cyclophosphamid",
+      "cyclophosphomide",
+      "cytoxan"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "docetaxel",
+    "rxcui": "72962",
+    "rxnorm_name": "docetaxel",
+    "brands": [
+      "Beizray",
+      "Docivyx"
+    ],
+    "brands_retired_in_rxnorm": [
+      "Taxotere"
+    ],
+    "spelling_variants_verified": [
+      "docetaxol",
+      "docetexel",
+      "docitaxel",
+      "taxotere"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "paclitaxel",
+    "rxcui": "56946",
+    "rxnorm_name": "paclitaxel",
+    "brands": [
+      "Abraxane"
+    ],
+    "brands_retired_in_rxnorm": [
+      "Taxol"
+    ],
+    "spelling_variants_verified": [
+      "paclitaxol",
+      "paclitexel",
+      "pacitaxel",
+      "taxol"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "carboplatin",
+    "rxcui": "40048",
+    "rxnorm_name": "carboplatin",
+    "brands": [
+      "Kyxata",
+      "Paraplatin"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "carboplatan",
+      "carbaplatin",
+      "carboplatine"
+    ],
+    "spelling_guesses_not_matched": [
+      "carbo platin"
+    ],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "cisplatin",
+    "rxcui": "2555",
+    "rxnorm_name": "cisplatin",
+    "brands": [
+      "Axycis"
+    ],
+    "brands_retired_in_rxnorm": [
+      "Platinol"
+    ],
+    "spelling_variants_verified": [
+      "cisplatan",
+      "cisplaten",
+      "cisplatine",
+      "platinol"
+    ],
+    "spelling_guesses_not_matched": [
+      "cis platin"
+    ],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "gemcitabine",
+    "rxcui": "12574",
+    "rxnorm_name": "gemcitabine",
+    "brands": [
+      "Avgemsi",
+      "Infugem",
+      "Inlexzo"
+    ],
+    "brands_retired_in_rxnorm": [
+      "Gemzar"
+    ],
+    "spelling_variants_verified": [
+      "gemcitibine",
+      "gemcytabine",
+      "gemcitabin",
+      "gemzar"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "irinotecan",
+    "rxcui": "51499",
+    "rxnorm_name": "irinotecan",
+    "brands": [
+      "Camptosar",
+      "Onivyde"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "irinotecon",
+      "irinotican",
+      "irenotecan",
+      "irinotecen"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "rituximab",
+    "rxcui": "121191",
+    "rxnorm_name": "rituximab",
+    "brands": [
+      "Riabni",
+      "Rituxan",
+      "Rituxan Hycela",
+      "Ruxience",
+      "Truxima"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "rituxamab",
+      "ritxuimab",
+      "rituxan",
+      "rituximib"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "vincristine",
+    "rxcui": "11202",
+    "rxnorm_name": "vincristine",
+    "brands": [
+      "Marqibo",
+      "Vincasar"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "vincristin",
+      "vincristene",
+      "vincrystine"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "prednisone",
+    "rxcui": "8640",
+    "rxnorm_name": "prednisone",
+    "brands": [
+      "Deltasone",
+      "Rayos"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "predisone",
+      "predinisone",
+      "prednizone"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "pemetrexed",
+    "rxcui": "68446",
+    "rxnorm_name": "pemetrexed",
+    "brands": [
+      "Alimta",
+      "Axtle",
+      "Pemfexy",
+      "Pemrydi Rtu"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "pemetrexid",
+      "pemetrixed",
+      "pemetraxed",
+      "alimta"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "filgrastim",
+    "rxcui": "68442",
+    "rxnorm_name": "filgrastim",
+    "brands": [
+      "Filkri",
+      "Granix",
+      "Neupogen",
+      "Nivestym",
+      "Nypozi",
+      "Releuko",
+      "Zarxio"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "filgrastam",
+      "neupogen",
+      "filgrastem"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  },
+  {
+    "generic": "pegfilgrastim",
+    "rxcui": "338036",
+    "rxnorm_name": "pegfilgrastim",
+    "brands": [
+      "Armlupeg",
+      "Fulphila",
+      "Fylnetra",
+      "Neulasta",
+      "Nyvepria",
+      "Stimufend",
+      "Udenyca",
+      "Ziextenzo"
+    ],
+    "brands_retired_in_rxnorm": [],
+    "spelling_variants_verified": [
+      "pegfilgrastam",
+      "neulasta",
+      "pegfilgrastem",
+      "peg filgrastim"
+    ],
+    "spelling_guesses_not_matched": [],
+    "source": "https://rxnav.nlm.nih.gov/REST/ (RxNorm, version 07-Dec-2026)",
+    "date_checked": "2026-12-17"
+  }
+]
